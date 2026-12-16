@@ -3,10 +3,10 @@
     "id": "T1216-NGVT-31505",
     "symbol": "NGVT",
     "side": "long",
-    "status": "submitted",
+    "status": "open",
     "created_at": "2026-12-16T14:31:45Z",
     "entry_date": "2026-12-16",
-    "qty": 141,
+    "qty": 141.0,
     "est_price": 55.33,
     "stop_price": 53.12,
     "take_profit_price": 59.2,
@@ -50,16 +50,22 @@
       "min_score": 0.3
     },
     "entry_order_id": "8de842ab-1c99-49a0-97d6-a03f38aa6ccc",
-    "bracket": true
+    "bracket": true,
+    "entry_price": 55.767305,
+    "opened_at": "2026-12-16T14:33:54.556168952Z",
+    "entry_notional": 7863.19,
+    "current_price": 55.37,
+    "unrealized_pl": -56.020005,
+    "unrealized_pct": -0.712
   },
   {
     "id": "T1216-HRMY-31508",
     "symbol": "HRMY",
     "side": "long",
-    "status": "submitted",
+    "status": "open",
     "created_at": "2026-12-16T14:31:48Z",
     "entry_date": "2026-12-16",
-    "qty": 216,
+    "qty": 216.0,
     "est_price": 36.21,
     "stop_price": 34.76,
     "take_profit_price": 38.74,
@@ -103,6 +109,56 @@
       "min_score": 0.3
     },
     "entry_order_id": "e75a6860-522c-4371-aa4e-f1d1ec8efc0f",
+    "bracket": true,
+    "entry_price": 36.54,
+    "opened_at": "2026-12-16T14:33:24.855515649Z",
+    "entry_notional": 7892.64,
+    "current_price": 35.88,
+    "unrealized_pl": -142.56,
+    "unrealized_pct": -1.806
+  },
+  {
+    "id": "T1216-MU-31694",
+    "symbol": "MU",
+    "side": "long",
+    "status": "submitted",
+    "created_at": "2026-12-16T14:34:54Z",
+    "entry_date": "2026-12-16",
+    "qty": 9,
+    "est_price": 794.78,
+    "stop_price": 762.99,
+    "take_profit_price": 850.41,
+    "exit_due": "2026-12-18",
+    "score": 0.3272,
+    "materiality": 0.85,
+    "confidence": 0.7,
+    "trust_at_entry": 0.55,
+    "sector": "Information Technology",
+    "event_type": "strategic_partnership",
+    "reason": "Micron entered into strategic agreements with Apple involving an $8.5 billion financial commitment for custom memory solutions for Apple's 5G modems on Dec 16, 2026 via Benzinga. This massive binding long-term deal guarantees significant high-margin revenue growth and secures Micron's positioning in tier-1 smartphone modems.",
+    "risks": "Modem production delays or broad tech sector selling could dampen multi-day upside momentum.",
+    "sources": [
+      "benzinga"
+    ],
+    "events": [
+      {
+        "id": "alp-145520961",
+        "source": "benzinga",
+        "source_name": "Benzinga (via Alpaca News)",
+        "headline": "Micron and Apple Expand Strategic Partnership with $8.5 Billion Commitment",
+        "url": "https://www.globenewswire.com/news-release/2026/12/16/3422694/14450/en/micron-and-apple-expand-partnership-with-american-made-memory.html",
+        "published_at": "2026-12-16T14:31:36Z"
+      }
+    ],
+    "spy_entry": 691.99,
+    "rules_snapshot": {
+      "max_position_pct": 10.0,
+      "max_hold_days": 3,
+      "stop_loss_pct": 4.0,
+      "take_profit_pct": 7.0,
+      "min_score": 0.3
+    },
+    "entry_order_id": "32b051df-d8e4-4b56-99f4-b038f2d667b9",
     "bracket": true
   }
 ]
