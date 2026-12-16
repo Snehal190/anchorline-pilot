@@ -76,6 +76,13 @@
       "seconds": 2.8,
       "placed": 0,
       "emails": 0
+    },
+    {
+      "t": "2026-12-16T16:19:59Z",
+      "phase": "intraday",
+      "seconds": 49.7,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [
@@ -129,7 +136,7 @@
       "detail": "<179743333187.60211.17716739305020995604@anchorline.pilot>"
     }
   ],
-  "last_news_scan": "2026-12-16T15:59:19Z",
+  "last_news_scan": "2026-12-16T16:19:12Z",
   "plan": {
     "date": "2026-12-16",
     "executed": true,
@@ -263,5 +270,6 @@
     }
   ],
   "report_day": "2026-12-16",
-  "last_report_at": "2026-12-16T15:02:18Z"
+  "last_report_at": "2026-12-16T15:02:18Z",
+  "protection_mode": false
 }
