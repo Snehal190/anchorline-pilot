@@ -1,5 +1,17 @@
 [
   {
+    "id": "sec-afddbbd202a125b9",
+    "t": "2026-12-16T19:26:06Z",
+    "headline": "ALBANY INNOVATIVE MATERIALS, INC. /DE/ filed an 8-K: Item 5.02 (Director/officer change); Item 9.01 (other)",
+    "source": "SEC EDGAR 8-K filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm",
+    "symbol": "AIN",
+    "verdict": "avoid",
+    "score": 0.015,
+    "change_pct": 1.57,
+    "note": "Albany Innovative Materials filed an SEC Form 8-K on December 16, 2026, reporting a leadership update under Item 5.02. Executive and director changes are routine corporate governance events that typic"
+  },
+  {
     "id": "alp-145818824",
     "t": "2026-12-16T19:03:19Z",
     "headline": "Stifel Maintains Hold Rating on Warby Parker, Lowers Price Target to $22",
@@ -1200,6 +1212,42 @@
     "note": "On December 16, 2026, Scotiabank raised its price target on Alliant Energy from $73 to $77 according to Benzinga. Incremental price target tweaks by single sell-side analysts on utility stocks general"
   },
   {
+    "id": "alp-145856011",
+    "t": "2026-12-16T19:31:29Z",
+    "headline": "Jefferies Maintains Buy Rating on MercadoLibre",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.moomoo.com/news/post/1007761434/jefferies-maintains-mercadolibre-melius-with-buy-rating",
+    "symbol": "MELI",
+    "verdict": "not shortlisted",
+    "score": null,
+    "change_pct": null,
+    "note": ""
+  },
+  {
+    "id": "prn-587f1bad00a84e7e",
+    "t": "2026-12-16T19:14:00Z",
+    "headline": "Medline's Mpower\u2122 demonstrates measurable impact across healthcare supply chains",
+    "source": "PR Newswire (company press release)",
+    "url": "https://www.prnewswire.com/news-releases/medlines-mpower-demonstrates-measurable-impact-across-healthcare-supply-chains-302969743.html",
+    "symbol": "MLDN",
+    "verdict": "not shortlisted",
+    "score": null,
+    "change_pct": null,
+    "note": ""
+  },
+  {
+    "id": "sec-ba0bf88c5ac9cf6d",
+    "t": "2026-12-16T19:06:59Z",
+    "headline": "FIRST FINANCIAL CORP /IN/ filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
+    "source": "SEC EDGAR 8-K filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm",
+    "symbol": "THFF",
+    "verdict": "not shortlisted",
+    "score": null,
+    "change_pct": null,
+    "note": ""
+  },
+  {
     "id": "alp-145818826",
     "t": "2026-12-16T19:03:39Z",
     "headline": "Archer Aviation Partners with UAE's GANS to Test ZEE AI Platform",
@@ -1386,54 +1434,6 @@
     "source": "Benzinga (via Alpaca News)",
     "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
     "symbol": "TTD",
-    "verdict": "not shortlisted",
-    "score": null,
-    "change_pct": null,
-    "note": ""
-  },
-  {
-    "id": "alp-145817470",
-    "t": "2026-12-16T19:02:42Z",
-    "headline": "SOLV Energy Partners with Gritt AI for Robotic Solar Construction",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://cleantechnica.com/2026/12/16/ai-robots-solar-farms-fast-construction-worker-safety/",
-    "symbol": "MWH",
-    "verdict": "not shortlisted",
-    "score": null,
-    "change_pct": null,
-    "note": ""
-  },
-  {
-    "id": "alp-145817469",
-    "t": "2026-12-16T19:02:42Z",
-    "headline": "Truist Securities Adjusts Matador Resources Price Target to $60",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.moomoo.com/hans/news/flash/1007781391/matador-resources-company-truist-securities-cuts-target-price-to-60",
-    "symbol": "MTDR",
-    "verdict": "not shortlisted",
-    "score": null,
-    "change_pct": null,
-    "note": ""
-  },
-  {
-    "id": "alp-145817468",
-    "t": "2026-12-16T19:02:42Z",
-    "headline": "Viking Celebrates Europe's Christmas Market Season",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://ceo.ca/newsroom?id=ed281b4d77db",
-    "symbol": "VIK",
-    "verdict": "not shortlisted",
-    "score": null,
-    "change_pct": null,
-    "note": ""
-  },
-  {
-    "id": "alp-145817467",
-    "t": "2026-12-16T19:02:41Z",
-    "headline": "Brittany Straitton Named to Level5 Strategy's Inaugural Women Who Shape Strategy List",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.newswire.ca/news-releases/level5-strategy-names-nine-leaders-to-its-inaugural-women-who-shape-strategy-list-827886966.html",
-    "symbol": "CTC",
     "verdict": "not shortlisted",
     "score": null,
     "change_pct": null,
