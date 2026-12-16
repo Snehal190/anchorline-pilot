@@ -89,8 +89,8 @@ def size_and_buy(cands, rules, ledger, day_count, max_new):
             c["skip"] = "not tradable on Alpaca"
             continue
         snap = alpaca.snapshots([c["symbol"]]).get(c["symbol"])
-        price = alpaca.last_price(snap) or c["price"]
-        prev_close = ((snap or {}).get("prevDailyBar") or {}).get("c")
+        price, prev_close, _ = alpaca.bar_info(snap)
+        price = price or c["price"]
         if prev_close and (price / prev_close - 1) * 100 > rules["max_chase_pct"]:
             c["skip"] = f"moved {(price/prev_close-1)*100:.1f}% before we could buy (chasing limit)"
             continue

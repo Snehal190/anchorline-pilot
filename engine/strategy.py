@@ -78,10 +78,7 @@ def _market_filter(by_sym, rules, held):
     keep, dropped = {}, []
     for sym, its in by_sym.items():
         sn = snaps.get(sym)
-        price = alpaca.last_price(sn)
-        prev = ((sn or {}).get("prevDailyBar") or {})
-        prev_close = prev.get("c")
-        dollar_vol = (prev.get("v") or 0) * (prev_close or 0)
+        price, prev_close, dollar_vol = alpaca.bar_info(sn)
         if sym not in held:
             if not price:
                 dropped.append((sym, "no price data"))

@@ -129,6 +129,31 @@ def last_price(snap):
     return None
 
 
+# The free IEX feed reports roughly 2-5% of consolidated US volume; scale it to estimate the whole market.
+IEX_VOLUME_SHARE = 0.03
+
+
+def bar_info(snap):
+    """(price, prior_close, est_dollar_volume) from a snapshot. Before today's open the latest
+    daily bar is yesterday's, so the prior close is that bar's close, not prevDailyBar's."""
+    if not snap:
+        return None, None, 0.0
+    from .util import now_et
+    price = last_price(snap)
+    daily = snap.get("dailyBar") or {}
+    prev = snap.get("prevDailyBar") or {}
+    today = now_et().strftime("%Y-%m-%d")
+    daily_day = (daily.get("t") or "")[:10]
+    if daily and daily_day and daily_day < today:
+        prior, vol_bar = daily.get("c"), daily
+    else:
+        prior, vol_bar = prev.get("c"), prev
+    dv = (vol_bar.get("v") or 0) * (vol_bar.get("vw") or vol_bar.get("c") or 0)
+    if config.ALPACA_FEED == "iex":
+        dv = dv / IEX_VOLUME_SHARE
+    return price, prior, dv
+
+
 def news(start_iso, end_iso=None, symbols=None, limit=50, max_pages=8):
     items, token = [], None
     for _ in range(max_pages):
