@@ -108,11 +108,15 @@ def main(phase=None):
             phase == "premarket" or (phase == "open" and in_window))
         if report_due:
             plan = []
-            if can_buy:
+            existing = state.get("plan") or {}
+            if can_buy and existing.get("date") == today:
+                plan = existing.get("items", [])  # plan is made once a day; only the report is retried
+                notes["quiet_reason"] = existing.get("quiet_reason")
+            elif can_buy:
                 buys, rejects, exits, evals, notes, items = scan_and_decide(state, rules, ledger, positions)
                 slots = max(0, rules["max_open_positions"] - len(positions))
                 plan = buys[:min(slots, rules["max_new_trades_per_day"])]
-                state["plan"] = {"date": today, "executed": False,
+                state["plan"] = {"date": today, "executed": False, "quiet_reason": notes.get("quiet_reason"),
                                  "items": [{k: v for k, v in c.items()} for c in plan]}
             elif not in_window:
                 notes["quiet_reason"] = "Outside the pilot window."

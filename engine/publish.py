@@ -6,7 +6,7 @@ import os
 
 def portfolio_history():
     try:
-        h = alpaca.get("/v2/account/portfolio/history", period="1M", timeframe="1H",
+        h = alpaca.get("/v2/account/portfolio/history", period="1W", timeframe="1H",
                        intraday_reporting="market_hours", pnl_reset="no_reset")
         pts = []
         for ts, eq in zip(h.get("timestamp") or [], h.get("equity") or []):

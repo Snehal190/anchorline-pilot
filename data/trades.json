@@ -1,0 +1,108 @@
+[
+  {
+    "id": "T1216-NGVT-31505",
+    "symbol": "NGVT",
+    "side": "long",
+    "status": "submitted",
+    "created_at": "2026-12-16T14:31:45Z",
+    "entry_date": "2026-12-16",
+    "qty": 141,
+    "est_price": 55.33,
+    "stop_price": 53.12,
+    "take_profit_price": 59.2,
+    "exit_due": "2026-12-18",
+    "score": 0.39,
+    "materiality": 0.8,
+    "confidence": 0.75,
+    "trust_at_entry": 0.65,
+    "sector": "Materials",
+    "event_type": "Divestiture & Share Buyback",
+    "reason": "Ingevity filed an 8-K on December 16, 2026, announcing the sale of its APT segment for up to $200 million in total consideration and authorizing a new $500 million share repurchase program. The major capital return authorization and strategic portfolio transformation provide strong structural tailwinds while the stock remains flat today.",
+    "risks": "Closing conditions for the APT segment sale could delay planned capital returns.",
+    "sources": [
+      "benzinga",
+      "sec_8k"
+    ],
+    "events": [
+      {
+        "id": "alp-145498205",
+        "source": "benzinga",
+        "source_name": "Benzinga (via Alpaca News)",
+        "headline": "Ingevity to Sell Advanced Polymer Technologies Division and Authorizes $500 Million Share Buyback",
+        "url": "https://www.marketscreener.com/news/ingevity-to-sell-advanced-polymer-technologies-division-approves-500-million-share-buyback-ce7850dfd089f22c",
+        "published_at": "2026-12-16T14:04:20Z"
+      },
+      {
+        "id": "sec-1d95fb7704fc9415",
+        "source": "sec_8k",
+        "source_name": "SEC EDGAR 8-K filing",
+        "headline": "Ingevity Corp filed an 8-K: Item 1.01 (Entry into a material agreement); Item 2.06 (Impairments); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1653477/000114036126048221/0001140361-26-048221-index.htm",
+        "published_at": "2026-12-16T11:05:20Z"
+      }
+    ],
+    "spy_entry": 691.49,
+    "rules_snapshot": {
+      "max_position_pct": 10.0,
+      "max_hold_days": 3,
+      "stop_loss_pct": 4.0,
+      "take_profit_pct": 7.0,
+      "min_score": 0.3
+    },
+    "entry_order_id": "8de842ab-1c99-49a0-97d6-a03f38aa6ccc",
+    "bracket": true
+  },
+  {
+    "id": "T1216-HRMY-31508",
+    "symbol": "HRMY",
+    "side": "long",
+    "status": "submitted",
+    "created_at": "2026-12-16T14:31:48Z",
+    "entry_date": "2026-12-16",
+    "qty": 216,
+    "est_price": 36.21,
+    "stop_price": 34.76,
+    "take_profit_price": 38.74,
+    "exit_due": "2026-12-18",
+    "score": 0.3412,
+    "materiality": 0.75,
+    "confidence": 0.7,
+    "trust_at_entry": 0.65,
+    "sector": "Healthcare",
+    "event_type": "Acquisition",
+    "reason": "Harmony Biosciences announced a definitive agreement on December 16, 2026, to acquire Neurelis for $585 million in cash, gaining market-leading acute seizure treatment VALTOCO ($311 million net sales in 2025). The transaction is immediately accretive to EPS and significantly expands Harmony's commercial epilepsy portfolio for a modest transaction multiple.",
+    "risks": "Integration of commercial operations and regulatory clearance timelines.",
+    "sources": [
+      "benzinga",
+      "sec_8k"
+    ],
+    "events": [
+      {
+        "id": "alp-145450328",
+        "source": "benzinga",
+        "source_name": "Benzinga (via Alpaca News)",
+        "headline": "Harmony Biosciences to Acquire Neurelis for $585 Million",
+        "url": "https://www.globenewswire.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html",
+        "published_at": "2026-12-16T12:32:37Z"
+      },
+      {
+        "id": "sec-c8447c52a731092b",
+        "source": "sec_8k",
+        "source_name": "SEC EDGAR 8-K filing",
+        "headline": "Harmony Biosciences Holdings, Inc. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+        "published_at": "2026-12-16T12:30:16Z"
+      }
+    ],
+    "spy_entry": 691.49,
+    "rules_snapshot": {
+      "max_position_pct": 10.0,
+      "max_hold_days": 3,
+      "stop_loss_pct": 4.0,
+      "take_profit_pct": 7.0,
+      "min_score": 0.3
+    },
+    "entry_order_id": "e75a6860-522c-4371-aa4e-f1d1ec8efc0f",
+    "bracket": true
+  }
+]
