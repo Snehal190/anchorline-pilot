@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:50:07Z",
+  "generated_at": "2026-12-16T20:35:19Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99242.63,
+    "equity": 99263.35,
     "cash": 87154.79,
     "start": 100000.0,
-    "return_pct": -0.7573699999999906,
-    "pnl": -757.3699999999953,
-    "positions_value": 12087.840000000011,
-    "cash_pct": 87.81991166497703,
+    "return_pct": -0.7366499999999943,
+    "pnl": -736.6499999999942,
+    "positions_value": 12108.560000000012,
+    "cash_pct": 87.80158034158629,
     "status": "ACTIVE"
   },
   "stats": {
@@ -190,6 +190,10 @@
     {
       "t": 1797449400,
       "equity": -737.23
+    },
+    {
+      "t": 1797453000,
+      "equity": -727.17
     }
   ],
   "snapshots": [
@@ -290,6 +294,13 @@
       "cash": 87154.79,
       "spy": 696.65,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-16T20:35:19Z",
+      "equity": 99263.35,
+      "cash": 87154.79,
+      "spy": 697.23,
+      "phase": "close"
     }
   ],
   "spy_series": [
@@ -348,6 +359,10 @@
     {
       "t": "2026-12-16T19:50:06Z",
       "spy": 696.65
+    },
+    {
+      "t": "2026-12-16T20:35:19Z",
+      "spy": 697.23
     }
   ],
   "positions": [
@@ -355,21 +370,21 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.49,
-      "market_value": 4874.16,
-      "unrealized_pl": 22.08,
-      "unrealized_pct": 0.455,
-      "weight_pct": 4.911357145613734
+      "price": 26.495,
+      "market_value": 4875.08,
+      "unrealized_pl": 23.0,
+      "unrealized_pct": 0.47400000000000003,
+      "weight_pct": 4.911258787860776
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 801.52,
-      "market_value": 7213.68,
-      "unrealized_pl": 48.140001,
-      "unrealized_pct": 0.672,
-      "weight_pct": 7.2687311894092295
+      "price": 803.72,
+      "market_value": 7233.48,
+      "unrealized_pl": 67.940001,
+      "unrealized_pct": 0.9480000000000001,
+      "weight_pct": 7.287160870552928
     }
   ],
   "trades": [
@@ -544,9 +559,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 802.0,
-      "unrealized_pl": 52.460001,
-      "unrealized_pct": 0.732
+      "current_price": 803.72,
+      "unrealized_pl": 67.940001,
+      "unrealized_pct": 0.9480000000000001
     },
     {
       "id": "T1216-CRTO-39500",
@@ -587,9 +602,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.485,
-      "unrealized_pl": 21.16,
-      "unrealized_pct": 0.436
+      "current_price": 26.495,
+      "unrealized_pl": 23.0,
+      "unrealized_pct": 0.47400000000000003
     }
   ],
   "sources": [
@@ -842,6 +857,13 @@
         "seconds": 13.5,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-16T20:35:19Z",
+        "phase": "close",
+        "seconds": 18.0,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -918,7 +940,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-16T19:49:54Z",
+    "inbox_checked_at": "2026-12-16T20:35:02Z",
     "ignored_emails": 80
   },
   "quote": {
@@ -1651,26 +1673,26 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 696.65,
-      "change_pct": 1.18,
+      "price": 697.23,
+      "change_pct": 1.27,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 639.29,
-      "change_pct": 2.06,
+      "price": 640.68,
+      "change_pct": 2.28,
       "held": false
     },
     {
       "symbol": "CRTO",
-      "price": 26.49,
-      "change_pct": 5.69,
+      "price": 26.5,
+      "change_pct": 5.71,
       "held": true
     },
     {
       "symbol": "MU",
-      "price": 801.52,
-      "change_pct": 7.8,
+      "price": 803.8,
+      "change_pct": 8.11,
       "held": true
     }
   ],
@@ -1693,8 +1715,8 @@
       "by_purpose": {
         "news_evaluation": 0.268301
       },
-      "runs": 16,
-      "actions_minutes": 12.41
+      "runs": 17,
+      "actions_minutes": 12.71
     }
   ],
   "decisions": [
@@ -2317,6 +2339,18 @@
       "rejected": [],
       "bought": [],
       "quiet_reason": "Read 6 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: AIN at 0.01 \u2014 Albany Innovative Materials filed an SEC Form 8-K on December 16, 2026, reporting a leadership update under Item 5.02. Executive and director changes are routine corporate governance events that typically lack short-term",
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-16T20:35:19Z",
+      "phase": "close",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
       "market_note": null,
       "risk_actions": []
     }

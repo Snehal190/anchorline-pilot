@@ -191,9 +191,9 @@
     "entry_price": 796.171111,
     "opened_at": "2026-12-16T14:36:49.396067992Z",
     "entry_notional": 7165.54,
-    "current_price": 802.0,
-    "unrealized_pl": 52.460001,
-    "unrealized_pct": 0.732
+    "current_price": 803.72,
+    "unrealized_pl": 67.940001,
+    "unrealized_pct": 0.9480000000000001
   },
   {
     "id": "T1216-CRTO-39500",
@@ -241,8 +241,8 @@
     "entry_price": 26.37,
     "opened_at": "2026-12-16T16:45:01.525039809Z",
     "entry_notional": 4852.08,
-    "current_price": 26.485,
-    "unrealized_pl": 21.16,
-    "unrealized_pct": 0.436
+    "current_price": 26.495,
+    "unrealized_pl": 23.0,
+    "unrealized_pct": 0.47400000000000003
   }
 ]
