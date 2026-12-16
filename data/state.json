@@ -48,6 +48,13 @@
       "seconds": 43.4,
       "placed": 0,
       "emails": 0
+    },
+    {
+      "t": "2026-12-16T14:54:14Z",
+      "phase": "open",
+      "seconds": 16.1,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [
@@ -85,9 +92,16 @@
       "ok": false,
       "channel": "none",
       "detail": "resend: HTTP 403 for https://api.resend.com/emails: {\"message\":\"You can only send testing emails to your own email address (snehal_bandi@pg27.mesaschool.co). To send emails to other recipients, please"
+    },
+    {
+      "t": "2026-12-16T14:54:04Z",
+      "subject": "Anchorline pilot \u00b7 Wed 16 Dec \u00b7 3 bought, 2 planned \u00b7 portfolio -0.63%",
+      "ok": false,
+      "channel": "none",
+      "detail": "resend: HTTP 403 for https://api.resend.com/emails: {\"message\":\"You can only send testing emails to your own email address (snehal_bandi@pg27.mesaschool.co). To send emails to other recipients, please"
     }
   ],
-  "last_news_scan": "2026-12-16T14:53:06Z",
+  "last_news_scan": "2026-12-16T14:54:08Z",
   "plan": {
     "date": "2026-12-16",
     "executed": true,

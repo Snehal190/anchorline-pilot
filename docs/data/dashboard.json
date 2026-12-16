@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:53:35Z",
+  "generated_at": "2026-12-16T14:54:14Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99351.04,
+    "equity": 99358.19,
     "cash": 77078.63,
     "start": 100000.0,
-    "return_pct": -0.6489600000000095,
-    "pnl": -648.9600000000064,
-    "positions_value": 22272.40999999999,
-    "cash_pct": 77.58210684055246,
+    "return_pct": -0.6418099999999982,
+    "pnl": -641.8099999999977,
+    "positions_value": 22279.559999999998,
+    "cash_pct": 77.57652388796535,
     "status": "ACTIVE"
   },
   "stats": {
@@ -62,6 +62,13 @@
       "cash": 77078.63,
       "spy": 688.91,
       "phase": "open"
+    },
+    {
+      "t": "2026-12-16T14:54:13Z",
+      "equity": 99358.19,
+      "cash": 77078.63,
+      "spy": 689.12,
+      "phase": "open"
     }
   ],
   "spy_series": [
@@ -84,6 +91,10 @@
     {
       "t": "2026-12-16T14:53:34Z",
       "spy": 688.91
+    },
+    {
+      "t": "2026-12-16T14:54:13Z",
+      "spy": 689.12
     }
   ],
   "positions": [
@@ -95,17 +106,17 @@
       "market_value": 7638.84,
       "unrealized_pl": -253.8,
       "unrealized_pct": -3.216,
-      "weight_pct": 7.688736826509316
+      "weight_pct": 7.688183530718505
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 782.92,
-      "market_value": 7046.28,
-      "unrealized_pl": -119.259999,
-      "unrealized_pct": -1.664,
-      "weight_pct": 7.092306230513541
+      "price": 783.83,
+      "market_value": 7054.47,
+      "unrealized_pl": -111.069999,
+      "unrealized_pct": -1.55,
+      "weight_pct": 7.100038758757582
     },
     {
       "symbol": "NGVT",
@@ -115,7 +126,7 @@
       "market_value": 7585.8,
       "unrealized_pl": -277.390005,
       "unrealized_pct": -3.528,
-      "weight_pct": 7.635350369759593
+      "weight_pct": 7.634800915757422
     }
   ],
   "trades": [
@@ -167,9 +178,9 @@
       "entry_price": 55.767305,
       "opened_at": "2026-12-16T14:33:54.556168952Z",
       "entry_notional": 7863.19,
-      "current_price": 53.795,
-      "unrealized_pl": -278.095005,
-      "unrealized_pct": -3.537
+      "current_price": 53.8,
+      "unrealized_pl": -277.390005,
+      "unrealized_pct": -3.528
     },
     {
       "id": "T1216-HRMY-31508",
@@ -219,9 +230,9 @@
       "entry_price": 36.54,
       "opened_at": "2026-12-16T14:33:24.855515649Z",
       "entry_notional": 7892.64,
-      "current_price": 35.84,
-      "unrealized_pl": -151.2,
-      "unrealized_pct": -1.916
+      "current_price": 35.365,
+      "unrealized_pl": -253.8,
+      "unrealized_pct": -3.216
     },
     {
       "id": "T1216-MU-31694",
@@ -262,9 +273,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 780.6546,
-      "unrealized_pl": -139.648599,
-      "unrealized_pct": -1.949
+      "current_price": 785.25,
+      "unrealized_pl": -98.289999,
+      "unrealized_pct": -1.3719999999999999
     }
   ],
   "sources": [
@@ -417,6 +428,13 @@
         "seconds": 43.4,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-16T14:54:14Z",
+        "phase": "open",
+        "seconds": 16.1,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -454,6 +472,13 @@
         "ok": false,
         "channel": "none",
         "detail": "resend: HTTP 403 for https://api.resend.com/emails: {\"message\":\"You can only send testing emails to your own email address (snehal_bandi@pg27.mesaschool.co). To send emails to other recipients, please"
+      },
+      {
+        "t": "2026-12-16T14:54:04Z",
+        "subject": "Anchorline pilot \u00b7 Wed 16 Dec \u00b7 3 bought, 2 planned \u00b7 portfolio -0.63%",
+        "ok": false,
+        "channel": "none",
+        "detail": "resend: HTTP 403 for https://api.resend.com/emails: {\"message\":\"You can only send testing emails to your own email address (snehal_bandi@pg27.mesaschool.co). To send emails to other recipients, please"
       }
     ],
     "errors": [
@@ -478,7 +503,7 @@
       }
     ],
     "inbox_status": "inbox not configured (SYSTEM_EMAIL / GMAIL_APP_PASSWORD)",
-    "inbox_checked_at": "2026-12-16T14:52:51Z",
+    "inbox_checked_at": "2026-12-16T14:53:58Z",
     "ignored_emails": 0
   },
   "news_feed": [
@@ -582,14 +607,14 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 688.91,
-      "change_pct": 0.06,
+      "price": 689.12,
+      "change_pct": 0.09,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 631.12,
-      "change_pct": 0.76,
+      "price": 631.61,
+      "change_pct": 0.83,
       "held": false
     },
     {
@@ -600,8 +625,8 @@
     },
     {
       "symbol": "MU",
-      "price": 782.38,
-      "change_pct": 5.23,
+      "price": 784.25,
+      "change_pct": 5.48,
       "held": true
     },
     {
@@ -630,8 +655,8 @@
       "by_purpose": {
         "news_evaluation": 0.129516
       },
-      "runs": 7,
-      "actions_minutes": 7.06
+      "runs": 8,
+      "actions_minutes": 7.33
     }
   ],
   "decisions": [
@@ -895,6 +920,18 @@
       "bought": [],
       "quiet_reason": "Read 10 items and assessed 6 stocks. None cleared the bar (score \u2265 0.30). Closest: LMT at 0.08 \u2014 On December 16, 2026, Benzinga reported that Morgan Stanley reduced its price target on Lockheed Martin from $835 to $696, while retaining an Overweight rating. Analyst price target cuts create slight downside pressure r",
       "market_note": "Evaluated candidate stocks from recent news and regulatory filings. No immediate high-materiality positive catalysts warranting long entry were identified.",
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-16T14:54:14Z",
+      "phase": "open",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "No new company news or filings arrived since the last check.",
+      "market_note": null,
       "risk_actions": []
     }
   ],

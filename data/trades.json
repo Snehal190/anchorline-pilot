@@ -54,9 +54,9 @@
     "entry_price": 55.767305,
     "opened_at": "2026-12-16T14:33:54.556168952Z",
     "entry_notional": 7863.19,
-    "current_price": 53.795,
-    "unrealized_pl": -278.095005,
-    "unrealized_pct": -3.537
+    "current_price": 53.8,
+    "unrealized_pl": -277.390005,
+    "unrealized_pct": -3.528
   },
   {
     "id": "T1216-HRMY-31508",
@@ -113,9 +113,9 @@
     "entry_price": 36.54,
     "opened_at": "2026-12-16T14:33:24.855515649Z",
     "entry_notional": 7892.64,
-    "current_price": 35.84,
-    "unrealized_pl": -151.2,
-    "unrealized_pct": -1.916
+    "current_price": 35.365,
+    "unrealized_pl": -253.8,
+    "unrealized_pct": -3.216
   },
   {
     "id": "T1216-MU-31694",
@@ -163,8 +163,8 @@
     "entry_price": 796.171111,
     "opened_at": "2026-12-16T14:36:49.396067992Z",
     "entry_notional": 7165.54,
-    "current_price": 780.6546,
-    "unrealized_pl": -139.648599,
-    "unrealized_pct": -1.949
+    "current_price": 785.25,
+    "unrealized_pl": -98.289999,
+    "unrealized_pct": -1.3719999999999999
   }
 ]
