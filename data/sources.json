@@ -4,12 +4,21 @@
     "kind": "Regulator filing (primary)",
     "prior": 0.65,
     "a": 3.9000000000000004,
-    "b": 2.0999999999999996,
-    "trades": 0,
+    "b": 4.1,
+    "trades": 1,
     "wins": 0,
-    "losses": 0,
-    "sum_alpha": 0.0,
-    "history": []
+    "losses": 1,
+    "sum_alpha": -5.164,
+    "history": [
+      {
+        "t": "2026-12-16T15:32:38Z",
+        "trade": "T1216-HRMY-31508",
+        "symbol": "HRMY",
+        "alpha_pct": -5.164,
+        "trust_before": 0.65,
+        "trust_after": 0.4875
+      }
+    ]
   },
   "prnewswire": {
     "name": "PR Newswire",
@@ -28,12 +37,21 @@
     "kind": "Financial newswire (secondary)",
     "prior": 0.55,
     "a": 3.3000000000000003,
-    "b": 2.6999999999999997,
-    "trades": 0,
+    "b": 4.699999999999999,
+    "trades": 1,
     "wins": 0,
-    "losses": 0,
-    "sum_alpha": 0.0,
-    "history": []
+    "losses": 1,
+    "sum_alpha": -5.164,
+    "history": [
+      {
+        "t": "2026-12-16T15:32:38Z",
+        "trade": "T1216-HRMY-31508",
+        "symbol": "HRMY",
+        "alpha_pct": -5.164,
+        "trust_before": 0.55,
+        "trust_after": 0.4125
+      }
+    ]
   },
   "fed": {
     "name": "Federal Reserve",
