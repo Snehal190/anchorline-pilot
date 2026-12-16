@@ -524,5 +524,81 @@
     "quiet_reason": "Read 115 items and assessed 11 stocks. None cleared the bar (score \u2265 0.30). Closest: BRSL at 0.17 \u2014 Director Enrico Drago purchased 450,000 shares of Brightstar Lottery PLC for approximately $3.94 million at $8.76 per share, as disclosed via SEC Form 4 filing on December 16, 2026. Substantial open-market insider purcha",
     "market_note": "Evaluating 11 candidate equities. Identified one actionable high-conviction insider purchase event on BRSL (SEC Form 4 filing showing $3.94M purchase by director). Other candidates involve routine analyst rating changes, debt refinancings, or ticker mismatches in coverage.",
     "risk_actions": []
+  },
+  {
+    "t": "2026-12-16T19:06:38Z",
+    "phase": "intraday",
+    "items_read": 137,
+    "stocks_assessed": 43,
+    "top": [
+      {
+        "symbol": "TTC",
+        "action": "sell_if_held",
+        "score": 0.1925,
+        "reason": "The Toro Company reported record Q4 and FY26 financial results on December 16, 2026, per Benzinga, but its FY27 EPS outlook came in below consensus expectations. The soft forward guidance triggered a 3.3% decline in share price.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "QBTS",
+        "action": "buy",
+        "score": 0.184,
+        "reason": "D-Wave Quantum announced a $15 million purchase agreement with QuantumCT for a 17-qubit gate-model quantum computer on December 16, 2026, via Benzinga. This marks the company's first commercial sale of a gate-model system, providing significant revenue potenti",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "KOD",
+        "action": "avoid",
+        "score": 0.1798,
+        "reason": "Kodiak Sciences announced a proposed public offering of common stock on December 16, 2026, via Benzinga. Public equity offerings create share dilution and typically put immediate downward pressure on share prices.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "APLD",
+        "action": "avoid",
+        "score": 0.1523,
+        "reason": "Wells Fargo drastically reduced its price target on Applied Digital from $55 to $18 on December 16, 2026, while retaining a Buy rating, per Benzinga. A steep price target cut signals reduced short-term growth expectations.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "MDB",
+        "action": "avoid",
+        "score": 0.1111,
+        "reason": "Mizuho Securities lowered MongoDB's price target to $400 from $460 while maintaining a Buy rating on December 16, 2026, per Benzinga. Target price reductions generally exert mild downward sentiment on growth software equities.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "FLG",
+        "action": "avoid",
+        "score": 0.11,
+        "reason": "Liberty 77 Capital, affiliated with director Steven Mnuchin, disclosed acquiring $50.1 million of Flagstar Bank shares on December 16, 2026, via Benzinga. While sizable insider buying is positive, the transaction reflects ongoing institutional backing already ",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "BBIO",
+        "action": "avoid",
+        "score": 0.0635,
+        "reason": "BridgeBio Pharma CEO Neil Kumar sold 39,951 shares of common stock according to an SEC Form 4 filing reported by Benzinga on December 16, 2026. Routine executive share sales generally reflect personal portfolio management rather than fundamental shifts.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "GLXY",
+        "action": "avoid",
+        "score": 0.0635,
+        "reason": "Avalanche Treasury Corp. amended its loan agreement with Galaxy Digital Inc. to increase principal and adjust terms on December 16, 2026, according to Benzinga. Routine credit facility amendments do not provide a strong short-term bullish catalyst.",
+        "source": "benzinga"
+      }
+    ],
+    "rejected": [
+      {
+        "symbol": "QBTS",
+        "score": 0.184,
+        "why": "score 0.18 below threshold 0.30",
+        "reason": "D-Wave Quantum announced a $15 million purchase agreement with QuantumCT for a 17-qubit gate-model quantum computer on December 16, 2026, via Benzinga. This marks the company's first commercial sale of a gate-model system, providing significant revenue potential relative to its current revenue base."
+      }
+    ],
+    "bought": [],
+    "quiet_reason": "Read 137 items and assessed 43 stocks. None cleared the bar (score \u2265 0.30). Closest: TTC at 0.19 \u2014 The Toro Company reported record Q4 and FY26 financial results on December 16, 2026, per Benzinga, but its FY27 EPS outlook came in below consensus expectations. The soft forward guidance triggered a 3.3% decline in shar",
+    "market_note": " overall cautious macro backdrop with bond market warnings; selective evaluation of single-stock catalysts.",
+    "risk_actions": []
   }
 ]

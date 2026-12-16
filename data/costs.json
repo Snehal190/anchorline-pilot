@@ -1,14 +1,14 @@
 {
   "2026-12-16": {
-    "gemini_calls": 12,
-    "input_tokens": 43020,
-    "output_tokens": 22166,
-    "thought_tokens": 36877,
-    "gemini_usd": 0.198639,
+    "gemini_calls": 15,
+    "input_tokens": 51913,
+    "output_tokens": 29486,
+    "thought_tokens": 50202,
+    "gemini_usd": 0.265021,
     "by_purpose": {
-      "news_evaluation": 0.198639
+      "news_evaluation": 0.265021
     },
-    "runs": 14,
-    "actions_minutes": 10.33
+    "runs": 15,
+    "actions_minutes": 12.18
   }
 }
