@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
+<div id="ticker"></div>
 <div class="wrap" id="app"><div class="empty">Loading…</div></div>
 <script src="assets/app.js"></script>
 <script>
@@ -38,6 +39,8 @@
   </header>
   <section class="rise d1"><div class="sec-head"><div><div class="eyebrow">01 / Performance</div><h2>Growth since the start</h2></div></div>
     <div class="panel" id="chart"></div></section>
+  <section><div class="sec-head"><div><div class="eyebrow">01b / Today's news</div><h2>What moved the decisions</h2></div></div>
+    <div id="cards"></div></section>
   <section><div class="sec-head"><div><div class="eyebrow">02 / At a glance</div><h2>The headlines</h2></div></div>
     <div class="bento">
       <div class="card"><div class="idx">01 / Best trade</div><div class="big">${best && best.pnl > 0 ? esc(best.symbol) : "—"}</div><div class="sub">${best && best.pnl > 0 ? money(best.pnl) + " · " + pct(best.return_pct) : "no winners yet"}</div></div>
@@ -48,7 +51,9 @@
         <div class="sub" style="margin-top:12px;line-height:1.8;color:#E2E8F0;font-family:var(--sans);font-size:15px">The committee's biggest fear is one bad call wiping out the portfolio. So every position is capped at ${r.max_position_pct}% of the portfolio, cut automatically at −${r.stop_loss_pct}%, and sold within ${r.max_hold_days} trading days. A quiet day can pass with no trade: a trade without a good reason is worse than none.</div></div>
     </div></section>
   ` + footer(d);
+  document.getElementById("ticker").innerHTML = AL.marquee(d);
   lineChart(document.getElementById("chart"), d);
+  AL.flashcards(document.getElementById("cards"), d, 12);
 })();
 </script>
 </body>

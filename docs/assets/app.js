@@ -97,5 +97,39 @@ window.AL = (function () {
     return `<small>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${h}</a>` : h} — ${esc(ev.source_name || "")}, ${esc(date(ev.published_at))}</small>`;
   }
 
-  return { esc, money, pct, dir, date, day, load, nav, footer, lineChart, eventLink, safeUrl };
+  /* Moving bar at the top: market, holdings, then the latest headlines with the system's verdict. */
+  function marquee(d) {
+    const items = [];
+    (d.ticker || []).forEach((t) => items.push(`<span class="marquee-item"><b>${esc(t.symbol)}</b>${money(t.price)}<span class="${dir(t.change_pct)}">${pct(t.change_pct)}</span>${t.held ? '<span class="tag on">held</span>' : ""}</span>`));
+    (d.news_feed || []).slice(0, 18).forEach((n) => {
+      const u = safeUrl(n.url);
+      items.push(`<a class="marquee-item" ${u ? `href="${esc(u)}" target="_blank" rel="noopener noreferrer"` : ""}><b>${esc(n.symbol)}</b>${esc(n.headline.slice(0, 90))}${n.headline.length > 90 ? "…" : ""}<span class="tag${n.verdict === "buy" ? " on" : ""}">${esc(n.verdict)}</span></a>`);
+    });
+    if (!items.length) items.push('<span class="marquee-item">Waiting for the first run of the day…</span>');
+    const row = items.join("");
+    const dur = Math.max(40, items.length * 6);
+    return `<div class="marquee" role="region" aria-label="Live market and news ticker"><div class="marquee-track" style="--dur:${dur}s">${row}<span aria-hidden="true" style="display:contents">${row}</span></div></div>`;
+  }
+
+  /* Flashcards: one card per headline the system read, with its verdict and reasoning. */
+  function flashcards(el, d, limit = 24) {
+    const feed = (d.news_feed || []).slice(0, limit);
+    if (!feed.length) { el.innerHTML = '<div class="empty">News cards appear after the next run.</div>'; return; }
+    const groups = { all: "All", buy: "Bought", avoid: "Avoided", "not shortlisted": "Not shortlisted" };
+    const render = (f) => feed.filter((n) => f === "all" || n.verdict === f).map((n) => {
+      const u = safeUrl(n.url);
+      return `<article class="flash"><div class="top"><span class="sym">${esc(n.symbol)}</span><span class="tag${n.verdict === "buy" ? " on" : ""}">${esc(n.verdict)}${n.score != null ? " · " + n.score.toFixed(2) : ""}</span></div>
+        <h4>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.headline)}</a>` : esc(n.headline)}</h4>
+        ${n.note ? `<p>${esc(n.note)}</p>` : ""}
+        <div class="foot"><span>${esc(n.source)}</span><span>${esc(date(n.t))}</span></div></article>`;
+    }).join("") || '<div class="empty">None in this group.</div>';
+    el.innerHTML = `<div class="filters" role="group" aria-label="Filter news">${Object.entries(groups).map(([k, v], i) => `<button type="button" data-f="${esc(k)}" aria-pressed="${i === 0}">${v}</button>`).join("")}</div>
+      <div class="cards" style="margin-top:18px">${render("all")}</div>`;
+    el.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => {
+      el.querySelectorAll(".filters button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      el.querySelector(".cards").innerHTML = render(b.dataset.f);
+    }));
+  }
+
+  return { esc, money, pct, dir, date, day, load, nav, footer, lineChart, eventLink, safeUrl, marquee, flashcards };
 })();

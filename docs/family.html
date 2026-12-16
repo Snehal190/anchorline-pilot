@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
+<div id="ticker"></div>
 <div class="wrap" id="app"><div class="empty">Loading…</div></div>
 <script src="assets/app.js"></script>
 <script>
@@ -51,6 +52,7 @@
     <div class="panel scroll">${recent ? `<table><thead><tr><th>Stock</th><th class="num">Held</th><th class="num">Return</th><th class="num">Your P/L</th><th>Why it was bought</th></tr></thead><tbody>${recent}</tbody></table>` : '<div class="empty">No completed trades yet.</div>'}</div></section>
   <p class="note" style="margin-top:28px">${esc(d.families_note || "Family names and shares are illustrative for this pilot.")}</p>
   ` + footer(d);
+  document.getElementById("ticker").innerHTML = AL.marquee(d);
   lineChart(document.getElementById("chart"), d, k, "Your share");
 })();
 </script>

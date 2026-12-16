@@ -85,44 +85,54 @@ def _strip_quoted(text):
 
 
 def authenticated(msg, sender):
-    """Gmail stamps Authentication-Results. Accept only DMARC pass, or DKIM and SPF pass for the sender's domain."""
+    """Gmail stamps Authentication-Results on arrival. Accept DMARC pass, or DKIM pass signed by the
+    sender's domain, or SPF pass for the sender's domain. Anything else is treated as possibly forged."""
     domain = sender.split("@")[-1].lower()
     ar = " ".join(msg.get_all("Authentication-Results") or []).lower()
     if "dmarc=pass" in ar:
-        return True
-    return f"dkim=pass header.i=@{domain}" in ar and "spf=pass" in ar
+        return True, ar[:300]
+    if re.search(r"dkim=pass[^;]*header\.(i|d)=@?" + re.escape(domain), ar):
+        return True, ar[:300]
+    if re.search(r"spf=pass[^;]*smtp\.mailfrom=[^;\s]*@?" + re.escape(domain), ar):
+        return True, ar[:300]
+    return False, ar[:300] or "no Authentication-Results header"
 
 
-def fetch_new(seen_ids, limit=30):
-    """Messages in the system inbox from the last 7 days not processed before."""
+def fetch_new(seen_ids, trusted, since_days=7, limit=40):
+    """Opens only messages FROM a trusted address (searched on the server). Mail from anyone else is
+    never downloaded or read: only counted. Read-only, so nothing is marked as read."""
     if not (config.SYSTEM_EMAIL and config.GMAIL_APP_PASSWORD):
-        return [], "inbox not configured (SYSTEM_EMAIL / GMAIL_APP_PASSWORD)"
-    out = []
+        return [], 0, "inbox not configured (SYSTEM_EMAIL / GMAIL_APP_PASSWORD)"
+    out, others = [], 0
     try:
+        import datetime as _dt
         m = imaplib.IMAP4_SSL("imap.gmail.com", 993)
         m.login(config.SYSTEM_EMAIL, config.GMAIL_APP_PASSWORD)
         m.select("INBOX", readonly=True)
-        import datetime as _dt
-        since = (_dt.date.today() - _dt.timedelta(days=7)).strftime("%d-%b-%Y")
-        typ, data = m.search(None, f'(SINCE "{since}")')
-        ids = data[0].split()[-limit:]
-        for num in ids:
-            typ, msgdata = m.fetch(num, "(RFC822)")
-            msg = email.message_from_bytes(msgdata[0][1])
-            mid = msg.get("Message-ID") or f"num-{num.decode()}"
-            if mid in seen_ids:
-                continue
-            name, addr = parseaddr(msg.get("From", ""))
-            addr = addr.lower()
-            if addr == (config.SYSTEM_EMAIL or "").lower():
-                continue
-            out.append({
-                "message_id": mid, "from": addr, "from_name": _dec(name), "subject": _dec(msg.get("Subject")),
-                "date": msg.get("Date"), "body": _strip_quoted(_body(msg))[:6000],
-                "authenticated": authenticated(msg, addr),
-            })
+        since = (_dt.date.today() - _dt.timedelta(days=since_days)).strftime("%d-%b-%Y")
+        total = len(m.search(None, f'(SINCE "{since}")')[1][0].split())
+        mine = 0
+        for addr in trusted:
+            ids = m.search(None, f'(SINCE "{since}" FROM "{addr}")')[1][0].split()[-limit:]
+            mine += len(ids)
+            for num in ids:
+                hdr = m.fetch(num, "(BODY.PEEK[HEADER.FIELDS (MESSAGE-ID FROM)])")[1][0][1]
+                h = email.message_from_bytes(hdr)
+                mid = h.get("Message-ID") or f"num-{num.decode()}"
+                if mid in seen_ids:
+                    continue
+                _, from_addr = parseaddr(h.get("From", ""))
+                if from_addr.lower() != addr:  # server search is substring; require an exact match
+                    continue
+                msg = email.message_from_bytes(m.fetch(num, "(BODY.PEEK[])")[1][0][1])
+                ok, ar = authenticated(msg, from_addr.lower())
+                name, _ = parseaddr(msg.get("From", ""))
+                out.append({"message_id": mid, "from": from_addr.lower(), "from_name": _dec(name),
+                            "subject": _dec(msg.get("Subject")), "date": msg.get("Date"),
+                            "body": _strip_quoted(_body(msg))[:6000], "authenticated": ok, "auth_results": ar})
+        others = max(0, total - mine)
         m.logout()
-        return out, ""
+        return out, others, ""
     except Exception as e:
         log("imap error", e)
-        return out, f"inbox error: {e}"
+        return out, others, f"inbox error: {e}"

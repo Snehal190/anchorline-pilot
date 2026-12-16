@@ -47,12 +47,9 @@ def parse_iso(s):
     if not s:
         return None
     s = s.replace("Z", "+00:00")
-    # Alpaca sometimes returns nanoseconds; trim to microseconds.
-    if "." in s:
-        head, rest = s.split(".", 1)
-        frac = "".join(ch for ch in rest if ch.isdigit())
-        tz = rest[len(frac):]
-        s = f"{head}.{frac[:6]}{tz}"
+    # Alpaca returns up to nanoseconds; Python accepts at most 6 fractional digits.
+    import re as _re
+    s = _re.sub(r"\.(\d+)", lambda m: "." + m.group(1)[:6].ljust(6, "0"), s, count=1)
     dt = datetime.fromisoformat(s)
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=UTC)

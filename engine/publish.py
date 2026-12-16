@@ -18,6 +18,45 @@ def portfolio_history():
         return []
 
 
+SCHEDULE = ("Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec "
+            "(GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their "
+            "holding limit are sold before the close.")
+
+
+def system_info():
+    st = load("state.json", {})
+    em = load("emails.json", {})
+    return {
+        "system_email": config.SYSTEM_EMAIL,
+        "karthik_email": ", ".join(config.TRUSTED_SENDERS),
+        "schedule": SCHEDULE,
+        "report_time": "19:00 IST (08:30 New York), before the US open",
+        "runs": (st.get("runs") or [])[-25:],
+        "reports": (st.get("reports") or [])[-15:],
+        "errors": (st.get("errors") or [])[-10:],
+        "alerts": (st.get("alert_log") or [])[-10:],
+        "inbox_status": em.get("inbox_status", "not checked yet"),
+        "inbox_checked_at": em.get("checked_at"),
+        "ignored_emails": em.get("ignored_count", 0),
+    }
+
+
+def ticker(positions):
+    """Moving bar: S&P 500 plus every held stock with its change."""
+    out = []
+    try:
+        syms = ["SPY", "QQQ"] + sorted((positions or {}).keys())
+        snaps = alpaca.snapshots(syms) if alpaca.configured() else {}
+        for s in syms:
+            price, prior, _ = alpaca.bar_info(snaps.get(s))
+            if price and prior:
+                out.append({"symbol": s, "price": round(price, 2), "change_pct": round((price / prior - 1) * 100, 2),
+                            "held": s in (positions or {})})
+    except Exception as e:
+        log("ticker failed", e)
+    return out
+
+
 def build(ledger, account, rules, positions):
     fams = load("families.json", {"families": []})["families"]
     equity = float(account["equity"]) if account else rules["starting_capital"]
@@ -62,11 +101,14 @@ def build(ledger, account, rules, positions):
                      "trust": v["a"] / (v["a"] + v["b"]), "trades": v["trades"], "wins": v["wins"],
                      "losses": v["losses"], "history": v["history"][-30:]} for k, v in src.items()],
         "rules": {k: rules.get(k) for k in config.DEFAULT_RULES},
-        "report_recipients": [mask_email(x) for x in config.REPORT_TO + (rules.get("report_to_extra") or [])],
+        "report_recipients": config.REPORT_TO + (rules.get("report_to_extra") or []),
+        "system": system_info(),
+        "news_feed": sorted(load("news_feed.json", []), key=lambda f: f.get("t") or "", reverse=True)[:60],
+        "ticker": ticker(positions),
         "immutable": config.IMMUTABLE,
         "change_log": rules.get("change_log", []),
         "emails": [{k: e.get(k) for k in ("received_at", "from", "subject", "category", "summary", "action",
-                                          "applied", "refused", "trusted")} for e in emails[-40:]],
+                                          "applied", "refused", "trusted", "reply_sent")} for e in emails[-40:]],
         "costs": [{"date": d, **v} for d, v in sorted(costs.items())],
         "decisions": decisions[-30:],
         "families": fams,

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "sec-456d35fd00202466",
+    "t": "2026-12-16T14:52:27Z",
+    "headline": "Vylor Inc. filed an 8-K: Item 8.01 (Other events)",
+    "source": "SEC EDGAR 8-K filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526498698/0001193125-26-498698-index.htm",
+    "symbol": "VYLR",
+    "verdict": "avoid",
+    "score": 0.0488,
+    "change_pct": -0.24,
+    "note": "Vylor Inc. filed a Form 8-K under Item 8.01 on December 16, 2026. Generic Item 8.01 filings without concrete financial impact details do not provide a clear actionable upside catalyst."
+  },
+  {
+    "id": "alp-145524942",
+    "t": "2026-12-16T14:35:38Z",
+    "headline": "Morgan Stanley Involved in AS Watson Group IPO Preparations",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://themalaysianreserve.com/2026/12/16/ck-hutchisons-as-watson-said-to-be-planning-ipo-filings-by-year-end/",
+    "symbol": "MS",
+    "verdict": "avoid",
+    "score": 0.055,
+    "change_pct": 0.27,
+    "note": "On December 16, 2026, Benzinga reported Morgan Stanley's involvement in AS Watson Group IPO preparations and its advisory role in the $1.2 billion acquisition of Reservoir Media. While positive for fe"
+  },
+  {
+    "id": "alp-145524941",
+    "t": "2026-12-16T14:35:38Z",
+    "headline": "Morgan Stanley & Co. LLC Serves as Financial Advisor in Reservoir Media Acquisition",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.prnewswire.com/news-releases/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-billion-302968719.html",
+    "symbol": "MS",
+    "verdict": "avoid",
+    "score": 0.055,
+    "change_pct": 0.27,
+    "note": "On December 16, 2026, Benzinga reported Morgan Stanley's involvement in AS Watson Group IPO preparations and its advisory role in the $1.2 billion acquisition of Reservoir Media. While positive for fe"
+  },
+  {
+    "id": "alp-145522960",
+    "t": "2026-12-16T14:33:55Z",
+    "headline": "Morgan Stanley Adjusts Price Target on Lockheed Martin to $696 From $835",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lockheed-martin-to-696-from-835-keeps-overweight-rating-ce7850dcd888f323",
+    "symbol": "LMT",
+    "verdict": "avoid",
+    "score": 0.0825,
+    "change_pct": -1.73,
+    "note": "On December 16, 2026, Benzinga reported that Morgan Stanley reduced its price target on Lockheed Martin from $835 to $696, while retaining an Overweight rating. Analyst price target cuts create slight"
+  },
+  {
+    "id": "alp-145522959",
+    "t": "2026-12-16T14:33:48Z",
+    "headline": "TPG Co-Leads $4 Billion Funding Round for Databricks",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
+    "symbol": "TPG",
+    "verdict": "avoid",
+    "score": 0.0688,
+    "change_pct": -0.18,
+    "note": "On December 16, 2026, Benzinga reported that TPG co-led a $4 billion funding round for Databricks. Participating in venture or growth equity rounds is standard operational business for alternative ass"
+  },
+  {
+    "id": "alp-145522958",
+    "t": "2026-12-16T14:33:48Z",
+    "headline": "TPG Participates in Funding Round for Ramp",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
+    "symbol": "TPG",
+    "verdict": "avoid",
+    "score": 0.0688,
+    "change_pct": -0.18,
+    "note": "On December 16, 2026, Benzinga reported that TPG co-led a $4 billion funding round for Databricks. Participating in venture or growth equity rounds is standard operational business for alternative ass"
+  },
+  {
+    "id": "alp-145522957",
+    "t": "2026-12-16T14:33:16Z",
+    "headline": "T. Rowe Price Leads $4 Billion Funding Round for Databricks",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
+    "symbol": "TROW",
+    "verdict": "avoid",
+    "score": 0.055,
+    "change_pct": -2.75,
+    "note": "On December 16, 2026, Benzinga reported T. Rowe Price co-led a $4 billion funding round for Databricks. Asset management participation in private growth rounds is routine portfolio deployment and rare"
+  },
+  {
+    "id": "alp-145522956",
+    "t": "2026-12-16T14:33:06Z",
+    "headline": "Scotiabank Adjusts Price Target on Alliant Energy to $77 From $73",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-alliant-energy-to-77-from-73-ce7850dcd98aff27",
+    "symbol": "LNT",
+    "verdict": "avoid",
+    "score": 0.0605,
+    "change_pct": -0.65,
+    "note": "On December 16, 2026, Scotiabank raised its price target on Alliant Energy from $73 to $77 according to Benzinga. Incremental price target tweaks by single sell-side analysts on utility stocks general"
+  }
+]

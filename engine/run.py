@@ -43,6 +43,7 @@ def scan_and_decide(state, rules, ledger, held):
     traded_today |= {t["symbol"] for t in ledger if t["status"] == "closed"
                      and (t.get("closed_at") or "")[:10] == now_utc().strftime("%Y-%m-%d")}
     buys, rejects, exits = strategy.screen(evals, rules, set(held), traded_today)
+    save_news_feed(items, evals, buys)
     notes["source_errors"] = errors
     if not buys:
         if not items:
@@ -59,6 +60,29 @@ def scan_and_decide(state, rules, ledger, held):
     return buys, rejects, exits, evals, notes, items
 
 
+def save_news_feed(items, evals, buys):
+    """Latest news for the dashboard's ticker and flashcards, with the system's verdict where it has one."""
+    verdict = {e["symbol"]: e for e in evals}
+    bought = {b["symbol"] for b in buys}
+    feed = load("news_feed.json", [])
+    fresh = []
+    for it in items[:150]:
+        if it["kind"] != "company" or not it["symbols"]:
+            continue
+        sym = next((s for s in it["symbols"] if s in verdict), it["symbols"][0])
+        e = verdict.get(sym)
+        fresh.append({"id": it["id"], "t": it.get("published_at"), "headline": it["headline"][:220],
+                      "source": it["source_name"], "url": it.get("url"), "symbol": sym,
+                      "verdict": ("buy" if sym in bought else (e["action"] if e else "not shortlisted")),
+                      "score": e["score"] if e else None,
+                      "change_pct": round(e["change_pct"], 2) if e and e.get("change_pct") is not None else None,
+                      "note": (e["reason"][:200] if e else "")})
+    ids = {f["id"] for f in fresh}
+    feed = fresh + [f for f in feed if f["id"] not in ids]
+    feed.sort(key=lambda f: (f.get("score") is not None, f.get("t") or ""), reverse=True)
+    save("news_feed.json", feed[:120])
+
+
 def record_decision(phase, evals, rejects, placed, notes, items, actions):
     d = load("decisions.json", [])
     d.append({
@@ -73,6 +97,25 @@ def record_decision(phase, evals, rejects, placed, notes, items, actions):
         "risk_actions": actions or [],
     })
     save("decisions.json", d[-300:])
+
+
+def alert(state, kind, title, detail):
+    """Emails the system's own mailbox when something breaks (at most once per 2 hours per kind)."""
+    last = parse_iso((state.get("alerts") or {}).get(kind))
+    if last and now_utc() - last < timedelta(hours=2):
+        return
+    if not config.SYSTEM_EMAIL:
+        return
+    try:
+        from . import mail
+        body = f"{title}\n\nTime: {iso(now_utc())}\n\n{detail}"
+        ok, ch, _ = mail.send([config.SYSTEM_EMAIL], f"[Anchorline alert] {title}",
+                              "<pre>" + body.replace("<", "&lt;") + "</pre>", body)
+        state.setdefault("alerts", {})[kind] = iso(now_utc())
+        state.setdefault("alert_log", []).append({"t": iso(now_utc()), "kind": kind, "title": title, "sent": ok})
+        state["alert_log"] = state["alert_log"][-30:]
+    except Exception as e:
+        log("alert failed", e)
 
 
 def main(phase=None):
@@ -104,8 +147,10 @@ def main(phase=None):
         clock = alpaca.clock() if have_broker else {"is_open": False}
 
         # The evening report goes out before the open; if that run was missed, the first run after the open sends it.
+        # Report time: 19:00 IST = 08:30 New York (December).
+        et_min = now_et().hour * 60 + now_et().minute
         report_due = state.get("report_day") != today and (trading_day or not have_broker) and (
-            phase == "premarket" or (phase == "open" and in_window))
+            (phase == "premarket" and et_min >= 8 * 60 + 30) or (phase == "open" and in_window))
         if report_due:
             plan = []
             existing = state.get("plan") or {}
@@ -131,6 +176,8 @@ def main(phase=None):
                                             state.get("last_report_at"), rules, None)
             ok, channel, detail = report.send(subj, html, text, rules)
             log("report", "sent via " + channel if ok else "FAILED: " + detail)
+            if not ok:
+                alert(state, "report", "Evening report could not be sent", detail)
             if ok:
                 state["report_day"] = today
                 state["last_report_at"] = iso(now_utc())
@@ -160,6 +207,18 @@ def main(phase=None):
             if phase in ("close",) or placed or actions:
                 time.sleep(15)
                 trader.reconcile(ledger)
+        # After the last close of the pilot, one final report.
+        if phase == "after" and today >= rules["pilot_end"] and not state.get("final_report_at") and have_broker:
+            trader.reconcile(ledger)
+            account = alpaca.account()
+            subj, html, text = report.build(ledger, account, [], {"quiet_reason": "The pilot has ended; no new trades."},
+                                            [], state.get("last_report_at"), rules, None)
+            subj = subj.replace("Anchorline pilot ·", "Anchorline pilot · FINAL ·")
+            ok, channel, detail = report.send(subj, html, text, rules)
+            if ok:
+                state["final_report_at"] = iso(now_utc())
+            state.setdefault("reports", []).append({"t": iso(now_utc()), "subject": subj, "ok": ok,
+                                                    "channel": channel, "detail": detail[:200]})
         if have_broker:
             account = alpaca.account()
             positions = alpaca.positions()
@@ -172,6 +231,7 @@ def main(phase=None):
         traceback.print_exc()
         state.setdefault("errors", []).append({"t": iso(now_utc()), "phase": phase, "error": str(e)[:500]})
         state["errors"] = state["errors"][-50:]
+        alert(state, "error", f"Run error in phase {phase}", traceback.format_exc()[-3000:])
     finally:
         record_decision(phase, evals, rejects, placed, notes, items, actions)
         costs = load("costs.json", {})

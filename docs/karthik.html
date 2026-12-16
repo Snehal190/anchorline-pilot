@@ -8,6 +8,7 @@
 <link rel="stylesheet" href="assets/app.css">
 </head>
 <body>
+<div id="ticker"></div>
 <div class="wrap" id="app"><div class="empty">Loading…</div></div>
 <script src="assets/app.js"></script>
 <script>
@@ -16,7 +17,7 @@
   const app = document.getElementById("app");
   let d;
   try { d = await AL.load(); } catch (e) { app.innerHTML = nav("karthik.html") + '<div class="empty">No data yet: the first scheduled run will create it.</div>'; return; }
-  const a = d.account, s = d.stats, r = d.rules;
+  const a = d.account, s = d.stats, r = d.rules, sys = d.system || {};
   const trades = d.trades.slice().reverse();
   const closed = d.trades.filter(t => t.status === "closed");
   const winRate = closed.length ? (s.wins / closed.length * 100).toFixed(0) + "%" : "—";
@@ -82,6 +83,10 @@
     <div class="note">Pilot ${esc(day(d.pilot.pilot_start))} – ${esc(day(d.pilot.pilot_end))} 2026 · started at ${money(d.pilot.starting_capital, 0)}</div></div>
     <div class="panel" id="chart"></div></section>
 
+  <section><div class="sec-head"><div><div class="eyebrow">01b / News desk</div><h2>What the system is reading</h2></div>
+    <div class="note">Latest headlines and filings, newest first, with the system's verdict and score. Click a card to open the source.</div></div>
+    <div id="cards"></div></section>
+
   <section><div class="sec-head"><div><div class="eyebrow">02 / Holdings</div><h2>Open positions</h2></div><div class="note">No stock may exceed ${r.max_position_pct}% of the portfolio.</div></div>
     <div class="panel scroll">${posRows ? `<table><thead><tr><th>Stock</th><th class="num">Shares</th><th class="num">Entry</th><th class="num">Now</th><th class="num">Value</th><th class="num">Weight</th><th class="num">P/L</th></tr></thead><tbody>${posRows}</tbody></table>` : '<div class="empty">No open positions.</div>'}</div></section>
 
@@ -102,11 +107,28 @@
       ${(r.extra_instructions || []).length ? `<div class="idx" style="margin-top:22px">Conditions from email</div>` + r.extra_instructions.map(x => `<div class="sub" style="margin-top:8px;color:#fff">— ${esc(x)}</div>`).join("") : ""}</div></div>
     <div class="panel scroll" style="margin-top:24px">${d.emails.length ? `<table><thead><tr><th class="num">Received</th><th>From</th><th>Subject</th><th>Type</th><th>What the system did</th></tr></thead><tbody>${d.emails.slice().reverse().map(e => `<tr><td class="num">${esc(date(e.received_at))}</td><td>${esc(e.from)}${e.trusted ? ' <span class="tag on">trusted</span>' : ""}</td><td>${esc(e.subject)}</td><td><span class="tag">${esc(e.category)}</span></td><td class="reason">${esc(e.summary)}<small>${esc(e.action)}</small>${(e.applied || []).map(x => `<small>applied: ${esc(x)}</small>`).join("")}</td></tr>`).join("")}</tbody></table>` : '<div class="empty">No emails received yet.</div>'}</div></section>
 
+  <section id="system"><div class="sec-head"><div><div class="eyebrow">06b / System</div><h2>How it runs, and its mail</h2></div>
+    <div class="note">The system's own mailbox sends the report and replies, reads only the investment head's mail, and alerts itself if something breaks.</div></div>
+    <div class="panel kv">
+      <div>System mailbox</div><div>${esc(sys.system_email || "not configured")} — sends the report, replies, self-alerts; reads its inbox each run</div>
+      <div>Investment head</div><div>${esc(sys.karthik_email || "not configured")} — gets the report; the only sender obeyed (Gmail must confirm it is not forged)</div>
+      <div>Report recipients</div><div>${esc((d.report_recipients || []).join(", "))}</div>
+      <div>Evening report</div><div>${esc(sys.report_time || "")}</div>
+      <div>Schedule</div><div>${esc(sys.schedule || "")}</div>
+      <div>Inbox</div><div>${esc(sys.inbox_status)} · last checked ${esc(date(sys.inbox_checked_at))} · ${sys.ignored_emails || 0} other email(s) in the last 7 days ignored: not opened, not answered, not stored</div>
+      <div>Last run</div><div>${(sys.runs || []).length ? esc(date(sys.runs[sys.runs.length - 1].t)) + " · phase " + esc(sys.runs[sys.runs.length - 1].phase) + " · " + sys.runs.length + " recent runs" : "—"}</div>
+    </div>
+    <div class="panel scroll" style="margin-top:24px">${(sys.reports || []).length ? `<table><thead><tr><th class="num">Sent</th><th>Report</th><th>Result</th></tr></thead><tbody>${sys.reports.slice().reverse().map(x => `<tr><td class="num">${esc(date(x.t))}</td><td>${esc(x.subject)}</td><td>${x.ok ? '<span class="tag on">delivered</span> via ' + esc(x.channel) : '<span class="tag">failed</span><small style="display:block;color:#64748B;font:11px var(--mono)">' + esc(x.detail) + "</small>"}</td></tr>`).join("")}</tbody></table>` : '<div class="empty">No reports yet.</div>'}</div>
+    ${(sys.errors || []).length || (sys.alerts || []).length ? `<div class="panel scroll" style="margin-top:24px"><table><thead><tr><th class="num">Time</th><th>Problem</th><th>Alert emailed</th></tr></thead><tbody>${(sys.alerts || []).slice().reverse().map(x => `<tr><td class="num">${esc(date(x.t))}</td><td>${esc(x.title)}</td><td>${x.sent ? "yes" : "no"}</td></tr>`).join("")}${(sys.errors || []).slice().reverse().map(x => `<tr><td class="num">${esc(date(x.t))}</td><td>${esc(x.phase)}: ${esc(x.error)}</td><td>—</td></tr>`).join("")}</tbody></table></div>` : ""}
+  </section>
+
   <section id="costs"><div class="sec-head"><div><div class="eyebrow">07 / Running cost</div><h2>Cost of running the system</h2></div>
     <div class="note">AI cost is estimated from tokens used at list price. Broker (Alpaca paper), market data, scheduler (GitHub Actions) and email are on free tiers. Pilot total: $${totalCost.toFixed(4)}.</div></div>
     <div class="panel scroll">${costRows ? `<table><thead><tr><th class="num">Day</th><th class="num">Runs</th><th class="num">AI calls</th><th class="num">Tokens in / out</th><th class="num">AI cost</th><th class="num">Compute</th><th class="num">Broker + email</th><th class="num">Total</th></tr></thead><tbody>${costRows}</tbody></table>` : '<div class="empty">No cost recorded yet.</div>'}</div></section>
   ` + footer(d);
+  document.getElementById("ticker").innerHTML = AL.marquee(d);
   lineChart(document.getElementById("chart"), d);
+  AL.flashcards(document.getElementById("cards"), d);
   if (location.hash) { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
 })();
 </script>

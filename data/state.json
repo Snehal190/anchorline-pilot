@@ -34,6 +34,20 @@
       "seconds": 148.8,
       "placed": 1,
       "emails": 0
+    },
+    {
+      "t": "2026-12-16T14:52:36Z",
+      "phase": "open",
+      "seconds": 7.6,
+      "placed": 0,
+      "emails": 0
+    },
+    {
+      "t": "2026-12-16T14:53:35Z",
+      "phase": "open",
+      "seconds": 43.4,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [
@@ -64,9 +78,16 @@
       "ok": false,
       "channel": "none",
       "detail": "resend: HTTP 403 for https://api.resend.com/emails: {\"message\":\"You can only send testing emails to your own email address (snehal_bandi@pg27.mesaschool.co). To send emails to other recipients, please"
+    },
+    {
+      "t": "2026-12-16T14:52:58Z",
+      "subject": "Anchorline pilot \u00b7 Wed 16 Dec \u00b7 3 bought, 2 planned \u00b7 portfolio -0.57%",
+      "ok": false,
+      "channel": "none",
+      "detail": "resend: HTTP 403 for https://api.resend.com/emails: {\"message\":\"You can only send testing emails to your own email address (snehal_bandi@pg27.mesaschool.co). To send emails to other recipients, please"
     }
   ],
-  "last_news_scan": "2026-12-16T14:33:10Z",
+  "last_news_scan": "2026-12-16T14:53:06Z",
   "plan": {
     "date": "2026-12-16",
     "executed": true,
@@ -173,5 +194,30 @@
         "change_pct": 2.014368220876195
       }
     ]
-  }
+  },
+  "errors": [
+    {
+      "t": "2026-12-16T14:52:36Z",
+      "phase": "open",
+      "error": "Invalid isoformat string: '2026-12-16T14:33:54.55616800'"
+    }
+  ],
+  "alerts": {
+    "error": "2026-12-16T14:52:36Z",
+    "report": "2026-12-16T14:52:58Z"
+  },
+  "alert_log": [
+    {
+      "t": "2026-12-16T14:52:36Z",
+      "kind": "error",
+      "title": "Run error in phase open",
+      "sent": true
+    },
+    {
+      "t": "2026-12-16T14:52:58Z",
+      "kind": "report",
+      "title": "Evening report could not be sent",
+      "sent": true
+    }
+  ]
 }

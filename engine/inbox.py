@@ -79,28 +79,64 @@ def _apply(rules, changes):
     return applied, refused
 
 
+def _context():
+    """A compact picture of the pilot for answering Karthik's questions."""
+    import os
+    from .util import DOCS
+    path = os.path.join(DOCS, "data", "dashboard.json")
+    if not os.path.exists(path):
+        return "{}"
+    d = json.load(open(path))
+    trades = [{k: t.get(k) for k in ("symbol", "status", "entry_date", "entry_price", "exit_price", "return_pct",
+                                      "pnl", "exit_reason", "reason")} for t in d.get("trades", [])[-25:]]
+    return json.dumps({"account": d.get("account"), "stats": {k: v for k, v in (d.get("stats") or {}).items()
+                                                              if k not in ("best", "worst")},
+                       "positions": d.get("positions"), "recent_trades": trades,
+                       "sources": [{k: x[k] for k in ("name", "trust", "trades", "wins")} for x in d.get("sources", [])],
+                       "rules": d.get("rules"), "costs": d.get("costs", [])[-5:]}, default=str)[:20000]
+
+
+def _reply(m, text):
+    html = ("<div style='font:14px/1.6 Inter,Arial,sans-serif;white-space:pre-wrap'>"
+            + text.replace("&", "&amp;").replace("<", "&lt;") + "</div>")
+    ok, ch, detail = mail.send([m["from"]], "Re: " + (m["subject"] or "Anchorline pilot"), html, text, m["message_id"])
+    return ok
+
+
 def process():
-    """Returns a list of email records handled in this run."""
-    state = load("emails.json", {"seen": [], "log": []})
-    msgs, err = mail.fetch_new(set(state["seen"]))
+    """Handles new mail from the trusted sender. Mail from anyone else is never opened: it is only
+    counted, never answered, and none of its text is stored or sent to the AI."""
+    state = load("emails.json", {"seen": [], "log": [], "ignored_count": 0})
+    msgs, others, err = mail.fetch_new(set(state["seen"]), config.TRUSTED_SENDERS)
+    state["ignored_count"] = others
+    state["inbox_status"] = err or "ok"
+    state["checked_at"] = iso(now_utc())
     if err:
         log(err)
     handled = []
     rules = config.rules()
     for m in msgs:
         state["seen"].append(m["message_id"])
-        rec = {"received_at": iso(now_utc()), "from": mask_email(m["from"]), "subject": m["subject"], "date": m["date"],
-               "authenticated": m["authenticated"], "trusted": False, "category": "other",
-               "summary": "", "applied": [], "refused": [], "action": "logged only"}
-        trusted = m["from"] in config.TRUSTED_SENDERS and m["authenticated"]
-        rec["trusted"] = trusted
+        rec = {"received_at": iso(now_utc()), "from": m["from"], "subject": m["subject"], "date": m["date"],
+               "authenticated": m["authenticated"], "trusted": m["authenticated"], "category": "other",
+               "summary": "", "applied": [], "refused": [], "action": ""}
+        if not m["authenticated"]:
+            # Claims to be the trusted sender but Gmail could not verify it: possibly forged. Keep no text.
+            rec.update(subject="(withheld)", category="rejected",
+                       action="ignored: sender authentication failed (" + m["auth_results"][:120] + ")")
+            handled.append(rec)
+            log("email rejected: authentication failed")
+            continue
         try:
             res = llm.ask_json(SYSTEM, f"""{KEYS_HELP}
 
 Current settings: {json.dumps({k: rules[k] for k in config.DEFAULT_RULES if k != 'extra_instructions'})}
 Current extra conditions: {json.dumps(rules.get('extra_instructions', []))}
 
-Email from: {m['from_name']} <{m['from']}>
+Current state of the pilot (for answering questions; use only these facts):
+{_context()}
+
+Email from the investment head, {m['from_name']} <{m['from']}>
 Subject: {m['subject']}
 Body:
 \"\"\"
@@ -108,41 +144,35 @@ Body:
 \"\"\"
 
 Classify the email. If it changes how the pilot should operate from now on, list the changes.
-Also write a short, polite reply (3-6 sentences) confirming exactly what will change and from when, or,
-for other emails, acknowledging receipt.""", SCHEMA, purpose="email_reading", thinking="low")
+Write a short, polite reply (3-8 sentences): for a change, confirm exactly what will change and from when;
+for a question, answer it from the state above with exact figures, and say plainly if the data does not show it;
+otherwise acknowledge receipt.""", SCHEMA, purpose="email_reading", thinking="low")
         except Exception as e:
-            res = {"category": "other", "summary": f"could not analyse: {e}"}
+            res = {"category": "other", "summary": f"could not analyse: {e}", "reply": ""}
         rec["category"] = res.get("category", "other")
         rec["summary"] = res.get("summary", "")
         if rec["category"] == "condition_change":
-            if trusted:
-                applied, refused = _apply(rules, res.get("changes") or [])
-                for c in res.get("free_text_conditions") or []:
-                    note = f"{now_et().strftime('%d %b')}: {c}"
-                    rules.setdefault("extra_instructions", []).append(note)
-                    applied.append(f"new condition: {c}")
-                rules.setdefault("change_log", []).append({"at": iso(now_utc()), "from": mask_email(m["from"]),
-                                                           "subject": m["subject"], "applied": applied,
-                                                           "refused": refused})
-                config.save_rules(rules)
-                rec.update(applied=applied, refused=refused, action="conditions updated")
-                reply = (res.get("reply") or "Received; the change is in effect from the next run.")
-                reply += "\n\nApplied:\n" + "\n".join(f"- {a}" for a in applied)
-                if refused:
-                    reply += "\n\nNot applied:\n" + "\n".join(f"- {r}" for r in refused)
-                reply += "\n\nThe committee's fixed rules still hold: paper account only, long positions paid from cash, and every trade tied to a cited news event."
-                ok, ch, detail = mail.send([m["from"]], "Re: " + (m["subject"] or "pilot conditions"),
-                                           "<pre style='font-family:Inter,Arial,sans-serif;white-space:pre-wrap'>"
-                                           + reply.replace("<", "&lt;") + "</pre>", reply, m["message_id"])
-                rec["reply_sent"] = ok
-            else:
-                why = "sender is not the trusted address" if m["from"] not in config.TRUSTED_SENDERS \
-                    else "sender authentication (DMARC/DKIM) did not pass"
-                rec["action"] = f"NOT applied: {why}"
-        elif rec["category"] == "question" and trusted:
-            rec["action"] = "answered in the evening report"
+            applied, refused = _apply(rules, res.get("changes") or [])
+            for c in res.get("free_text_conditions") or []:
+                note = f"{now_et().strftime('%d %b')}: {c}"
+                rules.setdefault("extra_instructions", []).append(note)
+                applied.append(f"new condition: {c}")
+            rules.setdefault("change_log", []).append({"at": iso(now_utc()), "from": m["from"],
+                                                       "subject": m["subject"], "applied": applied, "refused": refused})
+            config.save_rules(rules)
+            rec.update(applied=applied, refused=refused, action="conditions updated and confirmed by reply")
+            reply = (res.get("reply") or "Received; the change is in effect from the next run.")
+            reply += "\n\nApplied:\n" + "\n".join(f"- {a}" for a in applied)
+            if refused:
+                reply += "\n\nNot applied:\n" + "\n".join(f"- {r}" for r in refused)
+            reply += ("\n\nThese stay fixed: paper account only, long positions paid from cash, "
+                      "and every trade tied to a cited news event.")
+            rec["reply_sent"] = _reply(m, reply)
+        else:
+            rec["reply_sent"] = _reply(m, res.get("reply") or "Received, thank you. It will be covered in the evening report.")
+            rec["action"] = "answered by reply" if rec["category"] == "question" else "acknowledged by reply"
         handled.append(rec)
-        log("email", mask_email(m["from"]), rec["category"], rec["action"])
+        log("email", rec["category"], rec["action"])
     state["seen"] = state["seen"][-500:]
     state["log"].extend(handled)
     save("emails.json", state)
