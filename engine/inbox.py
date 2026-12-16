@@ -126,6 +126,11 @@ def process():
                        action="ignored: sender authentication failed (" + m["auth_results"][:120] + ")")
             handled.append(rec)
             log("email rejected: authentication failed")
+            mail.send([config.SYSTEM_EMAIL], "[Anchorline alert] Email claiming to be the investment head was rejected",
+                      "<p>An email whose From is the trusted address failed the sender check and was ignored.</p><pre>"
+                      + m["auth_results"][:300].replace("<", "&lt;") + "</pre>",
+                      "An email whose From is the trusted address failed the sender check and was ignored.\n"
+                      + m["auth_results"][:300])
             continue
         try:
             res = llm.ask_json(SYSTEM, f"""{KEYS_HELP}

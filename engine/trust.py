@@ -1,13 +1,14 @@
 """How far to trust each news source, and how that changes after each closed trade.
 
 Each source has a Beta(a, b) belief about "a trade from this source beats the S&P 500".
-Prior strength is 6 pseudo-trades centred on the source's starting trust.
-After a trade closes: a win adds to a, a loss adds to b, weighted by the size of the
-excess return (0.5 to 2.0), so a source that keeps leading us wrong steadily loses weight.
+Prior strength is 10 pseudo-trades centred on the source's starting trust, so one trade
+cannot swing it far. After a trade closes: a win adds to a, a loss adds to b, weighted by the
+size of the excess return (0.5 to 1.5; a 3% miss counts as one full trade), so a source that
+keeps leading us wrong steadily loses weight.
 Trust = a / (a + b)."""
 from .util import load, save, now_utc, iso
 
-PRIOR_STRENGTH = 6.0
+PRIOR_STRENGTH = 10.0
 PRIORS = {
     "sec_8k": ("SEC EDGAR 8-K filing", "Regulator filing (primary)", 0.65),
     "prnewswire": ("PR Newswire", "Company press release (primary)", 0.55),
@@ -48,7 +49,7 @@ def learn(trade):
     t = table()
     alpha = float(trade["alpha_pct"])
     win = alpha > 0
-    weight = max(0.5, min(2.0, abs(alpha) / 2.0))  # a 2% excess move counts as one full trade
+    weight = max(0.5, min(1.5, abs(alpha) / 3.0))  # a 3% excess move counts as one full trade
     notes = []
     for sid in sorted(set(trade.get("sources") or [])):
         s = t.get(sid)
@@ -73,3 +74,11 @@ def learn(trade):
     trade["learned"] = True
     trade["learning_notes"] = notes
     return notes
+
+
+def rebuild(ledger):
+    """Recompute every source from its prior by replaying all closed trades in order."""
+    save("sources.json", {})
+    for t in sorted([x for x in ledger if x["status"] == "closed"], key=lambda x: x.get("closed_at") or ""):
+        t["learned"] = False
+        learn(t)

@@ -155,7 +155,8 @@ def main(phase=None):
             plan = []
             existing = state.get("plan") or {}
             if can_buy and existing.get("date") == today:
-                plan = existing.get("items", [])  # plan is made once a day; only the report is retried
+                # Plan is made once a day; only the report is retried. Once placed, buys show as "bought", not "planned".
+                plan = [] if existing.get("executed") else existing.get("items", [])
                 notes["quiet_reason"] = existing.get("quiet_reason")
             elif can_buy:
                 buys, rejects, exits, evals, notes, items = scan_and_decide(state, rules, ledger, positions)

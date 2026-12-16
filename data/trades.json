@@ -127,8 +127,8 @@
     "days_held": 1,
     "learned": true,
     "learning_notes": [
-      "Benzinga via Alpaca News: trust 0.55 -> 0.41 (lagged the S&P 500 by 5.16% on HRMY)",
-      "SEC EDGAR 8-K filing: trust 0.65 -> 0.49 (lagged the S&P 500 by 5.16% on HRMY)"
+      "Benzinga via Alpaca News: trust 0.55 -> 0.48 (lagged the S&P 500 by 5.16% on HRMY)",
+      "SEC EDGAR 8-K filing: trust 0.65 -> 0.57 (lagged the S&P 500 by 5.16% on HRMY)"
     ]
   },
   {

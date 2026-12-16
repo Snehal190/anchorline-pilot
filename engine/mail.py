@@ -85,17 +85,32 @@ def _strip_quoted(text):
 
 
 def authenticated(msg, sender):
-    """Gmail stamps Authentication-Results on arrival. Accept DMARC pass, or DKIM pass signed by the
-    sender's domain, or SPF pass for the sender's domain. Anything else is treated as possibly forged."""
+    """Is this email really from `sender`? Returns (ok, explanation).
+
+    Mail from outside Google passes Gmail's front door (mx.google.com), which puts its verdict in the
+    TOP Authentication-Results header. Only that one is trusted (a sender can add fake ones lower down).
+    Mail between two accounts of the same Google Workspace domain never passes the front door and gets
+    no verdict; it is accepted only when the sender shares the system mailbox's domain and every
+    Received hop is a Google server."""
     domain = sender.split("@")[-1].lower()
-    ar = " ".join(msg.get_all("Authentication-Results") or []).lower()
-    if "dmarc=pass" in ar:
-        return True, ar[:300]
-    if re.search(r"dkim=pass[^;]*header\.(i|d)=@?" + re.escape(domain), ar):
-        return True, ar[:300]
-    if re.search(r"spf=pass[^;]*smtp\.mailfrom=[^;\s]*@?" + re.escape(domain), ar):
-        return True, ar[:300]
-    return False, ar[:300] or "no Authentication-Results header"
+    results = [r.lower() for r in (msg.get_all("Authentication-Results") or [])]
+    google = [r for r in results if r.strip().startswith("mx.google.com")]
+    if google:
+        ar = google[0]
+        if "dmarc=pass" in ar:
+            return True, "dmarc=pass"
+        if re.search(r"dkim=pass[^;]*header\.(i|d)=@?" + re.escape(domain), ar):
+            return True, "dkim=pass"
+        if re.search(r"spf=pass[^;]*smtp\.mailfrom=[^;\s]*@?" + re.escape(domain), ar):
+            return True, "spf=pass"
+        return False, "Gmail verdict did not pass: " + ar[:160]
+    own_domain = (config.SYSTEM_EMAIL or "").split("@")[-1].lower()
+    received = [r.lower() for r in (msg.get_all("Received") or [])]
+    internal = bool(received) and all(
+        ("google.com" in r) or re.search(r"by 2002:[0-9a-f:]+ with smtp id", r) for r in received)
+    if domain == own_domain and internal:
+        return True, "internal Google Workspace delivery within " + domain
+    return False, "no Gmail verdict and not an internal Google delivery"
 
 
 def fetch_new(seen_ids, trusted, since_days=7, limit=40):
