@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:02:27Z",
+  "generated_at": "2026-12-16T15:07:53Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99435.7,
+    "equity": 99436.96,
     "cash": 77078.63,
     "start": 100000.0,
-    "return_pct": -0.5643000000000065,
-    "pnl": -564.3000000000029,
-    "positions_value": 22357.069999999992,
-    "cash_pct": 77.51605308757318,
+    "return_pct": -0.5630399999999924,
+    "pnl": -563.0399999999936,
+    "positions_value": 22358.33,
+    "cash_pct": 77.51507085494165,
     "status": "ACTIVE"
   },
   "stats": {
@@ -76,6 +76,13 @@
       "cash": 77078.63,
       "spy": 689.9,
       "phase": "open"
+    },
+    {
+      "t": "2026-12-16T15:07:53Z",
+      "equity": 99436.96,
+      "cash": 77078.63,
+      "spy": 690.65,
+      "phase": "open"
     }
   ],
   "spy_series": [
@@ -106,6 +113,10 @@
     {
       "t": "2026-12-16T15:02:26Z",
       "spy": 689.9
+    },
+    {
+      "t": "2026-12-16T15:07:53Z",
+      "spy": 690.65
     }
   ],
   "positions": [
@@ -113,31 +124,31 @@
       "symbol": "HRMY",
       "qty": 216.0,
       "avg_entry": 36.54,
-      "price": 35.465,
-      "market_value": 7660.44,
-      "unrealized_pl": -232.2,
-      "unrealized_pct": -2.942,
-      "weight_pct": 7.703913182086514
+      "price": 35.35,
+      "market_value": 7635.6,
+      "unrealized_pl": -257.04,
+      "unrealized_pct": -3.257,
+      "weight_pct": 7.678834912089026
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 790.13,
-      "market_value": 7111.17,
-      "unrealized_pl": -54.369999,
-      "unrealized_pct": -0.759,
-      "weight_pct": 7.151526061565414
+      "price": 792.64,
+      "market_value": 7133.76,
+      "unrealized_pl": -31.779999,
+      "unrealized_pct": -0.44400000000000006,
+      "weight_pct": 7.1741533530389505
     },
     {
       "symbol": "NGVT",
       "qty": 141.0,
       "avg_entry": 55.767305,
-      "price": 53.795,
-      "market_value": 7585.095,
-      "unrealized_pl": -278.095005,
-      "unrealized_pct": -3.537,
-      "weight_pct": 7.628140597391078
+      "price": 53.8225,
+      "market_value": 7588.9725,
+      "unrealized_pl": -274.217505,
+      "unrealized_pct": -3.4869999999999997,
+      "weight_pct": 7.631943394086062
     }
   ],
   "trades": [
@@ -189,9 +200,9 @@
       "entry_price": 55.767305,
       "opened_at": "2026-12-16T14:33:54.556168952Z",
       "entry_notional": 7863.19,
-      "current_price": 53.795,
-      "unrealized_pl": -278.095005,
-      "unrealized_pct": -3.537
+      "current_price": 53.8225,
+      "unrealized_pl": -274.217505,
+      "unrealized_pct": -3.4869999999999997
     },
     {
       "id": "T1216-HRMY-31508",
@@ -241,9 +252,9 @@
       "entry_price": 36.54,
       "opened_at": "2026-12-16T14:33:24.855515649Z",
       "entry_notional": 7892.64,
-      "current_price": 35.63,
-      "unrealized_pl": -196.56,
-      "unrealized_pct": -2.4899999999999998
+      "current_price": 35.35,
+      "unrealized_pl": -257.04,
+      "unrealized_pct": -3.257
     },
     {
       "id": "T1216-MU-31694",
@@ -284,9 +295,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 789.7949,
-      "unrealized_pl": -57.385899,
-      "unrealized_pct": -0.8009999999999999
+      "current_price": 792.49,
+      "unrealized_pl": -33.129999,
+      "unrealized_pct": -0.462
     }
   ],
   "sources": [
@@ -453,6 +464,13 @@
         "seconds": 25.3,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-16T15:07:53Z",
+        "phase": "open",
+        "seconds": 2.6,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -528,7 +546,7 @@
       }
     ],
     "inbox_status": "ok",
-    "inbox_checked_at": "2026-12-16T15:02:06Z",
+    "inbox_checked_at": "2026-12-16T15:07:51Z",
     "ignored_emails": 79
   },
   "news_feed": [
@@ -632,14 +650,14 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 689.7,
-      "change_pct": 0.17,
+      "price": 690.65,
+      "change_pct": 0.31,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 632.39,
-      "change_pct": 0.96,
+      "price": 634.16,
+      "change_pct": 1.24,
       "held": false
     },
     {
@@ -650,14 +668,14 @@
     },
     {
       "symbol": "MU",
-      "price": 789.64,
-      "change_pct": 6.2,
+      "price": 792.77,
+      "change_pct": 6.63,
       "held": true
     },
     {
       "symbol": "NGVT",
-      "price": 54.11,
-      "change_pct": 4.6,
+      "price": 53.75,
+      "change_pct": 3.9,
       "held": true
     }
   ],
@@ -680,8 +698,8 @@
       "by_purpose": {
         "news_evaluation": 0.129516
       },
-      "runs": 9,
-      "actions_minutes": 7.75
+      "runs": 10,
+      "actions_minutes": 7.79
     }
   ],
   "decisions": [
@@ -968,6 +986,18 @@
       "rejected": [],
       "bought": [],
       "quiet_reason": "Read 1 news items and filings; none was about a liquid, tradable US stock with a material event (0 removed by price/liquidity filters).",
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-16T15:07:53Z",
+      "phase": "open",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "No new company news or filings arrived since the last check.",
       "market_note": null,
       "risk_actions": []
     }
