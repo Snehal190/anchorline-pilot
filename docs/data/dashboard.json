@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:07:53Z",
+  "generated_at": "2026-12-16T15:59:20Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,26 +7,175 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99436.96,
-    "cash": 77078.63,
+    "equity": 99302.98,
+    "cash": 84555.02,
     "start": 100000.0,
-    "return_pct": -0.5630399999999924,
-    "pnl": -563.0399999999936,
-    "positions_value": 22358.33,
-    "cash_pct": 77.51507085494165,
+    "return_pct": -0.6970200000000037,
+    "pnl": -697.0200000000041,
+    "positions_value": 14747.959999999992,
+    "cash_pct": 85.14852222964508,
     "status": "ACTIVE"
   },
   "stats": {
-    "completed": 0,
-    "open": 3,
+    "completed": 1,
+    "open": 2,
     "wins": 0,
-    "realized_pnl": 0,
-    "avg_return_pct": null,
-    "avg_alpha_pct": null,
-    "best": null,
-    "worst": null
+    "realized_pnl": -416.25,
+    "avg_return_pct": -5.274,
+    "avg_alpha_pct": -5.164,
+    "best": {
+      "id": "T1216-HRMY-31508",
+      "symbol": "HRMY",
+      "side": "long",
+      "status": "closed",
+      "created_at": "2026-12-16T14:31:48Z",
+      "entry_date": "2026-12-16",
+      "qty": 216.0,
+      "est_price": 36.21,
+      "stop_price": 34.76,
+      "take_profit_price": 38.74,
+      "exit_due": "2026-12-18",
+      "score": 0.3412,
+      "materiality": 0.75,
+      "confidence": 0.7,
+      "trust_at_entry": 0.65,
+      "sector": "Healthcare",
+      "event_type": "Acquisition",
+      "reason": "Harmony Biosciences announced a definitive agreement on December 16, 2026, to acquire Neurelis for $585 million in cash, gaining market-leading acute seizure treatment VALTOCO ($311 million net sales in 2025). The transaction is immediately accretive to EPS and significantly expands Harmony's commercial epilepsy portfolio for a modest transaction multiple.",
+      "risks": "Integration of commercial operations and regulatory clearance timelines.",
+      "sources": [
+        "benzinga",
+        "sec_8k"
+      ],
+      "events": [
+        {
+          "id": "alp-145450328",
+          "source": "benzinga",
+          "source_name": "Benzinga (via Alpaca News)",
+          "headline": "Harmony Biosciences to Acquire Neurelis for $585 Million",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html",
+          "published_at": "2026-12-16T12:32:37Z"
+        },
+        {
+          "id": "sec-c8447c52a731092b",
+          "source": "sec_8k",
+          "source_name": "SEC EDGAR 8-K filing",
+          "headline": "Harmony Biosciences Holdings, Inc. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+          "published_at": "2026-12-16T12:30:16Z"
+        }
+      ],
+      "spy_entry": 691.49,
+      "rules_snapshot": {
+        "max_position_pct": 10.0,
+        "max_hold_days": 3,
+        "stop_loss_pct": 4.0,
+        "take_profit_pct": 7.0,
+        "min_score": 0.3
+      },
+      "entry_order_id": "e75a6860-522c-4371-aa4e-f1d1ec8efc0f",
+      "bracket": true,
+      "entry_price": 36.54,
+      "opened_at": "2026-12-16T14:33:24.855515649Z",
+      "entry_notional": 7892.64,
+      "current_price": 35.35,
+      "unrealized_pl": -257.04,
+      "unrealized_pct": -3.257,
+      "exit_price": 34.6129,
+      "closed_at": "2026-12-16T15:20:07.727624Z",
+      "exit_reason": "stop-loss hit (-4.0%)",
+      "pnl": -416.25,
+      "return_pct": -5.274,
+      "spy_exit": 690.73,
+      "spy_return_pct": -0.11,
+      "alpha_pct": -5.164,
+      "days_held": 1,
+      "learned": true,
+      "learning_notes": [
+        "Benzinga via Alpaca News: trust 0.55 -> 0.48 (lagged the S&P 500 by 5.16% on HRMY)",
+        "SEC EDGAR 8-K filing: trust 0.65 -> 0.57 (lagged the S&P 500 by 5.16% on HRMY)"
+      ]
+    },
+    "worst": {
+      "id": "T1216-HRMY-31508",
+      "symbol": "HRMY",
+      "side": "long",
+      "status": "closed",
+      "created_at": "2026-12-16T14:31:48Z",
+      "entry_date": "2026-12-16",
+      "qty": 216.0,
+      "est_price": 36.21,
+      "stop_price": 34.76,
+      "take_profit_price": 38.74,
+      "exit_due": "2026-12-18",
+      "score": 0.3412,
+      "materiality": 0.75,
+      "confidence": 0.7,
+      "trust_at_entry": 0.65,
+      "sector": "Healthcare",
+      "event_type": "Acquisition",
+      "reason": "Harmony Biosciences announced a definitive agreement on December 16, 2026, to acquire Neurelis for $585 million in cash, gaining market-leading acute seizure treatment VALTOCO ($311 million net sales in 2025). The transaction is immediately accretive to EPS and significantly expands Harmony's commercial epilepsy portfolio for a modest transaction multiple.",
+      "risks": "Integration of commercial operations and regulatory clearance timelines.",
+      "sources": [
+        "benzinga",
+        "sec_8k"
+      ],
+      "events": [
+        {
+          "id": "alp-145450328",
+          "source": "benzinga",
+          "source_name": "Benzinga (via Alpaca News)",
+          "headline": "Harmony Biosciences to Acquire Neurelis for $585 Million",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html",
+          "published_at": "2026-12-16T12:32:37Z"
+        },
+        {
+          "id": "sec-c8447c52a731092b",
+          "source": "sec_8k",
+          "source_name": "SEC EDGAR 8-K filing",
+          "headline": "Harmony Biosciences Holdings, Inc. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
+          "published_at": "2026-12-16T12:30:16Z"
+        }
+      ],
+      "spy_entry": 691.49,
+      "rules_snapshot": {
+        "max_position_pct": 10.0,
+        "max_hold_days": 3,
+        "stop_loss_pct": 4.0,
+        "take_profit_pct": 7.0,
+        "min_score": 0.3
+      },
+      "entry_order_id": "e75a6860-522c-4371-aa4e-f1d1ec8efc0f",
+      "bracket": true,
+      "entry_price": 36.54,
+      "opened_at": "2026-12-16T14:33:24.855515649Z",
+      "entry_notional": 7892.64,
+      "current_price": 35.35,
+      "unrealized_pl": -257.04,
+      "unrealized_pct": -3.257,
+      "exit_price": 34.6129,
+      "closed_at": "2026-12-16T15:20:07.727624Z",
+      "exit_reason": "stop-loss hit (-4.0%)",
+      "pnl": -416.25,
+      "return_pct": -5.274,
+      "spy_exit": 690.73,
+      "spy_return_pct": -0.11,
+      "alpha_pct": -5.164,
+      "days_held": 1,
+      "learned": true,
+      "learning_notes": [
+        "Benzinga via Alpaca News: trust 0.55 -> 0.48 (lagged the S&P 500 by 5.16% on HRMY)",
+        "SEC EDGAR 8-K filing: trust 0.65 -> 0.57 (lagged the S&P 500 by 5.16% on HRMY)"
+      ]
+    }
   },
-  "equity_history": [],
+  "equity_history": [
+    {
+      "t": 1797435000,
+      "equity": -695.81
+    }
+  ],
   "snapshots": [
     {
       "t": "2026-12-16T14:29:38Z",
@@ -83,6 +232,13 @@
       "cash": 77078.63,
       "spy": 690.65,
       "phase": "open"
+    },
+    {
+      "t": "2026-12-16T15:59:20Z",
+      "equity": 99302.98,
+      "cash": 84555.02,
+      "spy": 689.86,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -117,38 +273,32 @@
     {
       "t": "2026-12-16T15:07:53Z",
       "spy": 690.65
+    },
+    {
+      "t": "2026-12-16T15:59:20Z",
+      "spy": 689.86
     }
   ],
   "positions": [
     {
-      "symbol": "HRMY",
-      "qty": 216.0,
-      "avg_entry": 36.54,
-      "price": 35.35,
-      "market_value": 7635.6,
-      "unrealized_pl": -257.04,
-      "unrealized_pct": -3.257,
-      "weight_pct": 7.678834912089026
-    },
-    {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 792.64,
-      "market_value": 7133.76,
-      "unrealized_pl": -31.779999,
-      "unrealized_pct": -0.44400000000000006,
-      "weight_pct": 7.1741533530389505
+      "price": 784.985,
+      "market_value": 7064.865,
+      "unrealized_pl": -100.674999,
+      "unrealized_pct": -1.405,
+      "weight_pct": 7.114454168444895
     },
     {
       "symbol": "NGVT",
       "qty": 141.0,
       "avg_entry": 55.767305,
-      "price": 53.8225,
-      "market_value": 7588.9725,
-      "unrealized_pl": -274.217505,
-      "unrealized_pct": -3.4869999999999997,
-      "weight_pct": 7.631943394086062
+      "price": 54.49,
+      "market_value": 7683.09,
+      "unrealized_pl": -180.100005,
+      "unrealized_pct": -2.29,
+      "weight_pct": 7.7370185668144105
     }
   ],
   "trades": [
@@ -200,15 +350,15 @@
       "entry_price": 55.767305,
       "opened_at": "2026-12-16T14:33:54.556168952Z",
       "entry_notional": 7863.19,
-      "current_price": 53.8225,
-      "unrealized_pl": -274.217505,
-      "unrealized_pct": -3.4869999999999997
+      "current_price": 54.49,
+      "unrealized_pl": -180.100005,
+      "unrealized_pct": -2.29
     },
     {
       "id": "T1216-HRMY-31508",
       "symbol": "HRMY",
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "created_at": "2026-12-16T14:31:48Z",
       "entry_date": "2026-12-16",
       "qty": 216.0,
@@ -254,7 +404,21 @@
       "entry_notional": 7892.64,
       "current_price": 35.35,
       "unrealized_pl": -257.04,
-      "unrealized_pct": -3.257
+      "unrealized_pct": -3.257,
+      "exit_price": 34.6129,
+      "closed_at": "2026-12-16T15:20:07.727624Z",
+      "exit_reason": "stop-loss hit (-4.0%)",
+      "pnl": -416.25,
+      "return_pct": -5.274,
+      "spy_exit": 690.73,
+      "spy_return_pct": -0.11,
+      "alpha_pct": -5.164,
+      "days_held": 1,
+      "learned": true,
+      "learning_notes": [
+        "Benzinga via Alpaca News: trust 0.55 -> 0.48 (lagged the S&P 500 by 5.16% on HRMY)",
+        "SEC EDGAR 8-K filing: trust 0.65 -> 0.57 (lagged the S&P 500 by 5.16% on HRMY)"
+      ]
     },
     {
       "id": "T1216-MU-31694",
@@ -295,9 +459,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 792.49,
-      "unrealized_pl": -33.129999,
-      "unrealized_pct": -0.462
+      "current_price": 784.7,
+      "unrealized_pl": -103.239999,
+      "unrealized_pct": -1.4409999999999998
     }
   ],
   "sources": [
@@ -306,11 +470,20 @@
       "name": "SEC EDGAR 8-K filing",
       "kind": "Regulator filing (primary)",
       "prior": 0.65,
-      "trust": 0.65,
-      "trades": 0,
+      "trust": 0.5652173913043478,
+      "trades": 1,
       "wins": 0,
-      "losses": 0,
-      "history": []
+      "losses": 1,
+      "history": [
+        {
+          "t": "2026-12-16T15:34:05Z",
+          "trade": "T1216-HRMY-31508",
+          "symbol": "HRMY",
+          "alpha_pct": -5.164,
+          "trust_before": 0.65,
+          "trust_after": 0.5652
+        }
+      ]
     },
     {
       "id": "prnewswire",
@@ -328,18 +501,27 @@
       "name": "Benzinga via Alpaca News",
       "kind": "Financial newswire (secondary)",
       "prior": 0.55,
-      "trust": 0.55,
-      "trades": 0,
+      "trust": 0.4782608695652174,
+      "trades": 1,
       "wins": 0,
-      "losses": 0,
-      "history": []
+      "losses": 1,
+      "history": [
+        {
+          "t": "2026-12-16T15:34:05Z",
+          "trade": "T1216-HRMY-31508",
+          "symbol": "HRMY",
+          "alpha_pct": -5.164,
+          "trust_before": 0.55,
+          "trust_after": 0.4783
+        }
+      ]
     },
     {
       "id": "fed",
       "name": "Federal Reserve",
       "kind": "Macro (context only)",
       "prior": 0.7,
-      "trust": 0.6999999999999998,
+      "trust": 0.7,
       "trades": 0,
       "wins": 0,
       "losses": 0,
@@ -350,7 +532,7 @@
       "name": "US Bureau of Labor Statistics",
       "kind": "Macro (context only)",
       "prior": 0.7,
-      "trust": 0.6999999999999998,
+      "trust": 0.7,
       "trades": 0,
       "wins": 0,
       "losses": 0,
@@ -471,6 +653,13 @@
         "seconds": 2.6,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-16T15:59:20Z",
+        "phase": "intraday",
+        "seconds": 2.8,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -546,10 +735,159 @@
       }
     ],
     "inbox_status": "ok",
-    "inbox_checked_at": "2026-12-16T15:07:51Z",
-    "ignored_emails": 79
+    "inbox_checked_at": "2026-12-16T15:59:18Z",
+    "ignored_emails": 80
+  },
+  "quote": {
+    "text": "Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1.",
+    "by": "Warren Buffett",
+    "date": "2026-12-16"
   },
   "news_feed": [
+    {
+      "id": "sec-89d4b884520afcff",
+      "t": "2026-12-16T15:45:16Z",
+      "headline": "CHEMUNG FINANCIAL CORP filed an 8-K: Item 5.03 (other); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/763563/000117184326008086/0001171843-26-008086-index.htm",
+      "symbol": "CHMG",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-0ecc6e3a8b55cec1",
+      "t": "2026-12-16T15:44:25Z",
+      "headline": "CLOUDASTRUCTURE, INC. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 3.02 (other); Item 8.01 (Other events); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
+      "symbol": "CSAI",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145583512",
+      "t": "2026-12-16T15:34:22Z",
+      "headline": "Deutsche Bank Survey Identifies Cyberattacks as Top Market Risk for 2027",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://themalaysianreserve.com/2026/12/16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says/",
+      "symbol": "DB",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145581505",
+      "t": "2026-12-16T15:32:19Z",
+      "headline": "Finnair Expands Baltic Network and Increases Frequencies on Key Routes",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_b1b89db3-424c-457f-b6d9-597df4abaa0f",
+      "symbol": "FIA1S",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145581504",
+      "t": "2026-12-16T15:32:14Z",
+      "headline": "RBC Capital Markets Raises Allianz Price Target",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/allianz-price-target-raised-as-rbc-notes-strength-in-diversification-capital-position-ce7850dcd98df420",
+      "symbol": "ALV",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145581503",
+      "t": "2026-12-16T15:32:04Z",
+      "headline": "WISA Group Plc Revises Financial Reporting Schedule for 2027",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_04c75d5f-09aa-48ab-8d04-8f7c67470900",
+      "symbol": "WISA",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145580501",
+      "t": "2026-12-16T15:31:42Z",
+      "headline": "DoubleVerify Expands Podcast Brand Suitability Controls to Spotify",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
+      "symbol": "SPOT",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145580500",
+      "t": "2026-12-16T15:31:42Z",
+      "headline": "beehiiv Launches Video Podcast Integration for Spotify and YouTube",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422675/0/en/beehiiv-launches-video-podcasts-letting-creators-publish-to-youtube-and-spotify-from-a-single-upload.html",
+      "symbol": "SPOT",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145580498",
+      "t": "2026-12-16T15:31:39Z",
+      "headline": "Santander Climate Fund Co-Leads \u20ac25 Million Series A for QphoX",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.einpresswire.com/article/962835919/qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers",
+      "symbol": "SAN",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145580497",
+      "t": "2026-12-16T15:31:37Z",
+      "headline": "Nayax Strengthens Payment Infrastructure in Hungary Through Partnership With SimplePay",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422490/0/en/nayax-strengthens-payment-infrastructure-in-hungary-through-partnership-with-simplepay-of-otp-bank-group.html",
+      "symbol": "NYAX",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145580496",
+      "t": "2026-12-16T15:31:32Z",
+      "headline": "ABB Appoints Usain Bolt as Chief Outrun Officer",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.einpresswire.com/article/962940624/effective-immediately-abb-appoints-usain-bolt-as-chief-outrun-officer",
+      "symbol": "ABBN",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145580495",
+      "t": "2026-12-16T15:31:30Z",
+      "headline": "Citi Analysts Project Growth for Novartis in 2027",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/news/post/1007764009/novartis-s-long-term-outlook-is-improving-market-talk",
+      "symbol": "NVS",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
     {
       "id": "sec-456d35fd00202466",
       "t": "2026-12-16T14:52:27Z",
@@ -650,32 +988,26 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 690.65,
-      "change_pct": 0.31,
+      "price": 689.86,
+      "change_pct": 0.19,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 634.16,
-      "change_pct": 1.24,
+      "price": 631.24,
+      "change_pct": 0.78,
       "held": false
     },
     {
-      "symbol": "HRMY",
-      "price": 35.62,
-      "change_pct": 0.34,
-      "held": true
-    },
-    {
       "symbol": "MU",
-      "price": 792.77,
-      "change_pct": 6.63,
+      "price": 785.07,
+      "change_pct": 5.59,
       "held": true
     },
     {
       "symbol": "NGVT",
-      "price": 53.75,
-      "change_pct": 3.9,
+      "price": 54.51,
+      "change_pct": 5.37,
       "held": true
     }
   ],
@@ -698,8 +1030,8 @@
       "by_purpose": {
         "news_evaluation": 0.129516
       },
-      "runs": 10,
-      "actions_minutes": 7.79
+      "runs": 11,
+      "actions_minutes": 7.84
     }
   ],
   "decisions": [
@@ -998,6 +1330,18 @@
       "rejected": [],
       "bought": [],
       "quiet_reason": "No new company news or filings arrived since the last check.",
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-16T15:59:20Z",
+      "phase": "intraday",
+      "items_read": 17,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 17 news items and filings; none was about a liquid, tradable US stock with a material event (8 removed by price/liquidity filters).",
       "market_note": null,
       "risk_actions": []
     }

@@ -54,9 +54,9 @@
     "entry_price": 55.767305,
     "opened_at": "2026-12-16T14:33:54.556168952Z",
     "entry_notional": 7863.19,
-    "current_price": 54.01,
-    "unrealized_pl": -247.780005,
-    "unrealized_pct": -3.1510000000000002
+    "current_price": 54.49,
+    "unrealized_pl": -180.100005,
+    "unrealized_pct": -2.29
   },
   {
     "id": "T1216-HRMY-31508",
@@ -177,8 +177,8 @@
     "entry_price": 796.171111,
     "opened_at": "2026-12-16T14:36:49.396067992Z",
     "entry_notional": 7165.54,
-    "current_price": 787.735,
-    "unrealized_pl": -75.924999,
-    "unrealized_pct": -1.06
+    "current_price": 784.7,
+    "unrealized_pl": -103.239999,
+    "unrealized_pct": -1.4409999999999998
   }
 ]
