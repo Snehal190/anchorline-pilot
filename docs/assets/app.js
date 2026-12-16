@@ -66,13 +66,13 @@ window.AL = (function () {
     el.innerHTML = `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)} value indexed to 100 versus the S&P 500">
       ${grid.join("")}<line x1="${L}" x2="${W - R}" y1="${y(100)}" y2="${y(100)}" stroke="rgba(255,255,255,.22)" stroke-dasharray="2 4"/>
       ${xl}
-      ${S.length ? `<path d="${path(S)}" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5 5" stroke-linejoin="round"/>` : ""}
-      <path d="${path(P)}" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>
-      <circle cx="${x(lastP.t)}" cy="${y(lastP.v)}" r="4" fill="#fff" stroke="#080808" stroke-width="2"/>
+      ${S.length ? `<path d="${path(S)}" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="5 5" stroke-linejoin="round"/>` : ""}
+      <path d="${path(P)}" fill="none" stroke="#10B981" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="${x(lastP.t)}" cy="${y(lastP.v)}" r="4" fill="#10B981" stroke="#080808" stroke-width="2"/>
       <text x="${x(lastP.t) + 10}" y="${lp + 4}" fill="#E2E8F0" font-family="Geist Mono,monospace" font-size="11">${esc(label)} ${(lastP.v - 100 >= 0 ? "+" : "") + (lastP.v - 100).toFixed(2)}%</text>
       ${lastS ? `<text x="${x(lastS.t) + 10}" y="${ls + 4}" fill="#94A3B8" font-family="Geist Mono,monospace" font-size="11">S&amp;P ${(lastS.v - 100 >= 0 ? "+" : "") + (lastS.v - 100).toFixed(2)}%</text>` : ""}
       <line class="xh" x1="0" x2="0" y1="${T}" y2="${H - B}" stroke="rgba(255,255,255,.25)" visibility="hidden"/>
-      <circle class="xd" r="5" fill="#fff" stroke="#080808" stroke-width="2" visibility="hidden"/>
+      <circle class="xd" r="5" fill="#10B981" stroke="#080808" stroke-width="2" visibility="hidden"/>
       <rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent" class="hit"/>
     </svg><div class="tip"></div></div>
     <div class="legend"><span><i></i>${esc(label)}</span>${S.length ? '<span><i class="dash"></i>S&amp;P 500 (SPY)</span>' : ""}<span>Indexed: start = 100</span></div>`;
@@ -103,7 +103,7 @@ window.AL = (function () {
     (d.ticker || []).forEach((t) => items.push(`<span class="marquee-item"><b>${esc(t.symbol)}</b>${money(t.price)}<span class="${dir(t.change_pct)}">${pct(t.change_pct)}</span>${t.held ? '<span class="tag on">held</span>' : ""}</span>`));
     (d.news_feed || []).slice(0, 18).forEach((n) => {
       const u = safeUrl(n.url);
-      items.push(`<a class="marquee-item" ${u ? `href="${esc(u)}" target="_blank" rel="noopener noreferrer"` : ""}><b>${esc(n.symbol)}</b>${esc(n.headline.slice(0, 90))}${n.headline.length > 90 ? "…" : ""}<span class="tag${n.verdict === "buy" ? " on" : ""}">${esc(n.verdict)}</span></a>`);
+      items.push(`<a class="marquee-item" ${u ? `href="${esc(u)}" target="_blank" rel="noopener noreferrer"` : ""}><b>${esc(n.symbol)}</b>${esc(n.headline.slice(0, 90))}${n.headline.length > 90 ? "…" : ""}<span class="tag ${n.verdict === "buy" ? "buy" : n.verdict === "avoid" ? "avoid" : ""}">${esc(n.verdict)}</span></a>`);
     });
     if (!items.length) items.push('<span class="marquee-item">Waiting for the first run of the day…</span>');
     const row = items.join("");
@@ -118,7 +118,7 @@ window.AL = (function () {
     const groups = { all: "All", buy: "Bought", avoid: "Avoided", "not shortlisted": "Not shortlisted" };
     const render = (f) => feed.filter((n) => f === "all" || n.verdict === f).map((n) => {
       const u = safeUrl(n.url);
-      return `<article class="flash"><div class="top"><span class="sym">${esc(n.symbol)}</span><span class="tag${n.verdict === "buy" ? " on" : ""}">${esc(n.verdict)}${n.score != null ? " · " + n.score.toFixed(2) : ""}</span></div>
+      return `<article class="flash"><div class="top"><span class="sym">${esc(n.symbol)}</span><span class="tag ${n.verdict === "buy" ? "buy" : n.verdict === "avoid" || n.verdict === "sell_if_held" ? "avoid" : ""}">${esc(n.verdict)}${n.score != null ? " · " + n.score.toFixed(2) : ""}</span></div>
         <h4>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(n.headline)}</a>` : esc(n.headline)}</h4>
         ${n.note ? `<p>${esc(n.note)}</p>` : ""}
         <div class="foot"><span>${esc(n.source)}</span><span>${esc(date(n.t))}</span></div></article>`;
@@ -131,5 +131,11 @@ window.AL = (function () {
     }));
   }
 
-  return { esc, money, pct, dir, date, day, load, nav, footer, lineChart, eventLink, safeUrl, marquee, flashcards };
+  function quote(d) {
+    const q = d.quote;
+    if (!q) return "";
+    return `<figure class="quote rise d1"><span class="mark" aria-hidden="true">&ldquo;</span><div><blockquote>${esc(q.text)}</blockquote><cite>— ${esc(q.by)} · quote of the day</cite></div></figure>`;
+  }
+
+  return { esc, money, pct, dir, date, day, load, nav, footer, lineChart, eventLink, safeUrl, marquee, flashcards, quote };
 })();

@@ -2,7 +2,7 @@
 import html as H
 from datetime import timedelta
 
-from . import config, mail
+from . import config, mail, quotes
 from .util import load, money, pct, now_et, parse_iso, ET
 
 
@@ -118,7 +118,9 @@ def build(ledger, account, plan, plan_notes, emails_since, last_report_at, rules
         sec("Dashboard")
         para(config.DASHBOARD_URL)
 
-    text = f"Anchorline Capital — news-driven pilot\n{now.strftime('%A %d %B %Y')}\n" + "\n".join(t)
+    q = quotes.today()
+    text = (f"Anchorline Capital — news-driven pilot\n{now.strftime('%A %d %B %Y')}\n"
+            f"\n\"{q['text']}\" — {q['by']}\n" + "\n".join(t))
     text += "\n\nPaper trading only. No real money is involved."
     html = ("<div style='background:#080808;padding:28px;font:400 14px/1.6 Inter,Helvetica,Arial,sans-serif;"
             "color:#E2E8F0;max-width:720px'>"
@@ -126,6 +128,8 @@ def build(ledger, account, plan, plan_notes, emails_since, last_report_at, rules
             "ANCHORLINE CAPITAL · NEWS-DRIVEN PILOT</div>"
             f"<h1 style='font:italic 400 30px/1.1 Georgia,\"DM Serif Display\",serif;color:#fff;margin:10px 0 4px'>"
             f"{H.escape(now.strftime('%A %d %B'))}</h1>"
+            f"<p style='margin:8px 0 0;font:italic 15px/1.5 Georgia,serif;color:#A78BFA'>&ldquo;{H.escape(q['text'])}&rdquo;"
+            f"<span style='font:11px ui-monospace,Menlo,monospace;color:#64748B'> — {H.escape(q['by'])}</span></p>"
             + "".join(h) +
             "<p style='margin-top:28px;font:11px ui-monospace,Menlo,monospace;color:#64748B'>"
             "Paper trading only. No real money is involved.</p></div>")

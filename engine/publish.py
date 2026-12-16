@@ -1,5 +1,5 @@
 """Writes docs/data/dashboard.json, the single data file behind all three dashboard views."""
-from . import alpaca, config, trust
+from . import alpaca, config, quotes, trust
 from .util import DOCS, load, save, now_utc, iso, log, mask_email
 import os
 
@@ -103,6 +103,7 @@ def build(ledger, account, rules, positions):
         "rules": {k: rules.get(k) for k in config.DEFAULT_RULES},
         "report_recipients": config.REPORT_TO + (rules.get("report_to_extra") or []),
         "system": system_info(),
+        "quote": quotes.today(),
         "news_feed": sorted(load("news_feed.json", []), key=lambda f: f.get("t") or "", reverse=True)[:60],
         "ticker": ticker(positions),
         "immutable": config.IMMUTABLE,

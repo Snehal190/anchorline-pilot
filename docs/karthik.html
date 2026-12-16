@@ -78,6 +78,7 @@
       <div><div class="k">Avg vs S&amp;P 500</div><div class="v">${s.avg_alpha_pct == null ? "—" : pct(s.avg_alpha_pct)}</div><div class="s">per closed trade</div></div>
     </div>
   </header>
+  ${AL.quote(d)}
 
   <section class="rise d1"><div class="sec-head"><div><div class="eyebrow">01 / Progress</div><h2>Portfolio against the market</h2></div>
     <div class="note">Pilot ${esc(day(d.pilot.pilot_start))} – ${esc(day(d.pilot.pilot_end))} 2026 · started at ${money(d.pilot.starting_capital, 0)}</div></div>
