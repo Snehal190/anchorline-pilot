@@ -36,6 +36,7 @@ def system_info():
         "errors": (st.get("errors") or [])[-10:],
         "alerts": (st.get("alert_log") or [])[-10:],
         "inbox_status": em.get("inbox_status", "not checked yet"),
+        "protection": st.get("protection_mode", False),
         "inbox_checked_at": em.get("checked_at"),
         "ignored_emails": em.get("ignored_count", 0),
     }

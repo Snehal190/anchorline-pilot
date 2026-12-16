@@ -62,19 +62,22 @@ DEFAULT_RULES = {
     "starting_capital": 100000.0,
     "min_completed_trades": 20,
     "max_position_pct": 10.0,        # committee: no stock above 10% of the portfolio
-    "target_position_pct": 8.0,      # size new buys below the cap so price moves don't breach it
+    "target_position_pct": 5.0,      # small positions: many independent bets, none can hurt much
     "min_cash_pct": 10.0,            # never spend the last 10% of cash; never use margin
     "max_hold_days": 3,              # trading days, counting the entry day
-    "max_open_positions": 10,
-    "max_new_trades_per_day": 8,
-    "stop_loss_pct": 4.0,
-    "take_profit_pct": 7.0,
+    "max_open_positions": 12,
+    "max_new_trades_per_day": 10,
+    "stop_loss_pct": 3.0,
+    "take_profit_pct": 4.0,
     "min_score": 0.30,               # materiality x confidence x source trust
     "min_price": 5.0,
     "min_dollar_volume": 20000000.0, # previous day's traded value
-    "max_chase_pct": 12.0,           # skip if the stock already moved more than this since the news
+    "max_chase_pct": 8.0,            # skip if the stock already moved more than this since the news
     "max_news_age_hours": 20,
     "flatten_on_last_day": True,
+    "breakeven_trigger_pct": 2.0,    # once up this much, move the stop to just above the entry price
+    "drawdown_guard_pct": 2.0,       # portfolio down more than this: half-size buys, higher bar
+    "last_day_buy_cutoff_et": "12:00",
     "trading_paused": False,
     "blocked_symbols": [],
     "allowed_symbols": [],           # empty = any
@@ -97,6 +100,8 @@ RULE_BOUNDS = {
     "min_dollar_volume": (0.0, 1e11),
     "max_chase_pct": (0.0, 100.0),
     "max_news_age_hours": (1, 96),
+    "breakeven_trigger_pct": (0.5, 20.0),
+    "drawdown_guard_pct": (0.5, 50.0),
     "min_completed_trades": (0, 500),
 }
 

@@ -19,6 +19,10 @@ def post(path, body):
     return http("POST", config.ALPACA_BASE + path, headers=_h(), body=body, retries=0)
 
 
+def patch(path, body):
+    return http("PATCH", config.ALPACA_BASE + path, headers=_h(), body=body, retries=0)
+
+
 def delete(path, **params):
     return http("DELETE", config.ALPACA_BASE + path, headers=_h(), params=params or None, retries=0)
 

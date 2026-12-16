@@ -138,6 +138,19 @@ def main(phase=None):
     trading_day = have_broker and trader.is_trading_day(today)
     in_window = rules["pilot_start"] <= today <= rules["pilot_end"]
     can_buy = trading_day and in_window and not rules.get("trading_paused")
+    # Capital protection: if the portfolio is down more than the guard, buy half size and demand stronger news.
+    if have_broker:
+        try:
+            eq = float(alpaca.account()["equity"])
+            if eq < rules["starting_capital"] * (1 - rules.get("drawdown_guard_pct", 2.0) / 100):
+                rules = dict(rules, target_position_pct=rules["target_position_pct"] / 2,
+                             min_score=round(rules["min_score"] + 0.10, 2))
+                log("capital protection mode: half-size buys, min score", rules["min_score"])
+                state["protection_mode"] = True
+            else:
+                state["protection_mode"] = False
+        except Exception as e:
+            log("drawdown check failed", e)
 
     placed, evals, rejects, notes, items, actions = [], [], [], {}, [], []
     try:
@@ -188,7 +201,8 @@ def main(phase=None):
         if trading_day and clock.get("is_open"):
             day_count = len([t for t in ledger if t.get("entry_date") == today and t["status"] != "cancelled"])
             hm = now_et().hour * 60 + now_et().minute
-            last_buy_minute = 14 * 60 + 30 if today == rules["pilot_end"] else 15 * 60
+            hh, mm = (rules.get("last_day_buy_cutoff_et") or "12:00").split(":")
+            last_buy_minute = int(hh) * 60 + int(mm) if today == rules["pilot_end"] else 15 * 60
             if can_buy and phase in ("open", "intraday") and hm < last_buy_minute:
                 plan = state.get("plan") or {}
                 if plan.get("date") == today and not plan.get("executed"):

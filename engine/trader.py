@@ -189,7 +189,9 @@ def reconcile(ledger):
                 continue
             exit_reason = t.get("exit_reason")
             if not exit_reason:
-                if "stop" in fill["types"] or "stop_limit" in fill["types"]:
+                if ("stop" in fill["types"] or "stop_limit" in fill["types"]) and t.get("stop_raised"):
+                    exit_reason = "break-even stop hit (profit protected)"
+                elif "stop" in fill["types"] or "stop_limit" in fill["types"]:
                     exit_reason = f"stop-loss hit (-{t['rules_snapshot']['stop_loss_pct']}%)"
                 elif "limit" in fill["types"]:
                     exit_reason = f"take-profit hit (+{t['rules_snapshot']['take_profit_pct']}%)"
@@ -258,7 +260,30 @@ def risk_checks(ledger, rules, phase, exit_signals=()):
             exit_trade(t, "early exit on negative news: " + bad_news[sym]["reason"][:200])
             actions.append(f"{sym}: sold early on negative news")
             continue
+        # Lock in a winner: once up enough, raise the broker-side stop to just above the entry price.
+        if t.get("bracket") and not t.get("stop_raised") and pl_pct >= rules.get("breakeven_trigger_pct", 2.0) \
+                and not config.DRY_RUN:
+            new_stop = round(float(t["entry_price"]) * 1.002, 2)
+            for o in alpaca.open_orders(sym):
+                legs = [o] + (o.get("legs") or [])
+                for leg in legs:
+                    if leg.get("side") == "sell" and leg.get("type") == "stop" and leg.get("status") in ("new", "held", "accepted"):
+                        try:
+                            alpaca.patch(f"/v2/orders/{leg['id']}", {"stop_price": f"{new_stop:.2f}"})
+                            t["stop_raised"] = True
+                            t["stop_price"] = new_stop
+                            t.setdefault("notes", []).append(f"{today}: up {pl_pct:.1f}%, stop raised to {new_stop} (break-even)")
+                            actions.append(f"{sym}: up {pl_pct:.1f}%, stop moved to break-even {new_stop}")
+                        except HttpError as e:
+                            log("stop raise failed", sym, e)
         if not t.get("bracket"):
+            if t.get("entry_price") and pl_pct >= rules.get("breakeven_trigger_pct", 2.0):
+                t["stop_raised"] = True
+            floor = 0.2 if t.get("stop_raised") else -rules["stop_loss_pct"]
+            if t.get("stop_raised") and pl_pct <= floor:
+                exit_trade(t, f"break-even stop ({pl_pct:+.1f}%)")
+                actions.append(f"{sym}: break-even stop")
+                continue
             if pl_pct <= -rules["stop_loss_pct"]:
                 exit_trade(t, f"stop-loss ({pl_pct:.1f}%)")
                 actions.append(f"{sym}: stop-loss")
