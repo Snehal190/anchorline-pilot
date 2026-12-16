@@ -4,11 +4,11 @@
     "kind": "Regulator filing (primary)",
     "prior": 0.65,
     "a": 6.5,
-    "b": 5.0,
-    "trades": 1,
+    "b": 6.5,
+    "trades": 2,
     "wins": 0,
-    "losses": 1,
-    "sum_alpha": -5.164,
+    "losses": 2,
+    "sum_alpha": -10.468,
     "history": [
       {
         "t": "2026-12-16T15:34:05Z",
@@ -17,6 +17,14 @@
         "alpha_pct": -5.164,
         "trust_before": 0.65,
         "trust_after": 0.5652
+      },
+      {
+        "t": "2026-12-16T16:44:26Z",
+        "trade": "T1216-NGVT-31505",
+        "symbol": "NGVT",
+        "alpha_pct": -5.304,
+        "trust_before": 0.5652,
+        "trust_after": 0.5
       }
     ]
   },
@@ -37,11 +45,11 @@
     "kind": "Financial newswire (secondary)",
     "prior": 0.55,
     "a": 5.5,
-    "b": 6.0,
-    "trades": 1,
+    "b": 7.5,
+    "trades": 2,
     "wins": 0,
-    "losses": 1,
-    "sum_alpha": -5.164,
+    "losses": 2,
+    "sum_alpha": -10.468,
     "history": [
       {
         "t": "2026-12-16T15:34:05Z",
@@ -50,6 +58,14 @@
         "alpha_pct": -5.164,
         "trust_before": 0.55,
         "trust_after": 0.4783
+      },
+      {
+        "t": "2026-12-16T16:44:26Z",
+        "trade": "T1216-NGVT-31505",
+        "symbol": "NGVT",
+        "alpha_pct": -5.304,
+        "trust_before": 0.4783,
+        "trust_after": 0.4231
       }
     ]
   },

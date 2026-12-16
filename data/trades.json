@@ -3,7 +3,7 @@
     "id": "T1216-NGVT-31505",
     "symbol": "NGVT",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "created_at": "2026-12-16T14:31:45Z",
     "entry_date": "2026-12-16",
     "qty": 141.0,
@@ -56,7 +56,21 @@
     "entry_notional": 7863.19,
     "current_price": 53.93,
     "unrealized_pl": -259.060005,
-    "unrealized_pct": -3.295
+    "unrealized_pct": -3.295,
+    "exit_price": 52.85,
+    "closed_at": "2026-12-16T16:40:06.603126Z",
+    "exit_reason": "stop-loss hit (-4.0%)",
+    "pnl": -411.34,
+    "return_pct": -5.231,
+    "spy_exit": 691.99,
+    "spy_return_pct": 0.072,
+    "alpha_pct": -5.304,
+    "days_held": 1,
+    "learned": true,
+    "learning_notes": [
+      "Benzinga via Alpaca News: trust 0.48 -> 0.42 (lagged the S&P 500 by 5.30% on NGVT)",
+      "SEC EDGAR 8-K filing: trust 0.57 -> 0.50 (lagged the S&P 500 by 5.30% on NGVT)"
+    ]
   },
   {
     "id": "T1216-HRMY-31508",
@@ -177,8 +191,58 @@
     "entry_price": 796.171111,
     "opened_at": "2026-12-16T14:36:49.396067992Z",
     "entry_notional": 7165.54,
-    "current_price": 782.7407,
-    "unrealized_pl": -120.873699,
-    "unrealized_pct": -1.687
+    "current_price": 787.1575,
+    "unrealized_pl": -81.122499,
+    "unrealized_pct": -1.1320000000000001
+  },
+  {
+    "id": "T1216-CRTO-39500",
+    "symbol": "CRTO",
+    "side": "long",
+    "status": "open",
+    "created_at": "2026-12-16T16:45:00Z",
+    "entry_date": "2026-12-16",
+    "qty": 184.0,
+    "est_price": 26.36,
+    "stop_price": 25.57,
+    "take_profit_price": 27.41,
+    "exit_due": "2026-12-18",
+    "score": 0.3237,
+    "materiality": 0.9,
+    "confidence": 0.85,
+    "trust_at_entry": 0.423,
+    "sector": "Communication Services",
+    "event_type": "Acquisition Offer",
+    "reason": "AppLovin submitted a binding offer to acquire Criteo for $27.50 per share in cash, valuing the company at $1.5 billion on December 16, 2026 (source: Benzinga, event_id alp-145642848). Trading at $26.365, the cash acquisition offer provides a concrete catalyst and clear spread upside as shares converge toward the deal price.",
+    "risks": "Regulatory review delays or unexpected deal rejection by Criteo's board could widen the deal spread.",
+    "sources": [
+      "benzinga"
+    ],
+    "events": [
+      {
+        "id": "alp-145642848",
+        "source": "benzinga",
+        "source_name": "Benzinga (via Alpaca News)",
+        "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share",
+        "url": "https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business",
+        "published_at": "2026-12-16T16:32:30Z"
+      }
+    ],
+    "spy_entry": 691.85,
+    "rules_snapshot": {
+      "max_position_pct": 10.0,
+      "max_hold_days": 3,
+      "stop_loss_pct": 3.0,
+      "take_profit_pct": 4.0,
+      "min_score": 0.3
+    },
+    "entry_order_id": "dc6c45fc-30ac-48e2-a0bc-110dbd7e4f75",
+    "bracket": true,
+    "entry_price": 26.37,
+    "opened_at": "2026-12-16T16:45:01.525039809Z",
+    "entry_notional": 4852.08,
+    "current_price": 26.35,
+    "unrealized_pl": -3.68,
+    "unrealized_pct": -0.076
   }
 ]

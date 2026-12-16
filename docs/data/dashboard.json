@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:19:59Z",
+  "generated_at": "2026-12-16T16:45:17Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,62 +7,62 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99216.1,
-    "cash": 84555.02,
+    "equity": 99087.0,
+    "cash": 87154.79,
     "start": 100000.0,
-    "return_pct": -0.7838999999999929,
-    "pnl": -783.8999999999942,
-    "positions_value": 14661.080000000002,
-    "cash_pct": 85.22308375354403,
+    "return_pct": -0.9129999999999971,
+    "pnl": -913.0,
+    "positions_value": 11932.210000000006,
+    "cash_pct": 87.95784512600038,
     "status": "ACTIVE"
   },
   "stats": {
-    "completed": 1,
+    "completed": 2,
     "open": 2,
     "wins": 0,
-    "realized_pnl": -416.25,
-    "avg_return_pct": -5.274,
-    "avg_alpha_pct": -5.164,
+    "realized_pnl": -827.59,
+    "avg_return_pct": -5.252,
+    "avg_alpha_pct": -5.234,
     "best": {
-      "id": "T1216-HRMY-31508",
-      "symbol": "HRMY",
+      "id": "T1216-NGVT-31505",
+      "symbol": "NGVT",
       "side": "long",
       "status": "closed",
-      "created_at": "2026-12-16T14:31:48Z",
+      "created_at": "2026-12-16T14:31:45Z",
       "entry_date": "2026-12-16",
-      "qty": 216.0,
-      "est_price": 36.21,
-      "stop_price": 34.76,
-      "take_profit_price": 38.74,
+      "qty": 141.0,
+      "est_price": 55.33,
+      "stop_price": 53.12,
+      "take_profit_price": 59.2,
       "exit_due": "2026-12-18",
-      "score": 0.3412,
-      "materiality": 0.75,
-      "confidence": 0.7,
+      "score": 0.39,
+      "materiality": 0.8,
+      "confidence": 0.75,
       "trust_at_entry": 0.65,
-      "sector": "Healthcare",
-      "event_type": "Acquisition",
-      "reason": "Harmony Biosciences announced a definitive agreement on December 16, 2026, to acquire Neurelis for $585 million in cash, gaining market-leading acute seizure treatment VALTOCO ($311 million net sales in 2025). The transaction is immediately accretive to EPS and significantly expands Harmony's commercial epilepsy portfolio for a modest transaction multiple.",
-      "risks": "Integration of commercial operations and regulatory clearance timelines.",
+      "sector": "Materials",
+      "event_type": "Divestiture & Share Buyback",
+      "reason": "Ingevity filed an 8-K on December 16, 2026, announcing the sale of its APT segment for up to $200 million in total consideration and authorizing a new $500 million share repurchase program. The major capital return authorization and strategic portfolio transformation provide strong structural tailwinds while the stock remains flat today.",
+      "risks": "Closing conditions for the APT segment sale could delay planned capital returns.",
       "sources": [
         "benzinga",
         "sec_8k"
       ],
       "events": [
         {
-          "id": "alp-145450328",
+          "id": "alp-145498205",
           "source": "benzinga",
           "source_name": "Benzinga (via Alpaca News)",
-          "headline": "Harmony Biosciences to Acquire Neurelis for $585 Million",
-          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422465/0/en/harmony-biosciences-to-acquire-neurelis-establishing-commercial-epilepsy-franchise-with-market-leading-acute-seizure-therapy.html",
-          "published_at": "2026-12-16T12:32:37Z"
+          "headline": "Ingevity to Sell Advanced Polymer Technologies Division and Authorizes $500 Million Share Buyback",
+          "url": "https://www.marketscreener.com/news/ingevity-to-sell-advanced-polymer-technologies-division-approves-500-million-share-buyback-ce7850dfd089f22c",
+          "published_at": "2026-12-16T14:04:20Z"
         },
         {
-          "id": "sec-c8447c52a731092b",
+          "id": "sec-1d95fb7704fc9415",
           "source": "sec_8k",
           "source_name": "SEC EDGAR 8-K filing",
-          "headline": "Harmony Biosciences Holdings, Inc. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1802665/000110465926137591/0001104659-26-137591-index.htm",
-          "published_at": "2026-12-16T12:30:16Z"
+          "headline": "Ingevity Corp filed an 8-K: Item 1.01 (Entry into a material agreement); Item 2.06 (Impairments); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+          "url": "https://www.sec.gov/Archives/edgar/data/1653477/000114036126048221/0001140361-26-048221-index.htm",
+          "published_at": "2026-12-16T11:05:20Z"
         }
       ],
       "spy_entry": 691.49,
@@ -73,27 +73,27 @@
         "take_profit_pct": 7.0,
         "min_score": 0.3
       },
-      "entry_order_id": "e75a6860-522c-4371-aa4e-f1d1ec8efc0f",
+      "entry_order_id": "8de842ab-1c99-49a0-97d6-a03f38aa6ccc",
       "bracket": true,
-      "entry_price": 36.54,
-      "opened_at": "2026-12-16T14:33:24.855515649Z",
-      "entry_notional": 7892.64,
-      "current_price": 35.35,
-      "unrealized_pl": -257.04,
-      "unrealized_pct": -3.257,
-      "exit_price": 34.6129,
-      "closed_at": "2026-12-16T15:20:07.727624Z",
+      "entry_price": 55.767305,
+      "opened_at": "2026-12-16T14:33:54.556168952Z",
+      "entry_notional": 7863.19,
+      "current_price": 53.93,
+      "unrealized_pl": -259.060005,
+      "unrealized_pct": -3.295,
+      "exit_price": 52.85,
+      "closed_at": "2026-12-16T16:40:06.603126Z",
       "exit_reason": "stop-loss hit (-4.0%)",
-      "pnl": -416.25,
-      "return_pct": -5.274,
-      "spy_exit": 690.73,
-      "spy_return_pct": -0.11,
-      "alpha_pct": -5.164,
+      "pnl": -411.34,
+      "return_pct": -5.231,
+      "spy_exit": 691.99,
+      "spy_return_pct": 0.072,
+      "alpha_pct": -5.304,
       "days_held": 1,
       "learned": true,
       "learning_notes": [
-        "Benzinga via Alpaca News: trust 0.55 -> 0.48 (lagged the S&P 500 by 5.16% on HRMY)",
-        "SEC EDGAR 8-K filing: trust 0.65 -> 0.57 (lagged the S&P 500 by 5.16% on HRMY)"
+        "Benzinga via Alpaca News: trust 0.48 -> 0.42 (lagged the S&P 500 by 5.30% on NGVT)",
+        "SEC EDGAR 8-K filing: trust 0.57 -> 0.50 (lagged the S&P 500 by 5.30% on NGVT)"
       ]
     },
     "worst": {
@@ -174,6 +174,10 @@
     {
       "t": 1797435000,
       "equity": -695.81
+    },
+    {
+      "t": 1797438600,
+      "equity": -889.68
     }
   ],
   "snapshots": [
@@ -246,6 +250,13 @@
       "cash": 84555.02,
       "spy": 689.89,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-16T16:45:17Z",
+      "equity": 99087.0,
+      "cash": 87154.79,
+      "spy": 691.79,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -288,28 +299,32 @@
     {
       "t": "2026-12-16T16:19:59Z",
       "spy": 689.89
+    },
+    {
+      "t": "2026-12-16T16:45:17Z",
+      "spy": 691.79
     }
   ],
   "positions": [
     {
+      "symbol": "CRTO",
+      "qty": 184.0,
+      "avg_entry": 26.37,
+      "price": 26.35,
+      "market_value": 4848.4,
+      "unrealized_pl": -3.68,
+      "unrealized_pct": -0.076,
+      "weight_pct": 4.893073763460393
+    },
+    {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 784.105,
-      "market_value": 7056.945,
-      "unrealized_pl": -108.594999,
-      "unrealized_pct": -1.516,
-      "weight_pct": 7.112701466798231
-    },
-    {
-      "symbol": "NGVT",
-      "qty": 141.0,
-      "avg_entry": 55.767305,
-      "price": 53.93,
-      "market_value": 7604.13,
-      "unrealized_pl": -259.060005,
-      "unrealized_pct": -3.295,
-      "weight_pct": 7.664209740153059
+      "price": 787.115,
+      "market_value": 7084.035,
+      "unrealized_pl": -81.504999,
+      "unrealized_pct": -1.137,
+      "weight_pct": 7.149308183717339
     }
   ],
   "trades": [
@@ -317,7 +332,7 @@
       "id": "T1216-NGVT-31505",
       "symbol": "NGVT",
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "created_at": "2026-12-16T14:31:45Z",
       "entry_date": "2026-12-16",
       "qty": 141.0,
@@ -363,7 +378,21 @@
       "entry_notional": 7863.19,
       "current_price": 53.93,
       "unrealized_pl": -259.060005,
-      "unrealized_pct": -3.295
+      "unrealized_pct": -3.295,
+      "exit_price": 52.85,
+      "closed_at": "2026-12-16T16:40:06.603126Z",
+      "exit_reason": "stop-loss hit (-4.0%)",
+      "pnl": -411.34,
+      "return_pct": -5.231,
+      "spy_exit": 691.99,
+      "spy_return_pct": 0.072,
+      "alpha_pct": -5.304,
+      "days_held": 1,
+      "learned": true,
+      "learning_notes": [
+        "Benzinga via Alpaca News: trust 0.48 -> 0.42 (lagged the S&P 500 by 5.30% on NGVT)",
+        "SEC EDGAR 8-K filing: trust 0.57 -> 0.50 (lagged the S&P 500 by 5.30% on NGVT)"
+      ]
     },
     {
       "id": "T1216-HRMY-31508",
@@ -470,9 +499,52 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 782.7407,
-      "unrealized_pl": -120.873699,
-      "unrealized_pct": -1.687
+      "current_price": 787.1575,
+      "unrealized_pl": -81.122499,
+      "unrealized_pct": -1.1320000000000001
+    },
+    {
+      "id": "T1216-CRTO-39500",
+      "symbol": "CRTO",
+      "side": "long",
+      "status": "open",
+      "created_at": "2026-12-16T16:45:00Z",
+      "entry_date": "2026-12-16",
+      "qty": 184.0,
+      "est_price": 26.36,
+      "stop_price": 25.57,
+      "take_profit_price": 27.41,
+      "exit_due": "2026-12-18",
+      "score": 0.3237,
+      "materiality": 0.9,
+      "confidence": 0.85,
+      "trust_at_entry": 0.423,
+      "sector": "Communication Services",
+      "event_type": "Acquisition Offer",
+      "reason": "AppLovin submitted a binding offer to acquire Criteo for $27.50 per share in cash, valuing the company at $1.5 billion on December 16, 2026 (source: Benzinga, event_id alp-145642848). Trading at $26.365, the cash acquisition offer provides a concrete catalyst and clear spread upside as shares converge toward the deal price.",
+      "risks": "Regulatory review delays or unexpected deal rejection by Criteo's board could widen the deal spread.",
+      "sources": [
+        "benzinga"
+      ],
+      "events": [
+        {
+          "id": "alp-145642848",
+          "source": "benzinga",
+          "source_name": "Benzinga (via Alpaca News)",
+          "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share",
+          "url": "https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business",
+          "published_at": "2026-12-16T16:32:30Z"
+        }
+      ],
+      "spy_entry": 691.85,
+      "entry_order_id": "dc6c45fc-30ac-48e2-a0bc-110dbd7e4f75",
+      "bracket": true,
+      "entry_price": 26.37,
+      "opened_at": "2026-12-16T16:45:01.525039809Z",
+      "entry_notional": 4852.08,
+      "current_price": 26.35,
+      "unrealized_pl": -3.68,
+      "unrealized_pct": -0.076
     }
   ],
   "sources": [
@@ -481,10 +553,10 @@
       "name": "SEC EDGAR 8-K filing",
       "kind": "Regulator filing (primary)",
       "prior": 0.65,
-      "trust": 0.5652173913043478,
-      "trades": 1,
+      "trust": 0.5,
+      "trades": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "history": [
         {
           "t": "2026-12-16T15:34:05Z",
@@ -493,6 +565,14 @@
           "alpha_pct": -5.164,
           "trust_before": 0.65,
           "trust_after": 0.5652
+        },
+        {
+          "t": "2026-12-16T16:44:26Z",
+          "trade": "T1216-NGVT-31505",
+          "symbol": "NGVT",
+          "alpha_pct": -5.304,
+          "trust_before": 0.5652,
+          "trust_after": 0.5
         }
       ]
     },
@@ -512,10 +592,10 @@
       "name": "Benzinga via Alpaca News",
       "kind": "Financial newswire (secondary)",
       "prior": 0.55,
-      "trust": 0.4782608695652174,
-      "trades": 1,
+      "trust": 0.4230769230769231,
+      "trades": 2,
       "wins": 0,
-      "losses": 1,
+      "losses": 2,
       "history": [
         {
           "t": "2026-12-16T15:34:05Z",
@@ -524,6 +604,14 @@
           "alpha_pct": -5.164,
           "trust_before": 0.55,
           "trust_after": 0.4783
+        },
+        {
+          "t": "2026-12-16T16:44:26Z",
+          "trade": "T1216-NGVT-31505",
+          "symbol": "NGVT",
+          "alpha_pct": -5.304,
+          "trust_before": 0.4783,
+          "trust_after": 0.4231
         }
       ]
     },
@@ -681,6 +769,13 @@
         "seconds": 49.7,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-16T16:45:17Z",
+        "phase": "intraday",
+        "seconds": 51.7,
+        "placed": 1,
+        "emails": 0
       }
     ],
     "reports": [
@@ -757,7 +852,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-16T16:19:10Z",
+    "inbox_checked_at": "2026-12-16T16:44:26Z",
     "ignored_emails": 80
   },
   "quote": {
@@ -766,6 +861,606 @@
     "date": "2026-12-16"
   },
   "news_feed": [
+    {
+      "id": "alp-145643949",
+      "t": "2026-12-16T16:33:08Z",
+      "headline": "Arctic Securities Initiates Coverage of Systemair with Buy Recommendation",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_7600b237-3aa1-4cf2-be1a-c1929cac6e06",
+      "symbol": "SYSR",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145643948",
+      "t": "2026-12-16T16:33:08Z",
+      "headline": "Redeye Publishes Q2 Review of Systemair",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F10_c6964856-ae1e-4f07-a03d-33931329e831",
+      "symbol": "SYSR",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145643947",
+      "t": "2026-12-16T16:33:07Z",
+      "headline": "NCC Wins SEK 1.5 Billion Gas-Insulated Switchgear Station Construction Project in Sweden",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/ncc-wins-sek1-5-billion-gas-insulated-switchgear-station-construction-project-in-sweden-ce7850dfdf81f22c",
+      "symbol": "NCC.B",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145643946",
+      "t": "2026-12-16T16:33:07Z",
+      "headline": "NCC Secures SEK 650 Million Mixed-Use Apartment Project in Denmark",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/ncc-secures-sek650-million-mixed-use-apartment-project-in-denmark-ce7850dfde8cf427",
+      "symbol": "NCC.B",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145643945",
+      "t": "2026-12-16T16:33:07Z",
+      "headline": "NCC Purchasing Director Purchases Shares",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_267c3888-5f6f-4bb9-9e99-33f52b743ec5",
+      "symbol": "NCC.B",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642854",
+      "t": "2026-12-16T16:32:41Z",
+      "headline": "Evercore ISI Upgrades Johnson Controls to Outperform",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/evercore-isi-upgrades-johnson-controls-international-to-outperform-from-in-line-price-target-is-16-ce7850dcd88df126",
+      "symbol": "JCI",
+      "verdict": "avoid",
+      "score": 0.0762,
+      "change_pct": 2.34,
+      "note": "Evercore ISI upgraded Johnson Controls from In Line to Outperform with a $160 price target on December 16, 2026 (source: Benzinga, event_id alp-145642854). While positive, standard sell-side analyst u"
+    },
+    {
+      "id": "alp-145642853",
+      "t": "2026-12-16T16:32:40Z",
+      "headline": "Interroll Appoints Thomas Cebulla as Chief Operations Officer",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/switzerland-s-interroll-recruits-chief-operations-officer-ce7850dfd18cf123",
+      "symbol": "INRN",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642852",
+      "t": "2026-12-16T16:32:40Z",
+      "headline": "Jefferies Upgrades LuxExperience to Buy from Hold",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/jefferies-upgrades-luxexperience-to-buy-from-hold-14-price-target-ce7850dfd08ff126",
+      "symbol": "LUXE",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642851",
+      "t": "2026-12-16T16:32:37Z",
+      "headline": "Berenberg Lowers Price Target for Hacksaw",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_9273469d-fa29-45a9-a04f-592cffe0bd66",
+      "symbol": "HACK",
+      "verdict": "avoid",
+      "score": 0.0338,
+      "change_pct": 1.07,
+      "note": "Berenberg adjusted its price target for Hacksaw AB on December 16, 2026 (source: Benzinga, event_id alp-145642851). This coverage refers to a European gaming technology company, not the ETF HACK."
+    },
+    {
+      "id": "alp-145642849",
+      "t": "2026-12-16T16:32:35Z",
+      "headline": "ABG Sundal Collier Upgrades HMS Networks to Buy",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F1_e7c41720-b0de-47a6-a763-3daade2b4b51",
+      "symbol": "ABG",
+      "verdict": "avoid",
+      "score": 0.0338,
+      "change_pct": 0.52,
+      "note": "The news reported on December 16, 2026 via Benzinga (event_id alp-145642849) concerns broker ABG Sundal Collier upgrading HMS Networks, which represents ticker confusion with Asbury Automotive Group. "
+    },
+    {
+      "id": "alp-145642848",
+      "t": "2026-12-16T16:32:30Z",
+      "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.barchart.com/press-releases/9309089/applovin-submits-binding-offer-to-acquire-criteo-for-27-50-per-share-in-cash-to-accelerate-growth-of-consumer-advertising-business",
+      "symbol": "CRTO",
+      "verdict": "buy",
+      "score": 0.3237,
+      "change_pct": 5.19,
+      "note": "AppLovin submitted a binding offer to acquire Criteo for $27.50 per share in cash, valuing the company at $1.5 billion on December 16, 2026 (source: Benzinga, event_id alp-145642848). Trading at $26.3"
+    },
+    {
+      "id": "alp-145642846",
+      "t": "2026-12-16T16:32:29Z",
+      "headline": "Jefferies & Co. Downgrades Lithium Americas Corp. to Neutral",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/lithium-americas-corp-jefferies-co-senkt-seine-meinung-und-wechselt-zu-neutral-ce7850dfd08af422",
+      "symbol": "LAR",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642844",
+      "t": "2026-12-16T16:32:24Z",
+      "headline": "Guggenheim Initiates AgomAb Therapeutics at Buy With $35 Price Target",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/guggenheim-initiates-agomab-therapeutics-at-buy-with-35-price-target-ce7850dfd08ef125",
+      "symbol": "AGMB",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642843",
+      "t": "2026-12-16T16:32:23Z",
+      "headline": "Evotec SE Publishes Regulatory Disclosure Under WpHG",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_5b545441-cd27-4bc7-870e-71af09d8d583",
+      "symbol": "EVO",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642842",
+      "t": "2026-12-16T16:32:22Z",
+      "headline": "Citadel Advisors Discloses New Short Position in Hemnet",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Fnyheter%2Faltor-uppges-forvarva-wellma-2026-12-15",
+      "symbol": "HEM",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642841",
+      "t": "2026-12-16T16:32:22Z",
+      "headline": "Absolent Air Care Group Nomination Committee Proposes Bj\u00f6rn Rosengren as New Chair",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/sweden-s-absolent-air-care-proposes-new-chair-ce7850dfde80f12d",
+      "symbol": "ABSO",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642840",
+      "t": "2026-12-16T16:32:21Z",
+      "headline": "RBC Raises Price Target for Zurich Insurance Group",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/rbc-lifts-zurich-insurance-group-price-target-amid-beazley-integration-ce7850dcdb80f122",
+      "symbol": "ZURN",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642838",
+      "t": "2026-12-16T16:32:18Z",
+      "headline": "NORDEN Announces Routine Share Buy-Back and Insider Transactions",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F16_840da3d5-5ef3-4277-bd61-1b8818a481c2",
+      "symbol": "DNORD",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642837",
+      "t": "2026-12-16T16:32:18Z",
+      "headline": "Nordea Raises Price Target for Kid ASA",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_c7a812d6-b7fa-4b40-9598-db0fa54776aa",
+      "symbol": "KID",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642836",
+      "t": "2026-12-16T16:32:16Z",
+      "headline": "Attendo to Advance to Nasdaq Stockholm's Large Cap Segment",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_3c0952b6-82dc-482c-8b8f-7459e13f0b29",
+      "symbol": "ATT",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642834",
+      "t": "2026-12-16T16:32:10Z",
+      "headline": "Trakcja S.A. Signs Contract for Tram Network Modernization in \u0141\u00f3d\u017a",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://pap-mediaroom.pl/biznes-i-finanse/trakcja-sa-662026-informacja-o-zawarciu-istotnej-umowy-przez-trakcja-sa",
+      "symbol": "TRK",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642833",
+      "t": "2026-12-16T16:32:09Z",
+      "headline": "Clarksons Platou Securities Raises Price Target for Integrated Wind Solutions",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter-bevaka-app.html?a=%2Ftelegram%2Favanza%2F13_cf410a9b-a560-40aa-a6d1-ada8d3b57fce",
+      "symbol": "IWS",
+      "verdict": "avoid",
+      "score": 0.0338,
+      "change_pct": 0.13,
+      "note": "Clarksons Platou Securities raised its target on Integrated Wind Solutions ASA on December 16, 2026 (source: Benzinga, event_id alp-145642833). This item pertains to a Norwegian company rather than th"
+    },
+    {
+      "id": "alp-145642832",
+      "t": "2026-12-16T16:32:09Z",
+      "headline": "AlphaValue/Baader Europe upgrades UBS Group AG to Buy",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/ubs-group-ag-ist-fuer-alphavalue-baader-europe-nicht-mehr-eine-verkaufs-sondern-eine-kaufgelegenh-ce7850dcd889f220",
+      "symbol": "UBS",
+      "verdict": "avoid",
+      "score": 0.055,
+      "change_pct": -0.1,
+      "note": "AlphaValue/Baader Europe upgraded UBS Group AG from sell to buy on December 16, 2026 (source: Benzinga, event_id alp-145642832). Minor regional broker upgrades rarely generate sustained multi-day outp"
+    },
+    {
+      "id": "alp-145642831",
+      "t": "2026-12-16T16:32:08Z",
+      "headline": "Mips Business Developer Executes Share Sale",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_0cc3f159-60b7-41da-adb8-b396b8cabed7",
+      "symbol": "MIPS",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642830",
+      "t": "2026-12-16T16:32:07Z",
+      "headline": "Numeric Investors Discloses Short Position in NOTE AB",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_fc2e6f3c-9def-42d2-a24f-29eef410615f",
+      "symbol": "NOTE",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642829",
+      "t": "2026-12-16T16:32:06Z",
+      "headline": "HORNBACH Holding AG & Co. KGaA: Publication of a Voting Rights Notification",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-hornbach-holding-ag-&-co-kgaa-veroeffentlichung-gemass-%C2%A7-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-1036843930",
+      "symbol": "HBH",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642828",
+      "t": "2026-12-16T16:32:06Z",
+      "headline": "Lenzing AG: Managers' Transaction Notification",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.tradegatebsx.com/finanz-nachrichten-detail.php?id=20261216001136",
+      "symbol": "LNZ",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642827",
+      "t": "2026-12-16T16:32:04Z",
+      "headline": "Banca Akros Lowers Salvatore Ferragamo Target Price",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-5-4-b-akros-taglia-stime-e-tp-202612161156021173",
+      "symbol": "SFER",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642826",
+      "t": "2026-12-16T16:32:04Z",
+      "headline": "Landis+Gyr Completes Major Revelo Platform Deployment",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.newswire.ca/news-releases/rhode-island-energy-completes-installation-of-landis-gyr-s-revelo-meters-for-electric-customers-to-unlock-efficiencies-in-electric-distribution-grid-803461864.html",
+      "symbol": "LAND",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642825",
+      "t": "2026-12-16T16:32:04Z",
+      "headline": "Rocket Internet SE Issues Voting Rights Notification Regarding Westwing Group SE",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-westwing-group-se-veroeffentlichung-gemass-%C2%A7-43-abs-1-wphg-1036844437",
+      "symbol": "RKET",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642824",
+      "t": "2026-12-16T16:32:04Z",
+      "headline": "Citi Revises Salvatore Ferragamo Estimates and Target Price",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-s-ferragamo-3-5-citi-abbassa-stime-e-tp-202612161012029651",
+      "symbol": "SFER",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642823",
+      "t": "2026-12-16T16:32:03Z",
+      "headline": "SEB Initiates Coverage on Napatech with Buy Rating",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_22cf2548-c9b1-4e36-950c-3e119e1312f2",
+      "symbol": "NAPA",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642822",
+      "t": "2026-12-16T16:32:03Z",
+      "headline": "RCS Sport Launches Regional Roadshow for Giro d'Italia",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://endurance.biz/2026/industry-news/rcs-sport-launches-giro-ditalia-regional-roadshow-in-venice-ahead-of-2027-edition/",
+      "symbol": "RCS",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145642820",
+      "t": "2026-12-16T16:32:00Z",
+      "headline": "MLP SE Announces Share Buyback Program",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-cms-mlp-se-veroeffentlichung-einer-kapitalmarktinformation-1036843966",
+      "symbol": "MLP",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641768",
+      "t": "2026-12-16T16:31:59Z",
+      "headline": "Atos Extends Data Center Services Contract with Weidm\u00fcller",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422413/0/en/atos-and-weidm%C3%BCller-extend-data-center-services-contract-for-another-five-years.html",
+      "symbol": "ATO",
+      "verdict": "avoid",
+      "score": 0.0338,
+      "change_pct": -0.53,
+      "note": "The news on December 16, 2026 from Benzinga (event_id alp-145641768) reports a data center contract extension for French IT company Atos, not Atmos Energy. The event is irrelevant to Atmos Energy stoc"
+    },
+    {
+      "id": "alp-145641767",
+      "t": "2026-12-16T16:31:59Z",
+      "headline": "Pull Logic and IDEA Announce ProjectNexus Beta for the Electrical Industry",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.einpresswire.com/article/962969556/pull-logic-and-idea-announce-projectnexus-beta-for-the-electrical-industry",
+      "symbol": "LIGHT",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641766",
+      "t": "2026-12-16T16:31:56Z",
+      "headline": "Passing of Chairman Emeritus Anil Manibhai Naik",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.varindia.com/news/a-m-naik-india-loses-an-industrial-legend-but-his-legacy-lives-on",
+      "symbol": "LT",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641765",
+      "t": "2026-12-16T16:31:56Z",
+      "headline": "NVIDIA Acquires Stake in L&T's LTN Compute",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.varindia.com/news/NVIDIA-Bets-on-India%E2%80%99s-AI-Infrastructure",
+      "symbol": "LT",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641764",
+      "t": "2026-12-16T16:31:55Z",
+      "headline": "Quadient Named a Leader in 2026 IDC MarketScape for AI-Enabled Accounts Payable Automation Software",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422353/0/en/quadient-named-a-leader-in-2026-idc-marketscape-for-ai-enabled-accounts-payable-automation-software-for-the-midmarket.html",
+      "symbol": "QDT",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641763",
+      "t": "2026-12-16T16:31:55Z",
+      "headline": "Tivoli A/S Announces Financial Calendar for 2027",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422361/0/en/financial-calender-2027.html",
+      "symbol": "TIV",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641762",
+      "t": "2026-12-16T16:31:54Z",
+      "headline": "Biogena Good Vibes AG: Executive Share Purchase",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70387742-pta-dd-biogena-good-vibes-ag-mitteilung-ueber-eigengeschaefte-von-fuehrungskraeften-gemaess-artikel-19-mar-015.htm",
+      "symbol": "BIOG",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641760",
+      "t": "2026-12-16T16:31:51Z",
+      "headline": "Analyst Upgrade for BAE Systems",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/hans/news/post/1007803284/erste-group-upgrades-bae-systems-plc-sponsored-adr-baesyus-to",
+      "symbol": "BA.",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641759",
+      "t": "2026-12-16T16:31:51Z",
+      "headline": "Novocure Announces Leadership Transition for External Research",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://stocktwits.com/symbol/NVCR/news",
+      "symbol": "NVCR",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641758",
+      "t": "2026-12-16T16:31:50Z",
+      "headline": "Stabilus SE Announces Annual General Meeting for February 2027",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-hv-stabilus-se-bekanntmachung-der-einberufung-zur-hauptversammlung-am-03-02-2027-in-koblenz-mit-dem-ziel-der-europaweiten-verbreitung-gemass-%C2%A7121-aktg-1036844051",
+      "symbol": "STM",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641757",
+      "t": "2026-12-16T16:31:46Z",
+      "headline": "Standard Chartered Participates in Financing for Oman Power Projects",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.einnews.com/pr_news/962071182/bahwan-infrastructure-services-and-partners-reach-financial-close-on-oman-s-2-600-mw-misfah-and-duqm-power-projects",
+      "symbol": "STAN",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641756",
+      "t": "2026-12-16T16:31:43Z",
+      "headline": "Shareholders Approve Share Issuance for Santander Brasil Buyout",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/news/post/1007794222/sector-update-financial-stocks-flat-pre-bell-wednesday",
+      "symbol": "SAN",
+      "verdict": "avoid",
+      "score": 0.1185,
+      "change_pct": -1.21,
+      "note": "Banco Santander shareholders approved issuing up to 166.3 million new shares for the acquisition of Santander Brasil on December 16, 2026 (source: Benzinga, event_id alp-145641756). Equity issuance cr"
+    },
+    {
+      "id": "alp-145641755",
+      "t": "2026-12-16T16:31:40Z",
+      "headline": "HSBC Holdings plc Reports Recent Share Repurchase Activity",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/news/post/1007762374/hsbc-holdings-00005-hk-repurchases-800000-shares-in-london",
+      "symbol": "HSBC",
+      "verdict": "avoid",
+      "score": 0.0476,
+      "change_pct": -1.82,
+      "note": "HSBC filed notice detailing ongoing routine share repurchase activity on December 16, 2026 (source: Benzinga, event_id alp-145641755). Routine execution of pre-announced buyback programs is already pr"
+    },
+    {
+      "id": "alp-145641754",
+      "t": "2026-12-16T16:31:38Z",
+      "headline": "Ipsos Releases 2026 China Brand Global Trust Index",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/hans/news/post/1007761970",
+      "symbol": "IPS",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-145641753",
+      "t": "2026-12-16T16:31:35Z",
+      "headline": "Bank of America and Shell Launch Fuel Rewards Partnership",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/bank-of-america-and-shell-deliver-more-savings-at-the-pump-302969289.html",
+      "symbol": "SHEL",
+      "verdict": "avoid",
+      "score": 0.0476,
+      "change_pct": -0.66,
+      "note": "Bank of America and Shell announced a fuel rewards partner program on December 16, 2026 (source: Benzinga, event_id alp-145641753). Marketing partnerships of this scale are immaterial to Shell's globa"
+    },
+    {
+      "id": "sec-abf7ff5d414bf6c9",
+      "t": "2026-12-16T16:19:18Z",
+      "headline": "C & F FINANCIAL CORP filed an 8-K: Item 8.01 (Other events)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/0000913341-26-000056-index.htm",
+      "symbol": "CFFI",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
     {
       "id": "sec-b5b6fa578ff2c75c",
       "t": "2026-12-16T16:04:47Z",
@@ -885,559 +1580,31 @@
       "score": 0.0335,
       "change_pct": -0.57,
       "note": "Royal Caribbean contracted to build two new Celebrity Cruises vessels on Dec 16, 2026, per Benzinga. Long-term fleet expansions represent multi-year capex commitment rather than immediate share driver"
-    },
-    {
-      "id": "alp-145611670",
-      "t": "2026-12-16T16:02:02Z",
-      "headline": "Manulife John Hancock Investments Launches Disciplined Value Mid Cap Select ETF",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/banking-financial-services-list/",
-      "symbol": "MFC",
-      "verdict": "avoid",
-      "score": 0.0143,
-      "change_pct": 0.43,
-      "note": "Manulife John Hancock Investments launched an actively managed mid-cap ETF on Dec 16, 2026, according to Benzinga. Standard ETF launches do not materially impact parent earnings in the near term."
-    },
-    {
-      "id": "alp-145611669",
-      "t": "2026-12-16T16:02:01Z",
-      "headline": "S&P Global Announces 27th Annual TPM Conference",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/tpm-by-sp-global-to-convene-shipping-and-supply-chain-leaders-in-long-beach-february-28march-3-2027-302969380.html",
-      "symbol": "SPGI",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610642",
-      "t": "2026-12-16T16:01:59Z",
-      "headline": "U.S. Bank Named Inaugural Winner of AI Enterprise Innovation Award",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422636/0/en/u-s-bank-named-inaugural-winner-of-quantum-metric-s-ai-enterprise-innovation-award.html",
-      "symbol": "USB",
-      "verdict": "avoid",
-      "score": 0.0383,
-      "change_pct": 0.14,
-      "note": "U.S. Bank was named the inaugural winner of Quantum Metric's AI Enterprise Innovation Award on December 16, 2026, according to Benzinga. This recognition highlights digital customer experience integra"
-    },
-    {
-      "id": "alp-145610641",
-      "t": "2026-12-16T16:01:58Z",
-      "headline": "ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.morningstar.com/news/accesswire/1554293msn/scribeup-finds-more-than-1-in-3-streaming-subscribers-dropped-a-service-in-2026-netflix-had-the-lowest-drop-rate",
-      "symbol": "NFLX",
-      "verdict": "avoid",
-      "score": 0.067,
-      "change_pct": 0.83,
-      "note": "A report by ScribeUp reported on December 16, 2026 via Benzinga shows Netflix maintained the lowest subscriber churn rate among major streamers in 2026. While confirming strong subscriber retention, t"
-    },
-    {
-      "id": "alp-145610640",
-      "t": "2026-12-16T16:01:57Z",
-      "headline": "Leidos Advances Sensor Technology for Lockheed Martin's PrSM Program",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/leidos-missile-sensor-advances-us-army-precision-strike-capabilities-302968409.html",
-      "symbol": "LMT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610639",
-      "t": "2026-12-16T16:01:56Z",
-      "headline": "Surplus Solutions to Auction Manufacturing Assets from Thermo Fisher Scientific's Asheville, North Carolina, Facility",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.einpresswire.com/article/962000742/surplus-solutions-to-auction-manufacturing-assets-from-thermo-fisher-scientific-s-asheville-north-carolina-facility",
-      "symbol": "TMO",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610638",
-      "t": "2026-12-16T16:01:55Z",
-      "headline": "Metso Selected as Preferred Plant Supplier for Mayfair Gold's Fenn-Gib Project",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.newsfilecorp.com/release/328903/Mayfair-Gold-Delivers-Q4-FennGib-Milestones-with-the-Selection-of-Plant-OEM-EPCM-Firm-and-Advancement-of-LongLead-Electrical-Procurement",
-      "symbol": "METSO",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610637",
-      "t": "2026-12-16T16:01:53Z",
-      "headline": "UniFirst Corporation Limits Financial Disclosure Ahead of Cintas Acquisition",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.quantisnow.com/insight/unifirst-corporation-plans-to-announce-first-quarter-results-on-january-6830857",
-      "symbol": "CTAS",
-      "verdict": "avoid",
-      "score": 0.0383,
-      "change_pct": -0.51,
-      "note": "UniFirst announced it will limit Q1 disclosures due to its pending acquisition by Cintas, as reported by Benzinga on Dec 16, 2026. This is a procedural update regarding a previously announced merger a"
-    },
-    {
-      "id": "alp-145610636",
-      "t": "2026-12-16T16:01:52Z",
-      "headline": "Like Air\u00ae Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/like-air-gears-up-for-januarys-better-for-you-season-with-light-flavorful-snacks-302969455.html",
-      "symbol": "COST",
-      "verdict": "avoid",
-      "score": 0.0203,
-      "change_pct": 0.04,
-      "note": "Like Air announced on December 16, 2026 via Benzinga that it is expanding distribution of its rice cakes variety pack to additional Costco regions. This vendor product expansion is negligible to Costc"
-    },
-    {
-      "id": "alp-145610634",
-      "t": "2026-12-16T16:01:49Z",
-      "headline": "Bank of America Adjusts UPS Price Target",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/ja/news/post/1007769493/bofa-securities-maintains-united-parcel-service-upsus-with-hold-rating",
-      "symbol": "UPS",
-      "verdict": "avoid",
-      "score": 0.0574,
-      "change_pct": -0.43,
-      "note": "Bank of America analyst Ken Hoexter maintained a Neutral rating on UPS while slightly raising the price target from $114 to $115 on December 16, 2026, reported by Benzinga. A minor $1 price target twe"
-    },
-    {
-      "id": "alp-145610635",
-      "t": "2026-12-16T16:01:49Z",
-      "headline": "Bank of America Corporation Discloses Change in Vistry Group Holding",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.investegate.co.uk/announcement/rns/vistry-group--vty/holding-s-in-company/9928828",
-      "symbol": "BAC",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610633",
-      "t": "2026-12-16T16:01:48Z",
-      "headline": "Cantor Fitzgerald Adjusts Camtek Price Target to $100",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/ja/news/post/1007782918/cantor-fitzgerald-maintains-camtek-camtus-with-hold-rating-cuts-target",
-      "symbol": "CAMT",
-      "verdict": "avoid",
-      "score": 0.1076,
-      "change_pct": 1.47,
-      "note": "Cantor Fitzgerald lowered its price target on Camtek from $125 to $100 while maintaining a Neutral rating on December 16, 2026, according to Benzinga. A significant price target reduction is a negativ"
-    },
-    {
-      "id": "alp-145610632",
-      "t": "2026-12-16T16:01:47Z",
-      "headline": "American Express Cobalt Card Recognized as Best Card for Overall Value by Borrowell",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.newswire.ca/news-releases/borrowell-announces-its-first-annual-credit-card-awards-naming-the-18-best-credit-cards-in-canada-for-2027-824249064.html",
-      "symbol": "AXP",
-      "verdict": "avoid",
-      "score": 0.0383,
-      "change_pct": -0.27,
-      "note": "American Express announced on December 16, 2026 via Benzinga that its Cobalt Card was named Best Card for Overall Value by Borrowell. Promotional product awards carry no short-term financial materiali"
-    },
-    {
-      "id": "alp-145610631",
-      "t": "2026-12-16T16:01:47Z",
-      "headline": "Deloitte and AMD Announce Strategic Relationship",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/deloitte-llp-announces-strategic-relationship-with-advanced-micro-devices-inc-to-accelerate-enterp-ce7850dcdb8cf323",
-      "symbol": "AMD",
-      "verdict": "avoid",
-      "score": 0.1088,
-      "change_pct": 4.54,
-      "note": "Deloitte and AMD announced a strategic relationship on December 16, 2026, reported by Benzinga, to collaborate on enterprise AI and compute solutions. While positive long-term, the announcement lacks "
-    },
-    {
-      "id": "alp-145610630",
-      "t": "2026-12-16T16:01:46Z",
-      "headline": "CVS Health Releases Report on Women's Cardiovascular Health",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cvs-health-beyond-the-heart-what-womens-health-can-reveal-about-cardi-1554449",
-      "symbol": "CVS",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610628",
-      "t": "2026-12-16T16:01:44Z",
-      "headline": "The Walt Disney Company Ranked No. 1 Global Licensor for 28th Consecutive Year",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422541/0/en/toys-pok%C3%A9mon-and-breakout-fandoms-reshape-the-2027-brand-licensing-landscape-as-disney-holds-the-throne.html",
-      "symbol": "DIS",
-      "verdict": "avoid",
-      "score": 0.0251,
-      "change_pct": -2.78,
-      "note": "Benzinga reported on Dec 16, 2026, that Disney was named top global licensor for the 28th consecutive year. This legacy ranking is incremental news already anticipated and priced in by investors."
-    },
-    {
-      "id": "alp-145610629",
-      "t": "2026-12-16T16:01:44Z",
-      "headline": "Gilead Sciences Completes Negotiations with pCPA for HEPCLUDEX\u00ae in Canada",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.newswire.ca/news-releases/gilead-concludes-pan-canadian-negotiations-for-hepcludex-r-bulevirtide-advancing-public-access-for-canadians-with-hepatitis-delta-815847956.html",
-      "symbol": "GILD",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610627",
-      "t": "2026-12-16T16:01:42Z",
-      "headline": "NBG Securities Adjusts Titan S.A. Target Price to \u20ac62.50",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.euro2day.gr/news/market/article/2385122/titan-nea-timhstohos-apo-nbg-sec-perithorio-anodoy.html",
-      "symbol": "TITC",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610626",
-      "t": "2026-12-16T16:01:41Z",
-      "headline": "Cellebrite Acquires Web Intelligence Firm Vetric",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/cellebrite-acquires-leading-web-intelligence-firm-vetric-302969082.html",
-      "symbol": "CLBT",
-      "verdict": "avoid",
-      "score": 0.1339,
-      "change_pct": -1.69,
-      "note": "Cellebrite announced the acquisition of web intelligence firm Vetric for $60 million in cash on December 16, 2026, via Benzinga. Small cash acquisitions often involve integration risks and near-term c"
-    },
-    {
-      "id": "alp-145610625",
-      "t": "2026-12-16T16:01:40Z",
-      "headline": "Research Highlights Divergent AI Visibility Strategies for Amazon and Walmart",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422630/0/en/brightedge-amazon-s-chatgpt-shopping-citations-fall-96-as-it-restricts-ai-shopping-agents.html",
-      "symbol": "AMZN",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610624",
-      "t": "2026-12-16T16:01:39Z",
-      "headline": "Microsoft Discloses Security Incidents Involving Azure AI Agents",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.varindia.com/news/Microsoft%E2%80%99s-60-Day-AI-Warning%3A-Is-the-World-Prepared%3F",
-      "symbol": "MSFT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145610623",
-      "t": "2026-12-16T16:01:38Z",
-      "headline": "Apple and Micron Sign $8.5 Billion Agreement for U.S.-Made Memory",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://stockhouse.com/news/newswire/2026/12/16/micron-and-apple-sign-deals-for-modem-memory-made-virginia",
-      "symbol": "AAPL",
-      "verdict": "avoid",
-      "score": 0.0753,
-      "change_pct": -0.84,
-      "note": "Apple signed an $8.5 billion agreement with Micron for U.S.-made memory for cellular modems, reported by Benzinga on Dec 16, 2026. While a positive multi-year supply milestone, it represents capital d"
-    },
-    {
-      "id": "alp-145610622",
-      "t": "2026-12-16T16:01:35Z",
-      "headline": "AT&T Challenges SpaceX and Grain Management in FCC Filing Regarding 800-MHz Licenses",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
-      "symbol": "T",
-      "verdict": "avoid",
-      "score": 0.0251,
-      "change_pct": -0.78,
-      "note": "AT&T challenged SpaceX's spectrum license usage in an FCC filing on Dec 16, 2026, per Benzinga. Ongoing regulatory squabbles do not provide immediate stock catalysts."
-    },
-    {
-      "id": "alp-145610621",
-      "t": "2026-12-16T16:01:32Z",
-      "headline": "SpaceX Rebuts AT&T Allegations in FCC Spectrum License Dispute",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/spacex-aktie-musk-wehrt-sich-gegen-at&t-im-streit-um-milliarden-frequenzen-1036841553",
-      "symbol": "SPCX",
-      "verdict": "avoid",
-      "score": 0.0251,
-      "change_pct": -2.91,
-      "note": "SpaceX rebutted AT&T's spectrum claims in an FCC response on Dec 16, 2026, reported by Benzinga. Legal and regulatory dispute filings rarely trigger positive short-term equity upside."
-    },
-    {
-      "id": "sec-89d4b884520afcff",
-      "t": "2026-12-16T15:45:16Z",
-      "headline": "CHEMUNG FINANCIAL CORP filed an 8-K: Item 5.03 (other); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/763563/000117184326008086/0001171843-26-008086-index.htm",
-      "symbol": "CHMG",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-0ecc6e3a8b55cec1",
-      "t": "2026-12-16T15:44:25Z",
-      "headline": "CLOUDASTRUCTURE, INC. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 3.02 (other); Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1709628/000168316826009567/0001683168-26-009567-index.htm",
-      "symbol": "CSAI",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145583512",
-      "t": "2026-12-16T15:34:22Z",
-      "headline": "Deutsche Bank Survey Identifies Cyberattacks as Top Market Risk for 2027",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://themalaysianreserve.com/2026/12/16/cyberattacks-top-market-risks-in-2027-deutsche-bank-survey-says/",
-      "symbol": "DB",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145581505",
-      "t": "2026-12-16T15:32:19Z",
-      "headline": "Finnair Expands Baltic Network and Increases Frequencies on Key Routes",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_b1b89db3-424c-457f-b6d9-597df4abaa0f",
-      "symbol": "FIA1S",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145581504",
-      "t": "2026-12-16T15:32:14Z",
-      "headline": "RBC Capital Markets Raises Allianz Price Target",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/allianz-price-target-raised-as-rbc-notes-strength-in-diversification-capital-position-ce7850dcd98df420",
-      "symbol": "ALV",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145581503",
-      "t": "2026-12-16T15:32:04Z",
-      "headline": "WISA Group Plc Revises Financial Reporting Schedule for 2027",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_04c75d5f-09aa-48ab-8d04-8f7c67470900",
-      "symbol": "WISA",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145580501",
-      "t": "2026-12-16T15:31:42Z",
-      "headline": "DoubleVerify Expands Podcast Brand Suitability Controls to Spotify",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
-      "symbol": "SPOT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145580500",
-      "t": "2026-12-16T15:31:42Z",
-      "headline": "beehiiv Launches Video Podcast Integration for Spotify and YouTube",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422675/0/en/beehiiv-launches-video-podcasts-letting-creators-publish-to-youtube-and-spotify-from-a-single-upload.html",
-      "symbol": "SPOT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145580498",
-      "t": "2026-12-16T15:31:39Z",
-      "headline": "Santander Climate Fund Co-Leads \u20ac25 Million Series A for QphoX",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.einpresswire.com/article/962835919/qphox-announces-25-million-series-a-to-connect-and-scale-quantum-computers",
-      "symbol": "SAN",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145580497",
-      "t": "2026-12-16T15:31:37Z",
-      "headline": "Nayax Strengthens Payment Infrastructure in Hungary Through Partnership With SimplePay",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422490/0/en/nayax-strengthens-payment-infrastructure-in-hungary-through-partnership-with-simplepay-of-otp-bank-group.html",
-      "symbol": "NYAX",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145580496",
-      "t": "2026-12-16T15:31:32Z",
-      "headline": "ABB Appoints Usain Bolt as Chief Outrun Officer",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.einpresswire.com/article/962940624/effective-immediately-abb-appoints-usain-bolt-as-chief-outrun-officer",
-      "symbol": "ABBN",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145580495",
-      "t": "2026-12-16T15:31:30Z",
-      "headline": "Citi Analysts Project Growth for Novartis in 2027",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/news/post/1007764009/novartis-s-long-term-outlook-is-improving-market-talk",
-      "symbol": "NVS",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-456d35fd00202466",
-      "t": "2026-12-16T14:52:27Z",
-      "headline": "Vylor Inc. filed an 8-K: Item 8.01 (Other events)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/2128626/000119312526498698/0001193125-26-498698-index.htm",
-      "symbol": "VYLR",
-      "verdict": "avoid",
-      "score": 0.0488,
-      "change_pct": -0.24,
-      "note": "Vylor Inc. filed a Form 8-K under Item 8.01 on December 16, 2026. Generic Item 8.01 filings without concrete financial impact details do not provide a clear actionable upside catalyst."
-    },
-    {
-      "id": "alp-145524942",
-      "t": "2026-12-16T14:35:38Z",
-      "headline": "Morgan Stanley Involved in AS Watson Group IPO Preparations",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://themalaysianreserve.com/2026/12/16/ck-hutchisons-as-watson-said-to-be-planning-ipo-filings-by-year-end/",
-      "symbol": "MS",
-      "verdict": "avoid",
-      "score": 0.055,
-      "change_pct": 0.27,
-      "note": "On December 16, 2026, Benzinga reported Morgan Stanley's involvement in AS Watson Group IPO preparations and its advisory role in the $1.2 billion acquisition of Reservoir Media. While positive for fe"
-    },
-    {
-      "id": "alp-145524941",
-      "t": "2026-12-16T14:35:38Z",
-      "headline": "Morgan Stanley & Co. LLC Serves as Financial Advisor in Reservoir Media Acquisition",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/reservoir-media-to-be-acquired-by-wesbild-and-richmond-hill-for-1-2-billion-302968719.html",
-      "symbol": "MS",
-      "verdict": "avoid",
-      "score": 0.055,
-      "change_pct": 0.27,
-      "note": "On December 16, 2026, Benzinga reported Morgan Stanley's involvement in AS Watson Group IPO preparations and its advisory role in the $1.2 billion acquisition of Reservoir Media. While positive for fe"
-    },
-    {
-      "id": "alp-145522960",
-      "t": "2026-12-16T14:33:55Z",
-      "headline": "Morgan Stanley Adjusts Price Target on Lockheed Martin to $696 From $835",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-lockheed-martin-to-696-from-835-keeps-overweight-rating-ce7850dcd888f323",
-      "symbol": "LMT",
-      "verdict": "avoid",
-      "score": 0.0825,
-      "change_pct": -1.73,
-      "note": "On December 16, 2026, Benzinga reported that Morgan Stanley reduced its price target on Lockheed Martin from $835 to $696, while retaining an Overweight rating. Analyst price target cuts create slight"
-    },
-    {
-      "id": "alp-145522959",
-      "t": "2026-12-16T14:33:48Z",
-      "headline": "TPG Co-Leads $4 Billion Funding Round for Databricks",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
-      "symbol": "TPG",
-      "verdict": "avoid",
-      "score": 0.0688,
-      "change_pct": -0.18,
-      "note": "On December 16, 2026, Benzinga reported that TPG co-led a $4 billion funding round for Databricks. Participating in venture or growth equity rounds is standard operational business for alternative ass"
-    },
-    {
-      "id": "alp-145522958",
-      "t": "2026-12-16T14:33:48Z",
-      "headline": "TPG Participates in Funding Round for Ramp",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html",
-      "symbol": "TPG",
-      "verdict": "avoid",
-      "score": 0.0688,
-      "change_pct": -0.18,
-      "note": "On December 16, 2026, Benzinga reported that TPG co-led a $4 billion funding round for Databricks. Participating in venture or growth equity rounds is standard operational business for alternative ass"
-    },
-    {
-      "id": "alp-145522957",
-      "t": "2026-12-16T14:33:16Z",
-      "headline": "T. Rowe Price Leads $4 Billion Funding Round for Databricks",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/tpg-jpmorgan-t-rowe-price-lead-4-billion-funding-round-for-databricks-ce7850dcd98ef62d",
-      "symbol": "TROW",
-      "verdict": "avoid",
-      "score": 0.055,
-      "change_pct": -2.75,
-      "note": "On December 16, 2026, Benzinga reported T. Rowe Price co-led a $4 billion funding round for Databricks. Asset management participation in private growth rounds is routine portfolio deployment and rare"
-    },
-    {
-      "id": "alp-145522956",
-      "t": "2026-12-16T14:33:06Z",
-      "headline": "Scotiabank Adjusts Price Target on Alliant Energy to $77 From $73",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/scotiabank-adjusts-price-target-on-alliant-energy-to-77-from-73-ce7850dcd98aff27",
-      "symbol": "LNT",
-      "verdict": "avoid",
-      "score": 0.0605,
-      "change_pct": -0.65,
-      "note": "On December 16, 2026, Scotiabank raised its price target on Alliant Energy from $73 to $77 according to Benzinga. Incremental price target tweaks by single sell-side analysts on utility stocks general"
     }
   ],
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 689.89,
-      "change_pct": 0.2,
+      "price": 691.79,
+      "change_pct": 0.47,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 630.55,
-      "change_pct": 0.67,
+      "price": 633.01,
+      "change_pct": 1.06,
       "held": false
     },
     {
-      "symbol": "MU",
-      "price": 784.24,
-      "change_pct": 5.48,
+      "symbol": "CRTO",
+      "price": 26.36,
+      "change_pct": 5.15,
       "held": true
     },
     {
-      "symbol": "NGVT",
-      "price": 54.0,
-      "change_pct": 4.39,
+      "symbol": "MU",
+      "price": 787.07,
+      "change_pct": 5.86,
       "held": true
     }
   ],
@@ -1452,16 +1619,16 @@
   "costs": [
     {
       "date": "2026-12-16",
-      "gemini_calls": 10,
-      "input_tokens": 36335,
-      "output_tokens": 18270,
-      "thought_tokens": 29594,
-      "gemini_usd": 0.16176,
+      "gemini_calls": 11,
+      "input_tokens": 39443,
+      "output_tokens": 20218,
+      "thought_tokens": 32580,
+      "gemini_usd": 0.178116,
       "by_purpose": {
-        "news_evaluation": 0.16176
+        "news_evaluation": 0.178116
       },
-      "runs": 12,
-      "actions_minutes": 8.67
+      "runs": 13,
+      "actions_minutes": 9.53
     }
   ],
   "decisions": [
@@ -1842,6 +2009,77 @@
       "bought": [],
       "quiet_reason": "Read 35 items and assessed 23 stocks. None cleared the bar (score \u2265 0.30). Closest: CLBT at 0.13 \u2014 Cellebrite announced the acquisition of web intelligence firm Vetric for $60 million in cash on December 16, 2026, via Benzinga. Small cash acquisitions often involve integration risks and near-term cash outlays without ",
       "market_note": "Evaluated candidate stocks based on recent news items; none present compelling mispriced short-term upside catalysts to justify long positions.",
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-16T16:45:17Z",
+      "phase": "intraday",
+      "items_read": 62,
+      "stocks_assessed": 10,
+      "top": [
+        {
+          "symbol": "CRTO",
+          "action": "buy",
+          "score": 0.3237,
+          "reason": "AppLovin submitted a binding offer to acquire Criteo for $27.50 per share in cash, valuing the company at $1.5 billion on December 16, 2026 (source: Benzinga, event_id alp-145642848). Trading at $26.365, the cash acquisition offer provides a concrete catalyst ",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "SAN",
+          "action": "avoid",
+          "score": 0.1185,
+          "reason": "Banco Santander shareholders approved issuing up to 166.3 million new shares for the acquisition of Santander Brasil on December 16, 2026 (source: Benzinga, event_id alp-145641756). Equity issuance creates near-term share dilution risk for parent shareholders.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "JCI",
+          "action": "avoid",
+          "score": 0.0762,
+          "reason": "Evercore ISI upgraded Johnson Controls from In Line to Outperform with a $160 price target on December 16, 2026 (source: Benzinga, event_id alp-145642854). While positive, standard sell-side analyst upgrades without corporate earnings changes offer limited alp",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "UBS",
+          "action": "avoid",
+          "score": 0.055,
+          "reason": "AlphaValue/Baader Europe upgraded UBS Group AG from sell to buy on December 16, 2026 (source: Benzinga, event_id alp-145642832). Minor regional broker upgrades rarely generate sustained multi-day outperformance.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "SHEL",
+          "action": "avoid",
+          "score": 0.0476,
+          "reason": "Bank of America and Shell announced a fuel rewards partner program on December 16, 2026 (source: Benzinga, event_id alp-145641753). Marketing partnerships of this scale are immaterial to Shell's global earnings.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "HSBC",
+          "action": "avoid",
+          "score": 0.0476,
+          "reason": "HSBC filed notice detailing ongoing routine share repurchase activity on December 16, 2026 (source: Benzinga, event_id alp-145641755). Routine execution of pre-announced buyback programs is already priced into shares.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "ABG",
+          "action": "avoid",
+          "score": 0.0338,
+          "reason": "The news reported on December 16, 2026 via Benzinga (event_id alp-145642849) concerns broker ABG Sundal Collier upgrading HMS Networks, which represents ticker confusion with Asbury Automotive Group. It provides no fundamental catalyst for ABG US.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "ATO",
+          "action": "avoid",
+          "score": 0.0338,
+          "reason": "The news on December 16, 2026 from Benzinga (event_id alp-145641768) reports a data center contract extension for French IT company Atos, not Atmos Energy. The event is irrelevant to Atmos Energy stock.",
+          "source": "benzinga"
+        }
+      ],
+      "rejected": [],
+      "bought": [
+        "CRTO"
+      ],
+      "quiet_reason": null,
+      "market_note": "Evaluating news events for candidate stocks. CRTO has a definitive binding acquisition offer from AppLovin at $27.50 per share in cash, providing a strong catalyst and upside potential.",
       "risk_actions": []
     }
   ],
