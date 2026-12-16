@@ -448,5 +448,81 @@
     "quiet_reason": null,
     "market_note": "Evaluating news events for candidate stocks. CRTO has a definitive binding acquisition offer from AppLovin at $27.50 per share in cash, providing a strong catalyst and upside potential.",
     "risk_actions": []
+  },
+  {
+    "t": "2026-12-16T18:20:32Z",
+    "phase": "intraday",
+    "items_read": 115,
+    "stocks_assessed": 11,
+    "top": [
+      {
+        "symbol": "BRSL",
+        "action": "buy",
+        "score": 0.1705,
+        "reason": "Director Enrico Drago purchased 450,000 shares of Brightstar Lottery PLC for approximately $3.94 million at $8.76 per share, as disclosed via SEC Form 4 filing on December 16, 2026. Substantial open-market insider purchases of this magnitude represent direct, ",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "GLNG",
+        "action": "avoid",
+        "score": 0.1163,
+        "reason": "Golar LNG closed a $960 million sale and leaseback refinancing for FLNG Hilli on December 16, 2026, unlocking $472 million in cash liquidity. While strengthening the balance sheet, routine capital refinancings rarely prompt dramatic short-term equity outperfor",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "TEL",
+        "action": "avoid",
+        "score": 0.0888,
+        "reason": "Barclays downgraded TE Connectivity to Equalweight with a price target of $242 on December 16, 2026. Wall Street downgrades generally serve as headwinds rather than positive catalysts for near-term price appreciation.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "OR",
+        "action": "avoid",
+        "score": 0.0846,
+        "reason": "L'Oreal announced an agreement to acquire a 10% minority stake in Giorgio Armani, reported by Benzinga on December 16, 2026. Minority equity stake acquisitions require significant cash deployment without granting operational control, providing uncertain near-t",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "DPC",
+        "action": "avoid",
+        "score": 0.0762,
+        "reason": "Morgan Stanley lowered its price target on DPC Holdings PLC from $47 to $42 on December 16, 2026, maintaining an Equalweight rating. Negative target revisions signal broker caution.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "EG",
+        "action": "avoid",
+        "score": 0.0762,
+        "reason": "Citigroup lowered its price target on Everest Group to $435 from $445 on December 16, 2026. Reduced price targets indicate a lack of immediate upside catalyst.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "KLAR",
+        "action": "avoid",
+        "score": 0.074,
+        "reason": "Wells Fargo raised its price target on Klarna from $21 to $30 on December 16, 2026, while maintaining a bullish rating. Standard analyst price target revisions typically lack the standalone catalyst power to generate sustainable outperformance.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "RNR",
+        "action": "avoid",
+        "score": 0.0635,
+        "reason": "BofA Securities raised its price target for RenaissanceRe from $455 to $466 on December 16, 2026, maintaining a Buy rating. Minor price target adjustments rarely act as substantial market-beating triggers.",
+        "source": "benzinga"
+      }
+    ],
+    "rejected": [
+      {
+        "symbol": "BRSL",
+        "score": 0.1705,
+        "why": "score 0.17 below threshold 0.30",
+        "reason": "Director Enrico Drago purchased 450,000 shares of Brightstar Lottery PLC for approximately $3.94 million at $8.76 per share, as disclosed via SEC Form 4 filing on December 16, 2026. Substantial open-market insider purchases of this magnitude represent direct, high-conviction financial commitment from key executive leadership."
+      }
+    ],
+    "bought": [],
+    "quiet_reason": "Read 115 items and assessed 11 stocks. None cleared the bar (score \u2265 0.30). Closest: BRSL at 0.17 \u2014 Director Enrico Drago purchased 450,000 shares of Brightstar Lottery PLC for approximately $3.94 million at $8.76 per share, as disclosed via SEC Form 4 filing on December 16, 2026. Substantial open-market insider purcha",
+    "market_note": "Evaluating 11 candidate equities. Identified one actionable high-conviction insider purchase event on BRSL (SEC Form 4 filing showing $3.94M purchase by director). Other candidates involve routine analyst rating changes, debt refinancings, or ticker mismatches in coverage.",
+    "risk_actions": []
   }
 ]

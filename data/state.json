@@ -90,6 +90,13 @@
       "seconds": 51.7,
       "placed": 1,
       "emails": 0
+    },
+    {
+      "t": "2026-12-16T18:20:32Z",
+      "phase": "intraday",
+      "seconds": 48.1,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [
@@ -143,7 +150,7 @@
       "detail": "<179743333187.60211.17716739305020995604@anchorline.pilot>"
     }
   ],
-  "last_news_scan": "2026-12-16T16:44:29Z",
+  "last_news_scan": "2026-12-16T18:19:53Z",
   "plan": {
     "date": "2026-12-16",
     "executed": true,
