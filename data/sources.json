@@ -1,0 +1,74 @@
+{
+  "sec_8k": {
+    "name": "SEC EDGAR 8-K filing",
+    "kind": "Regulator filing (primary)",
+    "prior": 0.65,
+    "a": 3.9000000000000004,
+    "b": 2.0999999999999996,
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "sum_alpha": 0.0,
+    "history": []
+  },
+  "prnewswire": {
+    "name": "PR Newswire",
+    "kind": "Company press release (primary)",
+    "prior": 0.55,
+    "a": 3.3000000000000003,
+    "b": 2.6999999999999997,
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "sum_alpha": 0.0,
+    "history": []
+  },
+  "benzinga": {
+    "name": "Benzinga via Alpaca News",
+    "kind": "Financial newswire (secondary)",
+    "prior": 0.55,
+    "a": 3.3000000000000003,
+    "b": 2.6999999999999997,
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "sum_alpha": 0.0,
+    "history": []
+  },
+  "fed": {
+    "name": "Federal Reserve",
+    "kind": "Macro (context only)",
+    "prior": 0.7,
+    "a": 4.199999999999999,
+    "b": 1.8000000000000003,
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "sum_alpha": 0.0,
+    "history": []
+  },
+  "bls": {
+    "name": "US Bureau of Labor Statistics",
+    "kind": "Macro (context only)",
+    "prior": 0.7,
+    "a": 4.199999999999999,
+    "b": 1.8000000000000003,
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "sum_alpha": 0.0,
+    "history": []
+  },
+  "marketwatch": {
+    "name": "MarketWatch",
+    "kind": "Market commentary (context only)",
+    "prior": 0.45,
+    "a": 2.7,
+    "b": 3.3000000000000003,
+    "trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "sum_alpha": 0.0,
+    "history": []
+  }
+}

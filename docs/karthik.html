@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anchorline — Investment head view</title>
+<meta name="description" content="Every trade, its reason and news source, source trust, conditions and daily running cost.">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap" id="app"><div class="empty">Loading…</div></div>
+<script src="assets/app.js"></script>
+<script>
+(async function () {
+  const { esc, money, pct, dir, date, day, nav, footer, lineChart, eventLink } = AL;
+  const app = document.getElementById("app");
+  let d;
+  try { d = await AL.load(); } catch (e) { app.innerHTML = nav("karthik.html") + '<div class="empty">No data yet: the first scheduled run will create it.</div>'; return; }
+  const a = d.account, s = d.stats, r = d.rules;
+  const trades = d.trades.slice().reverse();
+  const closed = d.trades.filter(t => t.status === "closed");
+  const winRate = closed.length ? (s.wins / closed.length * 100).toFixed(0) + "%" : "—";
+
+  const tradeRows = trades.map(t => {
+    const ret = t.status === "closed" ? t.return_pct : t.unrealized_pct;
+    const ev = (t.events || [])[0];
+    return `<tr>
+      <td class="sym">${esc(t.symbol)}</td>
+      <td><span class="tag ${t.status === "open" ? "on" : ""}">${esc(t.status)}</span></td>
+      <td class="num">${esc(day(t.entry_date))}${t.closed_at ? "<br>→ " + esc(date(t.closed_at)) : "<br>sell by " + esc(day(t.exit_due))}</td>
+      <td class="num">${t.qty != null ? Number(t.qty).toFixed(0) : "—"}</td>
+      <td class="num">${money(t.entry_price ?? t.est_price)}${t.exit_price ? "<br>" + money(t.exit_price) : ""}</td>
+      <td class="num ${dir(ret)}">${pct(ret)}${t.pnl != null ? "<br>" + money(t.pnl) : ""}</td>
+      <td class="num">${t.alpha_pct != null ? pct(t.alpha_pct) : "—"}</td>
+      <td class="num">${t.score != null ? t.score.toFixed(2) : "—"}</td>
+      <td class="reason">${esc(t.reason)}${eventLink(ev)}
+        <details><summary>Detail</summary><small>Sources: ${esc((t.sources || []).join(", "))} · materiality ${t.materiality} × confidence ${t.confidence} × trust ${t.trust_at_entry}<br>
+        Risks: ${esc(t.risks || "—")}<br>Stop ${money(t.stop_price)} · target ${money(t.take_profit_price)}${t.exit_reason ? "<br>Exit: " + esc(t.exit_reason) : ""}
+        ${(t.learning_notes || []).map(n => "<br>Learning: " + esc(n)).join("")}</small></details></td>
+    </tr>`;
+  }).join("");
+
+  const posRows = d.positions.map(p => `<tr><td class="sym">${esc(p.symbol)}</td><td class="num">${p.qty.toFixed(0)}</td>
+    <td class="num">${money(p.avg_entry)}</td><td class="num">${money(p.price)}</td><td class="num">${money(p.market_value)}</td>
+    <td class="num">${p.weight_pct.toFixed(1)}%</td><td class="num ${dir(p.unrealized_pct)}">${pct(p.unrealized_pct)}</td></tr>`).join("");
+
+  const srcRows = d.sources.slice().sort((x, y) => y.trust - x.trust).map(src => `<div class="trust-row">
+      <div><div style="color:#fff">${esc(src.name)}</div><div class="note">${esc(src.kind)} · ${src.trades} trade(s), ${src.wins} beat the S&amp;P</div></div>
+      <div class="trust-bar" title="Starting trust ${src.prior.toFixed(2)}"><b style="width:${(src.trust * 100).toFixed(1)}%"></b><s style="left:${(src.prior * 100).toFixed(1)}%"></s></div>
+      <div class="num" style="font-family:var(--mono);color:#fff">${src.trust.toFixed(2)}</div></div>`).join("");
+
+  const decRows = d.decisions.slice().reverse().slice(0, 14).map(x => `<tr><td class="num">${esc(date(x.t))}</td><td><span class="tag">${esc(x.phase)}</span></td>
+     <td class="num">${x.items_read}</td><td class="num">${x.stocks_assessed}</td><td>${x.bought.length ? esc(x.bought.join(", ")) : "—"}</td>
+     <td class="reason">${esc(x.quiet_reason || x.market_note || "")}${(x.rejected || []).slice(0, 3).map(j => `<small>${esc(j.symbol)}: not bought — ${esc(j.why)}</small>`).join("")}
+     ${(x.risk_actions || []).map(j => `<small>${esc(j)}</small>`).join("")}</td></tr>`).join("");
+
+  const costRows = d.costs.slice().reverse().map(c => `<tr><td class="num">${esc(day(c.date))}</td><td class="num">${c.runs}</td><td class="num">${c.gemini_calls}</td>
+     <td class="num">${(c.input_tokens / 1000).toFixed(1)}k / ${((c.output_tokens + c.thought_tokens) / 1000).toFixed(1)}k</td>
+     <td class="num">$${c.gemini_usd.toFixed(4)}</td><td class="num">${c.actions_minutes.toFixed(1)} min · $0</td><td class="num">$0</td>
+     <td class="num" style="color:#fff">$${c.gemini_usd.toFixed(4)}</td></tr>`).join("");
+  const totalCost = d.costs.reduce((x, c) => x + c.gemini_usd, 0);
+
+  const ruleList = [["Max per stock", r.max_position_pct + "%"], ["New position size", r.target_position_pct + "%"], ["Cash kept free", r.min_cash_pct + "%"],
+    ["Max holding", r.max_hold_days + " trading days"], ["Stop-loss", "-" + r.stop_loss_pct + "%"], ["Take-profit", "+" + r.take_profit_pct + "%"],
+    ["Min score to trade", r.min_score], ["Max open positions", r.max_open_positions], ["New trades per day", r.max_new_trades_per_day],
+    ["Trading paused", r.trading_paused ? "yes" : "no"], ["Blocked tickers", (r.blocked_symbols || []).join(", ") || "none"], ["Blocked sectors", (r.blocked_sectors || []).join(", ") || "none"]];
+
+  app.innerHTML = nav("karthik.html") + `
+  <header class="hero rise">
+    <div class="eyebrow">Investment head · full picture</div>
+    <h1 class="display">Every trade, <em>every reason</em></h1>
+    <p class="lede">Each position was opened because of a specific news event or filing, linked below. Sizes, holding limits and cash are enforced by code; the AI only judges the news.</p>
+    <div class="meta">
+      <div><div class="k">Portfolio value</div><div class="v">${money(a.equity, 0)}</div><div class="s ${dir(a.return_pct)}">${pct(a.return_pct)} · ${money(a.pnl)}</div></div>
+      <div><div class="k">Cash</div><div class="v">${a.cash_pct.toFixed(0)}%</div><div class="s">${money(a.cash, 0)} free</div></div>
+      <div><div class="k">Completed trades</div><div class="v">${s.completed}<span style="font-size:.5em;color:#64748B"> / ${d.pilot.min_completed_trades}</span></div><div class="s">${s.open} open · win rate ${winRate}</div></div>
+      <div><div class="k">Avg vs S&amp;P 500</div><div class="v">${s.avg_alpha_pct == null ? "—" : pct(s.avg_alpha_pct)}</div><div class="s">per closed trade</div></div>
+    </div>
+  </header>
+
+  <section class="rise d1"><div class="sec-head"><div><div class="eyebrow">01 / Progress</div><h2>Portfolio against the market</h2></div>
+    <div class="note">Pilot ${esc(day(d.pilot.pilot_start))} – ${esc(day(d.pilot.pilot_end))} 2026 · started at ${money(d.pilot.starting_capital, 0)}</div></div>
+    <div class="panel" id="chart"></div></section>
+
+  <section><div class="sec-head"><div><div class="eyebrow">02 / Holdings</div><h2>Open positions</h2></div><div class="note">No stock may exceed ${r.max_position_pct}% of the portfolio.</div></div>
+    <div class="panel scroll">${posRows ? `<table><thead><tr><th>Stock</th><th class="num">Shares</th><th class="num">Entry</th><th class="num">Now</th><th class="num">Value</th><th class="num">Weight</th><th class="num">P/L</th></tr></thead><tbody>${posRows}</tbody></table>` : '<div class="empty">No open positions.</div>'}</div></section>
+
+  <section id="trades"><div class="sec-head"><div><div class="eyebrow">03 / Ledger</div><h2>All trades and their reasons</h2></div>
+    <div class="note">vs S&amp;P = the trade's return minus the S&amp;P 500's over the same holding period. Score = materiality × confidence × source trust.</div></div>
+    <div class="panel scroll">${tradeRows ? `<table><thead><tr><th>Stock</th><th>Status</th><th class="num">Dates</th><th class="num">Qty</th><th class="num">Entry / exit</th><th class="num">Return</th><th class="num">vs S&amp;P</th><th class="num">Score</th><th>Reason and news</th></tr></thead><tbody>${tradeRows}</tbody></table>` : '<div class="empty">No trades yet.</div>'}</div></section>
+
+  <section><div class="sec-head"><div><div class="eyebrow">04 / Decisions</div><h2>What the system read, and why it did or didn't trade</h2></div></div>
+    <div class="panel scroll">${decRows ? `<table><thead><tr><th class="num">Run</th><th>Phase</th><th class="num">Items</th><th class="num">Stocks</th><th>Bought</th><th>Notes</th></tr></thead><tbody>${decRows}</tbody></table>` : '<div class="empty">No runs yet.</div>'}</div></section>
+
+  <section id="sources"><div class="sec-head"><div><div class="eyebrow">05 / Learning</div><h2>How far each source is trusted</h2></div>
+    <div class="note">Trust moves after every closed trade: up when the trade beat the S&amp;P 500, down when it lagged, more for bigger misses. The grey tick is the starting trust.</div></div>
+    <div class="panel">${srcRows}</div></section>
+
+  <section><div class="sec-head"><div><div class="eyebrow">06 / Conditions</div><h2>Rules in force</h2></div><div class="note">Changeable only by an authenticated email from the investment head. Reports go to ${esc((d.report_recipients || []).join(", "))}.</div></div>
+    <div class="bento">${ruleList.map(([k, v], i) => `<div class="card"><div class="idx">${String(i + 1).padStart(2, "0")} / ${esc(k)}</div><div class="big" style="font-size:30px">${esc(v)}</div></div>`).join("")}
+      <div class="card span4"><div class="idx">Fixed by the committee</div>${d.immutable.map(x => `<div class="sub" style="margin-top:8px">— ${esc(x)}</div>`).join("")}
+      ${(r.extra_instructions || []).length ? `<div class="idx" style="margin-top:22px">Conditions from email</div>` + r.extra_instructions.map(x => `<div class="sub" style="margin-top:8px;color:#fff">— ${esc(x)}</div>`).join("") : ""}</div></div>
+    <div class="panel scroll" style="margin-top:24px">${d.emails.length ? `<table><thead><tr><th class="num">Received</th><th>From</th><th>Subject</th><th>Type</th><th>What the system did</th></tr></thead><tbody>${d.emails.slice().reverse().map(e => `<tr><td class="num">${esc(date(e.received_at))}</td><td>${esc(e.from)}${e.trusted ? ' <span class="tag on">trusted</span>' : ""}</td><td>${esc(e.subject)}</td><td><span class="tag">${esc(e.category)}</span></td><td class="reason">${esc(e.summary)}<small>${esc(e.action)}</small>${(e.applied || []).map(x => `<small>applied: ${esc(x)}</small>`).join("")}</td></tr>`).join("")}</tbody></table>` : '<div class="empty">No emails received yet.</div>'}</div></section>
+
+  <section id="costs"><div class="sec-head"><div><div class="eyebrow">07 / Running cost</div><h2>Cost of running the system</h2></div>
+    <div class="note">AI cost is estimated from tokens used at list price. Broker (Alpaca paper), market data, scheduler (GitHub Actions) and email are on free tiers. Pilot total: $${totalCost.toFixed(4)}.</div></div>
+    <div class="panel scroll">${costRows ? `<table><thead><tr><th class="num">Day</th><th class="num">Runs</th><th class="num">AI calls</th><th class="num">Tokens in / out</th><th class="num">AI cost</th><th class="num">Compute</th><th class="num">Broker + email</th><th class="num">Total</th></tr></thead><tbody>${costRows}</tbody></table>` : '<div class="empty">No cost recorded yet.</div>'}</div></section>
+  ` + footer(d);
+  lineChart(document.getElementById("chart"), d);
+  if (location.hash) { const t = document.querySelector(location.hash); if (t) t.scrollIntoView(); }
+})();
+</script>
+</body>
+</html>

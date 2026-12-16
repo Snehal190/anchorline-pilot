@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anchorline — Family view</title>
+<meta name="description" content="A family's share of the Anchorline pilot portfolio.">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap" id="app"><div class="empty">Loading…</div></div>
+<script src="assets/app.js"></script>
+<script>
+(async function () {
+  const { esc, money, pct, dir, day, date, nav, footer, lineChart } = AL;
+  const app = document.getElementById("app");
+  let d;
+  try { d = await AL.load(); } catch (e) { app.innerHTML = nav("family.html") + '<div class="empty">No data yet.</div>'; return; }
+  const fams = d.families || [];
+  const id = new URLSearchParams(location.search).get("f") || "F07";
+  const f = fams.find(x => x.id === id) || fams[0];
+  if (!f) { app.innerHTML = nav("family.html") + '<div class="empty">No families configured.</div>'; return; }
+  const k = f.share_pct / 100, a = d.account;
+  const start = d.pilot.starting_capital * k, value = a.equity * k, pnl = value - start;
+  const closed = d.trades.filter(t => t.status === "closed").slice().reverse();
+
+  const pos = d.positions.map(p => `<tr><td class="sym">${esc(p.symbol)}</td><td class="num">${money(p.market_value * k)}</td>
+    <td class="num">${(p.market_value * k / value * 100).toFixed(1)}%</td><td class="num ${dir(p.unrealized_pct)}">${pct(p.unrealized_pct)}</td>
+    <td class="num">${money(p.unrealized_pl * k)}</td></tr>`).join("");
+  const recent = closed.slice(0, 12).map(t => `<tr><td class="sym">${esc(t.symbol)}</td><td class="num">${esc(day(t.entry_date))} → ${esc(date(t.closed_at))}</td>
+    <td class="num ${dir(t.return_pct)}">${pct(t.return_pct)}</td><td class="num">${money(t.pnl * k)}</td>
+    <td class="reason">${esc((t.reason || "").split(". ")[0])}.</td></tr>`).join("");
+
+  app.innerHTML = nav("family.html") + `
+  <header class="hero rise">
+    <div class="eyebrow">Family point of contact · ${esc(f.name)}</div>
+    <h1 class="display">Your share, <em>${money(value, 0)}</em></h1>
+    <p class="lede">${esc(f.name)} holds ${f.share_pct.toFixed(1)}% of the pilot portfolio. Every figure here is that share of the whole: the same trades, scaled to your family.</p>
+    <div class="meta">
+      <div><div class="k">Your share</div><div class="v">${f.share_pct.toFixed(1)}%</div><div class="s">of ${money(a.equity, 0)}</div></div>
+      <div><div class="k">Started with</div><div class="v">${money(start, 0)}</div><div class="s">${esc(day(d.pilot.pilot_start))} 2026</div></div>
+      <div><div class="k">Gain / loss</div><div class="v">${money(pnl, 0)}</div><div class="s ${dir(pnl)}">${pct(a.return_pct)}</div></div>
+      <div><div class="k">Held in cash</div><div class="v">${money(a.cash * k, 0)}</div><div class="s">${a.cash_pct.toFixed(0)}% of your share</div></div>
+    </div>
+  </header>
+  <section class="rise d1"><div class="sec-head"><div><div class="eyebrow">01 / Growth</div><h2>Your share over the pilot</h2></div></div>
+    <div class="panel" id="chart"></div></section>
+  <section><div class="sec-head"><div><div class="eyebrow">02 / Holdings</div><h2>What your share holds now</h2></div></div>
+    <div class="panel scroll">${pos ? `<table><thead><tr><th>Stock</th><th class="num">Your value</th><th class="num">Of your share</th><th class="num">Change</th><th class="num">Your P/L</th></tr></thead><tbody>${pos}</tbody></table>` : '<div class="empty">All in cash right now.</div>'}</div></section>
+  <section><div class="sec-head"><div><div class="eyebrow">03 / Recent</div><h2>Completed trades</h2></div><div class="note">Each trade was opened because of a specific news event and sold within ${d.rules.max_hold_days} trading days.</div></div>
+    <div class="panel scroll">${recent ? `<table><thead><tr><th>Stock</th><th class="num">Held</th><th class="num">Return</th><th class="num">Your P/L</th><th>Why it was bought</th></tr></thead><tbody>${recent}</tbody></table>` : '<div class="empty">No completed trades yet.</div>'}</div></section>
+  <p class="note" style="margin-top:28px">${esc(d.families_note || "Family names and shares are illustrative for this pilot.")}</p>
+  ` + footer(d);
+  lineChart(document.getElementById("chart"), d, k, "Your share");
+})();
+</script>
+</body>
+</html>

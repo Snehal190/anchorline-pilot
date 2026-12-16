@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anchorline — Owner summary</title>
+<meta name="description" content="How the pilot portfolio is doing overall.">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="wrap" id="app"><div class="empty">Loading…</div></div>
+<script src="assets/app.js"></script>
+<script>
+(async function () {
+  const { esc, money, pct, dir, day, nav, footer, lineChart } = AL;
+  const app = document.getElementById("app");
+  let d;
+  try { d = await AL.load(); } catch (e) { app.innerHTML = nav("owner.html") + '<div class="empty">No data yet.</div>'; return; }
+  const a = d.account, s = d.stats, r = d.rules;
+  const closed = d.trades.filter(t => t.status === "closed");
+  const spy = (d.snapshots || []).filter(x => x.spy);
+  const spyRet = spy.length > 1 ? (spy[spy.length - 1].spy / spy[0].spy - 1) * 100 : null;
+  const maxW = d.positions.reduce((m, p) => Math.max(m, p.weight_pct), 0);
+  const verdict = a.return_pct >= 0 ? "ahead" : "behind";
+  const best = s.best, worst = s.worst;
+
+  app.innerHTML = nav("owner.html") + `
+  <header class="hero rise">
+    <div class="eyebrow">Owner · summary</div>
+    <h1 class="display">${money(a.equity, 0)} <em>${pct(a.return_pct)}</em></h1>
+    <p class="lede">The pilot portfolio is ${verdict} of its $100,000 start${spyRet != null ? `, against ${pct(spyRet)} for the S&amp;P 500 over the same runs` : ""}. Positions are spread across news events and capped at ${r.max_position_pct}% each, so no single decision can sink the portfolio.</p>
+    <div class="meta">
+      <div><div class="k">Profit / loss</div><div class="v">${money(a.pnl, 0)}</div><div class="s ${dir(a.pnl)}">${pct(a.return_pct)}</div></div>
+      <div><div class="k">Completed trades</div><div class="v">${s.completed}</div><div class="s">target ${d.pilot.min_completed_trades} by ${esc(day(d.pilot.pilot_end))}</div></div>
+      <div><div class="k">Win rate</div><div class="v">${closed.length ? (s.wins / closed.length * 100).toFixed(0) + "%" : "—"}</div><div class="s">${s.wins} of ${closed.length} profitable</div></div>
+      <div><div class="k">Cash</div><div class="v">${a.cash_pct.toFixed(0)}%</div><div class="s">never below ${r.min_cash_pct}%</div></div>
+    </div>
+  </header>
+  <section class="rise d1"><div class="sec-head"><div><div class="eyebrow">01 / Performance</div><h2>Growth since the start</h2></div></div>
+    <div class="panel" id="chart"></div></section>
+  <section><div class="sec-head"><div><div class="eyebrow">02 / At a glance</div><h2>The headlines</h2></div></div>
+    <div class="bento">
+      <div class="card"><div class="idx">01 / Best trade</div><div class="big">${best && best.pnl > 0 ? esc(best.symbol) : "—"}</div><div class="sub">${best && best.pnl > 0 ? money(best.pnl) + " · " + pct(best.return_pct) : "no winners yet"}</div></div>
+      <div class="card"><div class="idx">02 / Worst trade</div><div class="big">${worst && worst.pnl < 0 ? esc(worst.symbol) : "—"}</div><div class="sub">${worst && worst.pnl < 0 ? money(worst.pnl) + " · " + pct(worst.return_pct) : "no losers yet"}</div></div>
+      <div class="card"><div class="idx">03 / Largest position</div><div class="big">${maxW ? maxW.toFixed(1) + "%" : "—"}</div><div class="sub">limit ${r.max_position_pct}% per stock</div></div>
+      <div class="card"><div class="idx">04 / Open now</div><div class="big">${d.positions.length}</div><div class="sub">${d.positions.map(p => esc(p.symbol)).join(" · ") || "fully in cash"}</div></div>
+      <div class="card span4"><div class="idx">Why not "all into the hottest stock"</div>
+        <div class="sub" style="margin-top:12px;line-height:1.8;color:#E2E8F0;font-family:var(--sans);font-size:15px">The committee's biggest fear is one bad call wiping out the portfolio. So every position is capped at ${r.max_position_pct}% of the portfolio, cut automatically at −${r.stop_loss_pct}%, and sold within ${r.max_hold_days} trading days. A quiet day can pass with no trade: a trade without a good reason is worse than none.</div></div>
+    </div></section>
+  ` + footer(d);
+  lineChart(document.getElementById("chart"), d);
+})();
+</script>
+</body>
+</html>

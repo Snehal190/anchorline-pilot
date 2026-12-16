@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+data/cache_cik.json
+.claude/

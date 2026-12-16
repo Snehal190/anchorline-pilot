@@ -1,0 +1,76 @@
+{
+  "note": "Illustrative split for the pilot dashboard. Names and shares are fictional.",
+  "representative": "F07",
+  "families": [
+    {
+      "id": "F01",
+      "name": "Raman family",
+      "share_pct": 11.5
+    },
+    {
+      "id": "F02",
+      "name": "Subramaniam family",
+      "share_pct": 9.0
+    },
+    {
+      "id": "F03",
+      "name": "Krishnaswamy family",
+      "share_pct": 8.5
+    },
+    {
+      "id": "F04",
+      "name": "Natarajan family",
+      "share_pct": 8.0
+    },
+    {
+      "id": "F05",
+      "name": "Palaniswami family",
+      "share_pct": 7.5
+    },
+    {
+      "id": "F06",
+      "name": "Venkatesh family",
+      "share_pct": 7.5
+    },
+    {
+      "id": "F07",
+      "name": "Sundaram family",
+      "share_pct": 7.0
+    },
+    {
+      "id": "F08",
+      "name": "Gounder family",
+      "share_pct": 6.5
+    },
+    {
+      "id": "F09",
+      "name": "Iyer family",
+      "share_pct": 6.5
+    },
+    {
+      "id": "F10",
+      "name": "Chettiar family",
+      "share_pct": 6.0
+    },
+    {
+      "id": "F11",
+      "name": "Murugesan family",
+      "share_pct": 5.5
+    },
+    {
+      "id": "F12",
+      "name": "Balasubramanian family",
+      "share_pct": 6.0
+    },
+    {
+      "id": "F13",
+      "name": "Ramasamy family",
+      "share_pct": 5.5
+    },
+    {
+      "id": "F14",
+      "name": "Thangavel family",
+      "share_pct": 5.0
+    }
+  ]
+}

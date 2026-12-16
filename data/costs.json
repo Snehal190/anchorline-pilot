@@ -1,0 +1,12 @@
+{
+  "2026-12-16": {
+    "gemini_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "thought_tokens": 0,
+    "gemini_usd": 0.0,
+    "by_purpose": {},
+    "runs": 1,
+    "actions_minutes": 0.0
+  }
+}
