@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:09:43Z",
+  "generated_at": "2026-12-16T23:25:36Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99369.38,
+    "equity": 99347.69,
     "cash": 87154.79,
     "start": 100000.0,
-    "return_pct": -0.6306199999999929,
-    "pnl": -630.6199999999953,
-    "positions_value": 12214.590000000011,
-    "cash_pct": 87.70789351810386,
+    "return_pct": -0.6523100000000004,
+    "pnl": -652.3099999999977,
+    "positions_value": 12192.900000000009,
+    "cash_pct": 87.72704226942768,
     "status": "ACTIVE"
   },
   "stats": {
@@ -329,6 +329,13 @@
       "cash": 87154.79,
       "spy": 696.18,
       "phase": "after"
+    },
+    {
+      "t": "2026-12-16T23:25:36Z",
+      "equity": 99347.69,
+      "cash": 87154.79,
+      "spy": 696.18,
+      "phase": "after"
     }
   ],
   "spy_series": [
@@ -407,6 +414,10 @@
     {
       "t": "2026-12-16T23:09:43Z",
       "spy": 696.18
+    },
+    {
+      "t": "2026-12-16T23:25:36Z",
+      "spy": 696.18
     }
   ],
   "positions": [
@@ -418,17 +429,17 @@
       "market_value": 4879.68,
       "unrealized_pl": 27.6,
       "unrealized_pct": 0.569,
-      "weight_pct": 4.910647525424834
+      "weight_pct": 4.9117196383730715
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 814.99,
-      "market_value": 7334.91,
-      "unrealized_pl": 169.370001,
-      "unrealized_pct": 2.3640000000000003,
-      "weight_pct": 7.381458956471299
+      "price": 812.58,
+      "market_value": 7313.22,
+      "unrealized_pl": 147.680001,
+      "unrealized_pct": 2.061,
+      "weight_pct": 7.361238092199225
     }
   ],
   "trades": [
@@ -603,9 +614,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 814.99,
-      "unrealized_pl": 169.370001,
-      "unrealized_pct": 2.3640000000000003
+      "current_price": 812.58,
+      "unrealized_pl": 147.680001,
+      "unrealized_pct": 2.061
     },
     {
       "id": "T1216-CRTO-39500",
@@ -936,6 +947,13 @@
         "seconds": 2.3,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-16T23:25:36Z",
+        "phase": "after",
+        "seconds": 3.0,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1012,7 +1030,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-16T23:09:43Z",
+    "inbox_checked_at": "2026-12-16T23:25:35Z",
     "ignored_emails": 81
   },
   "quote": {
@@ -1787,8 +1805,8 @@
       "by_purpose": {
         "news_evaluation": 0.268301
       },
-      "runs": 21,
-      "actions_minutes": 12.83
+      "runs": 22,
+      "actions_minutes": 12.88
     }
   ],
   "decisions": [
@@ -2464,6 +2482,18 @@
     },
     {
       "t": "2026-12-16T23:09:43Z",
+      "phase": "after",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-16T23:25:36Z",
       "phase": "after",
       "items_read": 0,
       "stocks_assessed": 0,
