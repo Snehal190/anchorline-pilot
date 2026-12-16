@@ -5,3 +5,5 @@ __pycache__/
 .DS_Store
 data/cache_cik.json
 .claude/
+.vercel
+.env*
