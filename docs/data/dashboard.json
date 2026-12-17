@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:38:22Z",
+  "generated_at": "2026-12-17T12:43:33Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99366.25,
+    "equity": 99454.41,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.6337499999999996,
-    "pnl": -633.75,
-    "positions_value": 12211.779999999999,
-    "cash_pct": 87.71033424326671,
+    "return_pct": -0.5455899999999958,
+    "pnl": -545.5899999999965,
+    "positions_value": 12299.940000000002,
+    "cash_pct": 87.63258461841963,
     "status": "ACTIVE"
   },
   "stats": {
@@ -410,6 +410,13 @@
       "cash": 87154.47,
       "spy": 696.18,
       "phase": "premarket"
+    },
+    {
+      "t": "2026-12-17T12:43:32Z",
+      "equity": 99454.41,
+      "cash": 87154.47,
+      "spy": 696.18,
+      "phase": "premarket"
     }
   ],
   "spy_series": [
@@ -532,6 +539,10 @@
     {
       "t": "2026-12-17T11:38:21Z",
       "spy": 696.18
+    },
+    {
+      "t": "2026-12-17T12:43:32Z",
+      "spy": 696.18
     }
   ],
   "positions": [
@@ -539,21 +550,21 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.2,
-      "market_value": 4820.8,
-      "unrealized_pl": -31.28,
-      "unrealized_pct": -0.645,
-      "weight_pct": 4.8515466770659055
+      "price": 26.64,
+      "market_value": 4901.76,
+      "unrealized_pl": 49.68,
+      "unrealized_pct": 1.024,
+      "weight_pct": 4.928650222750304
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 821.22,
-      "market_value": 7390.98,
-      "unrealized_pl": 225.440001,
-      "unrealized_pct": 3.1460000000000004,
-      "weight_pct": 7.438119079667392
+      "price": 822.02,
+      "market_value": 7398.18,
+      "unrealized_pl": 232.640001,
+      "unrealized_pct": 3.247,
+      "weight_pct": 7.438765158830061
     }
   ],
   "trades": [
@@ -728,9 +739,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 821.22,
-      "unrealized_pl": 225.440001,
-      "unrealized_pct": 3.1460000000000004
+      "current_price": 822.02,
+      "unrealized_pl": 232.640001,
+      "unrealized_pct": 3.247
     },
     {
       "id": "T1216-CRTO-39500",
@@ -771,9 +782,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.2,
-      "unrealized_pl": -31.28,
-      "unrealized_pct": -0.645
+      "current_price": 26.64,
+      "unrealized_pl": 49.68,
+      "unrealized_pct": 1.024
     }
   ],
   "sources": [
@@ -915,13 +926,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-16T14:54:14Z",
-        "phase": "open",
-        "seconds": 16.1,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-16T15:02:27Z",
         "phase": "open",
@@ -1089,6 +1093,13 @@
         "seconds": 2.4,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T12:43:33Z",
+        "phase": "premarket",
+        "seconds": 2.0,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1165,8 +1176,8 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T11:38:20Z",
-    "ignored_emails": 84
+    "inbox_checked_at": "2026-12-17T12:43:31Z",
+    "ignored_emails": 86
   },
   "quote": {
     "text": "The individual investor should act consistently as an investor and not as a speculator.",
@@ -1951,23 +1962,11 @@
       "thought_tokens": 0,
       "gemini_usd": 0.0,
       "by_purpose": {},
-      "runs": 9,
-      "actions_minutes": 0.29
+      "runs": 10,
+      "actions_minutes": 0.32
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T14:30:02Z",
-      "phase": "open",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "No new company news or filings arrived since the last check.",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T14:32:20Z",
       "phase": "open",
@@ -2679,6 +2678,18 @@
     },
     {
       "t": "2026-12-17T11:38:22Z",
+      "phase": "premarket",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T12:43:33Z",
       "phase": "premarket",
       "items_read": 0,
       "stocks_assessed": 0,
