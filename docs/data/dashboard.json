@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:53:02Z",
+  "generated_at": "2026-12-17T11:38:22Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99414.04,
+    "equity": 99366.25,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.5859600000000076,
-    "pnl": -585.9600000000064,
-    "positions_value": 12259.569999999992,
-    "cash_pct": 87.6681704113423,
+    "return_pct": -0.6337499999999996,
+    "pnl": -633.75,
+    "positions_value": 12211.779999999999,
+    "cash_pct": 87.71033424326671,
     "status": "ACTIVE"
   },
   "stats": {
@@ -403,6 +403,13 @@
       "cash": 87154.47,
       "spy": 696.18,
       "phase": "premarket"
+    },
+    {
+      "t": "2026-12-17T11:38:21Z",
+      "equity": 99366.25,
+      "cash": 87154.47,
+      "spy": 696.18,
+      "phase": "premarket"
     }
   ],
   "spy_series": [
@@ -521,6 +528,10 @@
     {
       "t": "2026-12-17T10:53:01Z",
       "spy": 696.18
+    },
+    {
+      "t": "2026-12-17T11:38:21Z",
+      "spy": 696.18
     }
   ],
   "positions": [
@@ -532,17 +543,17 @@
       "market_value": 4820.8,
       "unrealized_pl": -31.28,
       "unrealized_pct": -0.645,
-      "weight_pct": 4.849214457032428
+      "weight_pct": 4.8515466770659055
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 826.53,
-      "market_value": 7438.77,
-      "unrealized_pl": 273.230001,
-      "unrealized_pct": 3.8129999999999997,
-      "weight_pct": 7.4826151316252725
+      "price": 821.22,
+      "market_value": 7390.98,
+      "unrealized_pl": 225.440001,
+      "unrealized_pct": 3.1460000000000004,
+      "weight_pct": 7.438119079667392
     }
   ],
   "trades": [
@@ -717,9 +728,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 826.53,
-      "unrealized_pl": 273.230001,
-      "unrealized_pct": 3.8129999999999997
+      "current_price": 821.22,
+      "unrealized_pl": 225.440001,
+      "unrealized_pct": 3.1460000000000004
     },
     {
       "id": "T1216-CRTO-39500",
@@ -905,13 +916,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-16T14:53:35Z",
-        "phase": "open",
-        "seconds": 43.4,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-16T14:54:14Z",
         "phase": "open",
         "seconds": 16.1,
@@ -1078,6 +1082,13 @@
         "seconds": 2.2,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T11:38:22Z",
+        "phase": "premarket",
+        "seconds": 2.4,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1154,7 +1165,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T10:53:00Z",
+    "inbox_checked_at": "2026-12-17T11:38:20Z",
     "ignored_emails": 84
   },
   "quote": {
@@ -1940,80 +1951,11 @@
       "thought_tokens": 0,
       "gemini_usd": 0.0,
       "by_purpose": {},
-      "runs": 8,
-      "actions_minutes": 0.25
+      "runs": 9,
+      "actions_minutes": 0.29
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T14:29:39Z",
-      "phase": "open",
-      "items_read": 609,
-      "stocks_assessed": 18,
-      "top": [
-        {
-          "symbol": "JBL",
-          "action": "buy",
-          "score": 0.4973,
-          "reason": "Jabil Inc filed an 8-K on December 16, 2026, announcing Q1 FY2027 revenue of $12.5 billion and core EPS of $4.96, well ahead of expectations. Management significantly raised FY2027 guidance to $50.4 billion revenue and $22.25 core EPS, driven by a projected 92",
-          "source": "sec_8k"
-        },
-        {
-          "symbol": "HRMY",
-          "action": "buy",
-          "score": 0.4144,
-          "reason": "Harmony Biosciences filed an 8-K on December 16, 2026, announcing a definitive agreement to acquire Neurelis for $585 million in cash. The acquisition adds VALTOCO, a commercial epilepsy product generating $311 million in 2025 net sales, and is immediately acc",
-          "source": "benzinga, sec_8k"
-        },
-        {
-          "symbol": "NGVT",
-          "action": "buy",
-          "score": 0.39,
-          "reason": "Ingevity Corp filed an 8-K on December 16, 2026, detailing an agreement to sell its APT segment for $170 million in cash plus up to $30 million contingent consideration and $50 million in tax benefits. Concurrently, the board authorized a new $500 million shar",
-          "source": "benzinga, sec_8k"
-        },
-        {
-          "symbol": "ABM",
-          "action": "buy",
-          "score": 0.39,
-          "reason": "ABM Industries filed an 8-K on December 16, 2026, reporting record Q4 revenue of $2.4 billion and adjusted EPS of $1.34, beating prior year metrics significantly. Additionally, the company raised its quarterly dividend by 11%, marking its 59th consecutive annu",
-          "source": "benzinga, sec_8k"
-        },
-        {
-          "symbol": "TTC",
-          "action": "buy",
-          "score": 0.39,
-          "reason": "The Toro Company filed an 8-K on December 16, 2026, delivering strong Q4 and full-year fiscal 2026 results that beat expectations with net sales up 7.5% to $4.85 billion and adjusted EPS up 11.9% to $4.70. Exceptional cash flow enabled $575 million returned to",
-          "source": "sec_8k"
-        },
-        {
-          "symbol": "AG",
-          "action": "avoid",
-          "score": 0.3094,
-          "reason": "First Majestic Silver announced an agreement to acquire Endeavour Silver Corp. for approximately US$2.6 billion on December 16, 2026, reported by Benzinga. The stock is down 11.1% as markets price in equity dilution and acquisition costs typical for acquiring ",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "CRTO",
-          "action": "avoid",
-          "score": 0.2762,
-          "reason": "Criteo filed an 8-K on December 16, 2026, confirming receipt of a binding cash buyout offer from AppLovin at $27.50 per share. With the stock already trading near $26.60 after a 6.1% move, the remaining upside arbitrage spread is small.",
-          "source": "sec_8k"
-        },
-        {
-          "symbol": "XENE",
-          "action": "avoid",
-          "score": 0.221,
-          "reason": "Xenon Pharmaceuticals reported positive Phase 3 X-NOVA2 trial results for azetukalner in Major Depressive Disorder on December 16, 2026. However, the stock has already gapped up 22.8% since the prior close, making further short-term outperformance over 1-3 day",
-          "source": "benzinga, sec_8k"
-        }
-      ],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": null,
-      "market_note": "Evaluating candidate stocks for 1-3 day market outperformance based on recent announcements and filings.",
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T14:30:02Z",
       "phase": "open",
@@ -2725,6 +2667,18 @@
     },
     {
       "t": "2026-12-17T10:53:02Z",
+      "phase": "premarket",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T11:38:22Z",
       "phase": "premarket",
       "items_read": 0,
       "stocks_assessed": 0,
