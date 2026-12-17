@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:01:42Z",
+  "generated_at": "2026-12-17T14:31:35Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99332.75,
+    "equity": 99484.13,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.667249999999997,
-    "pnl": -667.25,
-    "positions_value": 12178.279999999999,
-    "cash_pct": 87.73991458003529,
+    "return_pct": -0.515869999999996,
+    "pnl": -515.8699999999953,
+    "positions_value": 12329.660000000003,
+    "cash_pct": 87.6064051623108,
     "status": "ACTIVE"
   },
   "stats": {
@@ -198,6 +198,10 @@
     {
       "t": 1797453000,
       "equity": 99272.83
+    },
+    {
+      "t": 1797517800,
+      "equity": 99375.79
     }
   ],
   "snapshots": [
@@ -424,6 +428,13 @@
       "cash": 87154.47,
       "spy": 696.18,
       "phase": "premarket"
+    },
+    {
+      "t": "2026-12-17T14:31:35Z",
+      "equity": 99484.13,
+      "cash": 87154.47,
+      "spy": 706.14,
+      "phase": "open"
     }
   ],
   "spy_series": [
@@ -554,6 +565,10 @@
     {
       "t": "2026-12-17T14:01:41Z",
       "spy": 696.18
+    },
+    {
+      "t": "2026-12-17T14:31:35Z",
+      "spy": 706.14
     }
   ],
   "positions": [
@@ -561,21 +576,21 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.42,
-      "market_value": 4861.28,
-      "unrealized_pl": 9.2,
-      "unrealized_pct": 0.19,
-      "weight_pct": 4.893934779818338
+      "price": 26.4601,
+      "market_value": 4868.6584,
+      "unrealized_pl": 16.5784,
+      "unrealized_pct": 0.34199999999999997,
+      "weight_pct": 4.893904585585661
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 813.0746,
-      "market_value": 7317.6714,
-      "unrealized_pl": 152.131401,
-      "unrealized_pct": 2.1229999999999998,
-      "weight_pct": 7.366826550155915
+      "price": 828.9795,
+      "market_value": 7460.8155,
+      "unrealized_pl": 295.275501,
+      "unrealized_pct": 4.1209999999999996,
+      "weight_pct": 7.499503187091247
     }
   ],
   "trades": [
@@ -750,9 +765,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 812.39,
-      "unrealized_pl": 145.970001,
-      "unrealized_pct": 2.037
+      "current_price": 823.905,
+      "unrealized_pl": 249.605001,
+      "unrealized_pct": 3.483
     },
     {
       "id": "T1216-CRTO-39500",
@@ -793,9 +808,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.42,
-      "unrealized_pl": 9.2,
-      "unrealized_pct": 0.19
+      "current_price": 26.47,
+      "unrealized_pl": 18.4,
+      "unrealized_pct": 0.379
     }
   ],
   "sources": [
@@ -937,13 +952,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-16T15:07:53Z",
-        "phase": "open",
-        "seconds": 2.6,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-16T15:59:20Z",
         "phase": "intraday",
@@ -1111,6 +1119,13 @@
         "seconds": 17.9,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T14:31:35Z",
+        "phase": "open",
+        "seconds": 42.6,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1194,7 +1209,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T14:01:25Z",
+    "inbox_checked_at": "2026-12-17T14:30:53Z",
     "ignored_emails": 87
   },
   "quote": {
@@ -1204,216 +1219,216 @@
   },
   "news_feed": [
     {
-      "id": "sec-7b3dff778fe1b83c",
-      "t": "2026-12-17T14:00:40Z",
-      "headline": "HUDSON TECHNOLOGIES INC /NY filed an 8-K: Item 1.01 (Entry into a material agreement); Item 1.02 (Termination of a material agreement); Item 2.03 (other); Item 9.01 (other)",
+      "id": "sec-f83d5de4d6b9bf9f",
+      "t": "2026-12-17T14:29:40Z",
+      "headline": "MICROVISION, INC. filed an 8-K: Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
       "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/925528/000110465926138118/0001104659-26-138118-index.htm",
-      "symbol": "HDSN",
+      "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226057156/0001493152-26-057156-index.htm",
+      "symbol": "MVIS",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "sec-bc0ed869cb346163",
-      "t": "2026-12-17T14:00:32Z",
-      "headline": "Future Vision II Acquisition Corp. filed an 8-K: Item 3.01 (Delisting notice); Item 9.01 (other)",
+      "id": "sec-23568945a4eda8ad",
+      "t": "2026-12-17T14:29:39Z",
+      "headline": "Xtant Medical Holdings, Inc. filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
       "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
-      "symbol": "FVNNR",
+      "url": "https://www.sec.gov/Archives/edgar/data/1453593/000149315226057155/0001493152-26-057155-index.htm",
+      "symbol": "XTNT",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "sec-139957b1627c7b82",
-      "t": "2026-12-17T14:00:14Z",
-      "headline": "MAMMOTH ENERGY SERVICES, INC. filed an 8-K: Item 5.02 (Director/officer change)",
+      "id": "sec-186387cefe28358f",
+      "t": "2026-12-17T14:28:44Z",
+      "headline": "FG Communities Holdings Inc. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
       "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1679268/000162828026079978/0001628280-26-079978-index.htm",
-      "symbol": "TUSK",
+      "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/0001493152-26-057154-index.htm",
+      "symbol": "FGCPP",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "prn-2a54db7f0d1445b0",
-      "t": "2026-12-17T14:00:00Z",
-      "headline": "SR BANCORP, INC. ANNOUNCES PAYMENT OF QUARTERLY CASH DIVIDEND OF $0.06 PER SHARE",
+      "id": "sec-ef3b25eb03eaf628",
+      "t": "2026-12-17T14:28:13Z",
+      "headline": "Glidelogic Corp. filed an 8-K: Item 5.03 (other); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1848672/000109690626002024/0001096906-26-002024-index.htm",
+      "symbol": "GDLG",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-e80c62a710a6f58b",
+      "t": "2026-12-17T14:25:13Z",
+      "headline": "8-K/A - BioRestorative Therapies, Inc. filed an 8-K: Item 4.02 (Non-reliance on prior financials); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
+      "symbol": "BRTX",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-2d3906fff1bb9a98",
+      "t": "2026-12-17T14:24:26Z",
+      "headline": "Rocket Lab Corp filed an 8-K: Item 1.01 (Entry into a material agreement); Item 2.01 (Completed acquisition or disposal); Item 2.03 (other); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
+      "symbol": "RKLB",
+      "verdict": "avoid",
+      "score": 0.13,
+      "change_pct": 3.97,
+      "note": "Rocket Lab filed an 8-K on December 17, 2026, confirming the completion of its acquisition of Iridium Communications. Completion filings for previously announced acquisitions are largely administrativ"
+    },
+    {
+      "id": "sec-6e7b0c8653bee2cf",
+      "t": "2026-12-17T14:18:23Z",
+      "headline": "INVO Fertility, Inc. filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/0001493152-26-057149-index.htm",
+      "symbol": "IVF",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-6942d69f0179d5e7",
+      "t": "2026-12-17T14:17:36Z",
+      "headline": "Iridium Communications Inc. filed an 8-K: Item 2.01 (Completed acquisition or disposal); Item 3.01 (Delisting notice); Item 3.03 (other); Item 5.01 (other); Item 5.02 (Director/officer change); Item 5.03 (other); Item 8.",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
+      "symbol": "IRDM",
+      "verdict": "avoid",
+      "score": 0.045,
+      "change_pct": 0.0,
+      "note": "Iridium filed an 8-K on December 17, 2026, confirming the completion of its acquisition by Rocket Lab and notice of delisting. As an acquired entity undergoing delisting, there is no tradeable short-t"
+    },
+    {
+      "id": "sec-7305a529abfcf5ef",
+      "t": "2026-12-17T14:15:31Z",
+      "headline": "MOBIX LABS, INC filed an 8-K: Item 7.01 (Regulation FD disclosure); Item 8.01 (Other events); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226057147/0001493152-26-057147-index.htm",
+      "symbol": "MOBXW",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-389d19b362033d3c",
+      "t": "2026-12-17T14:12:07Z",
+      "headline": "WOLFSPEED, INC. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 3.02 (other); Item 8.01 (Other events); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/0001193125-26-500457-index.htm",
+      "symbol": "WOLF",
+      "verdict": "avoid",
+      "score": 0.18,
+      "change_pct": 27.35,
+      "note": "Wolfspeed filed an 8-K on December 17, 2026, disclosing a $600 million strategic collaboration with Micron Technology including $200 million in pre-funded warrants. While fundamentally positive, the s"
+    },
+    {
+      "id": "prn-8b18430a4787d3e8",
+      "t": "2026-12-17T14:07:00Z",
+      "headline": "Allstate Announces $5 Billion Share Repurchase Authorization",
       "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/sr-bancorp-inc-announces-payment-of-quarterly-cash-dividend-of-0-06-per-share-302970130.html",
-      "symbol": "SRBK",
+      "url": "https://www.prnewswire.com/news-releases/allstate-announces-5-billion-share-repurchase-authorization-302970849.html",
+      "symbol": "ALL",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "prn-1e3ebb1c78ff7428",
-      "t": "2026-12-17T14:00:00Z",
-      "headline": "SuperCom Wins 5th Electronic Monitoring Contract in Alabama to Support New County Program",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/supercom-wins-5th-electronic-monitoring-contract-in-alabama-to-support-new-county-program-302970829.html",
-      "symbol": "SPCB",
+      "id": "alp-146426384",
+      "t": "2026-12-17T14:05:55Z",
+      "headline": "North American Niobium and Critical Minerals Corp. Announces Closing of Oversubscribed Flow-Through Financing",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://stockhouse.com/companies/bullboard?symbol=c.niob&postid=37205038",
+      "symbol": "NIOB",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "prn-cca116357c72c223",
-      "t": "2026-12-17T14:00:00Z",
-      "headline": "RTX's Raytheon awarded $1.9 billion contract to produce truck-mounted Patriot interceptor configuration for Germany",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html",
-      "symbol": "RTX",
+      "id": "alp-146426383",
+      "t": "2026-12-17T14:05:22Z",
+      "headline": "JasperX Launches MCP Server for AI-Integrated Product Data Management",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://ceo.ca/newsroom?id=2d74476e490e",
+      "symbol": "JSPX",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "prn-ceec737261f2fbdb",
-      "t": "2026-12-17T14:00:00Z",
-      "headline": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/velo3d-to-support-parallaxs-development-of-gas-turbine-technology-for-ai-infrastructure-302970127.html",
-      "symbol": "VELO",
+      "id": "alp-146426382",
+      "t": "2026-12-17T14:05:14Z",
+      "headline": "Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady Property",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.newsfilecorp.com/release/329013/Anteros-Advances-Plans-for-1000Metre-Winter-Drill-Program-at-Havens-Steady-Polymetallic-VMS-Property-Newfoundland",
+      "symbol": "ANT",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "prn-5121fc36104ac639",
-      "t": "2026-12-17T14:00:00Z",
-      "headline": "Encompass Health and Memorial Health announce plans to build a 60-bed inpatient rehabilitation hospital in Springfield, Illinois",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/encompass-health-and-memorial-health-announce-plans-to-build-a-60-bed-inpatient-rehabilitation-hospital-in-springfield-illinois-302970823.html",
-      "symbol": "EHC",
+      "id": "alp-146426381",
+      "t": "2026-12-17T14:05:14Z",
+      "headline": "Exclusivity Period Ends for Ocean Power Technologies and Nauticus Robotics",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/ocean-power-technologies-continues-strategic-review-as-exclusivity-with-nauticus-robotics-ends-ce7850dfdd8df722",
+      "symbol": "KITT",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "prn-4d0ef0b711f1a055",
-      "t": "2026-12-17T14:00:00Z",
-      "headline": "Webull Expands Partnership With X, Bringing Real-Time Market Conversation Into Trading Platform",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/webull-expands-partnership-with-x-bringing-real-time-market-conversation-into-trading-platform-302970778.html",
-      "symbol": "BULL",
+      "id": "alp-146426380",
+      "t": "2026-12-17T14:05:14Z",
+      "headline": "Nauticus Robotics Announces Strategic Initiative to Unlock Technology Value",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/nauticus-robotics-announces-strategic-initiative-to-unlock-technology-value-and-accelerate-offshore-services-growth-302968442.html",
+      "symbol": "KITT",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "sec-cd6a84a91b485a6d",
-      "t": "2026-12-17T13:57:36Z",
-      "headline": "INNOVATIVE SOLUTIONS & SUPPORT INC filed an 8-K: Item 2.02 (Results of operations); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
-      "symbol": "IA",
+      "id": "alp-146426379",
+      "t": "2026-12-17T14:05:11Z",
+      "headline": "Co-Diagnostics CEO to Host Virtual Fireside Chat on India Commercial Launch",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/ja/news/post/1007794148/co-diagnostics-to-participate-in-virtual-fireside-chat-on-december",
+      "symbol": "CODX",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "sec-164841a2f1376407",
-      "t": "2026-12-17T13:54:19Z",
-      "headline": "AYTU BIOPHARMA, INC filed an 8-K: Item 1.02 (Termination of a material agreement); Item 2.01 (Completed acquisition or disposal); Item 3.01 (Delisting notice); Item 3.03 (other); Item 5.01 (other); Item 5.02 (Director/of",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926040098/0001437749-26-040098-index.htm",
-      "symbol": "AYTU",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-21c5c8b2a2a9669c",
-      "t": "2026-12-17T13:53:50Z",
-      "headline": "Pathfinder Bancorp, Inc. filed an 8-K: Item 5.02 (Director/officer change)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1609065/000119312526500431/0001193125-26-500431-index.htm",
-      "symbol": "PBHC",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-6ac76a86d754f82f",
-      "t": "2026-12-17T13:49:31Z",
-      "headline": "IN8BIO, INC. filed an 8-K: Item 8.01 (Other events)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526500423/0001193125-26-500423-index.htm",
-      "symbol": "INAB",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-8c5a839d07061b9b",
-      "t": "2026-12-17T13:36:39Z",
-      "headline": "Alcoa Corp filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410/0001193125-26-500410-index.htm",
-      "symbol": "AA",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-15f7616314be8ce2",
-      "t": "2026-12-17T13:35:13Z",
-      "headline": "SS Innovations International, Inc. filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026130302/0001213900-26-130302-index.htm",
-      "symbol": "SSII",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-e3b7662ae319b9cd",
-      "t": "2026-12-17T13:33:06Z",
-      "headline": "CytoDyn Inc. filed an 8-K: Item 5.02 (Director/officer change); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1175680/000117568026000047/0001175680-26-000047-index.htm",
-      "symbol": "CYDY",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-58ca385ad676fbd9",
-      "t": "2026-12-17T13:32:56Z",
-      "headline": "BioCardia, Inc. filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926040096/0001437749-26-040096-index.htm",
-      "symbol": "BCDA",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-d83cbd8cd6d97c64",
-      "t": "2026-12-17T13:32:50Z",
-      "headline": "Optimum Communications, Inc. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 1.03 (Bankruptcy); Item 2.04 (other); Item 5.02 (Director/officer change); Item 7.01 (Regulation FD disclosure); Item 8.01 (Oth",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm",
-      "symbol": "OPTU",
+      "id": "alp-146426378",
+      "t": "2026-12-17T14:05:11Z",
+      "headline": "FF EAI Robotics Ecosystem Inc. Receives Executive Investment",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://robot24.com/ffr-raises-modest-funding-from-executives-as-challenges-persist",
+      "symbol": "FFAI",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
@@ -1927,26 +1942,26 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 696.18,
-      "change_pct": 0.01,
+      "price": 706.14,
+      "change_pct": 1.44,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 648.9,
-      "change_pct": 1.55,
+      "price": 651.87,
+      "change_pct": 2.01,
       "held": false
     },
     {
       "symbol": "CRTO",
-      "price": 26.51,
-      "change_pct": 0.0,
+      "price": 26.53,
+      "change_pct": 0.08,
       "held": true
     },
     {
       "symbol": "MU",
-      "price": 812.0,
-      "change_pct": 1.37,
+      "price": 828.54,
+      "change_pct": 3.43,
       "held": true
     }
   ],
@@ -1974,106 +1989,19 @@
     },
     {
       "date": "2026-12-17",
-      "gemini_calls": 1,
-      "input_tokens": 1210,
-      "output_tokens": 190,
-      "thought_tokens": 1248,
-      "gemini_usd": 0.004919,
+      "gemini_calls": 2,
+      "input_tokens": 4881,
+      "output_tokens": 1600,
+      "thought_tokens": 2511,
+      "gemini_usd": 0.014774,
       "by_purpose": {
-        "news_evaluation": 0.004919
+        "news_evaluation": 0.014774
       },
-      "runs": 11,
-      "actions_minutes": 0.62
+      "runs": 12,
+      "actions_minutes": 1.33
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T14:35:23Z",
-      "phase": "open",
-      "items_read": 145,
-      "stocks_assessed": 41,
-      "top": [
-        {
-          "symbol": "UNH",
-          "action": "sell_if_held",
-          "score": 0.33,
-          "reason": "On Dec 16, 2026, Benzinga reported that UnitedHealth Group issued a downbeat 2027 financial outlook and announced a strategic realignment of its pharmacy care delivery services. The negative long-term guidance led to a 3.3% pre-market decline and peer sector s",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "MU",
-          "action": "buy",
-          "score": 0.3272,
-          "reason": "Micron entered into strategic agreements with Apple involving an $8.5 billion financial commitment for custom memory solutions for Apple's 5G modems on Dec 16, 2026 via Benzinga. This massive binding long-term deal guarantees significant high-margin revenue gr",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "JBL",
-          "action": "buy",
-          "score": 0.2805,
-          "reason": "On Dec 16, 2026, Benzinga reported that Jabil delivered Q1 FY2027 financial results beating expectations and raised its full-year guidance, highlighting 92% projected growth in AI revenue. Substantial AI infrastructure demand provides ongoing multi-day tailwin",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "APG",
-          "action": "buy",
-          "score": 0.2502,
-          "reason": "On Dec 16, 2026, Benzinga reported that APi Group upgraded its 2026 financial outlook, established an accelerated $10 billion revenue target for FY2027 ahead of schedule, and acquired Progress Security Systems to expand in the Middle East. With the stock flat ",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "APP",
-          "action": "avoid",
-          "score": 0.1788,
-          "reason": "On Dec 16, 2026, Benzinga reported that AppLovin submitted a binding offer to acquire Criteo for $27.50 per share ($1.5B equity value), while Mizuho initiated APP at Outperform ($550 PT). Cash buyout offers often create near-term price drag or equity dilution ",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "TFX",
-          "action": "avoid",
-          "score": 0.165,
-          "reason": "On Dec 16, 2026, Benzinga reported that the UK Competition and Markets Authority initiated an investigation into Teleflex's planned transaction with Intersurgical. Regulatory merger probes create deal uncertainty and potential closing delays.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "ABM",
-          "action": "avoid",
-          "score": 0.1513,
-          "reason": "On Dec 16, 2026, Benzinga reported that ABM Industries released Q4 financial results, provided FY2027 earnings and revenue guidance, and announced an 11% dividend increase. While the dividend raise marks the 59th consecutive year of growth, the stock is tradin",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "SYY",
-          "action": "avoid",
-          "score": 0.1375,
-          "reason": "Sysco completed its acquisition of Jetro Restaurant Depot after regulatory clearance on Dec 16, 2026 via Benzinga. Deal closings following regulatory approvals are anticipated milestones and usually provide minimal secondary price momentum.",
-          "source": "benzinga"
-        }
-      ],
-      "rejected": [
-        {
-          "symbol": "JBL",
-          "score": 0.2805,
-          "why": "score 0.28 below threshold 0.30",
-          "reason": "On Dec 16, 2026, Benzinga reported that Jabil delivered Q1 FY2027 financial results beating expectations and raised its full-year guidance, highlighting 92% projected growth in AI revenue. Substantial AI infrastructure demand provides ongoing multi-day tailwinds."
-        },
-        {
-          "symbol": "APG",
-          "score": 0.2502,
-          "why": "score 0.25 below threshold 0.30",
-          "reason": "On Dec 16, 2026, Benzinga reported that APi Group upgraded its 2026 financial outlook, established an accelerated $10 billion revenue target for FY2027 ahead of schedule, and acquired Progress Security Systems to expand in the Middle East. With the stock flat (+0.0%) since prior close, the positive guidance upgrade offers clear multi-day upside potential."
-        }
-      ],
-      "bought": [
-        "MU"
-      ],
-      "quiet_reason": null,
-      "market_note": "Evaluated candidate stocks following news events on December 16, 2026. All reported items consist of routine analyst rating/target adjustments and company research releases, none of which present a strong primary-source catalyst for short-term long position outperformance.",
-      "risk_actions": [
-        "HRMY: position not opened by the system; left untouched and flagged",
-        "NGVT: position not opened by the system; left untouched and flagged"
-      ]
-    },
     {
       "t": "2026-12-16T14:52:36Z",
       "phase": "open",
@@ -2723,6 +2651,68 @@
       "bought": [],
       "quiet_reason": "Read 612 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: MU at 0.15 \u2014 Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, this negative analyst r",
       "market_note": "Evaluating analyst downgrade on held stock Micron Technology (MU).",
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T14:31:35Z",
+      "phase": "open",
+      "items_read": 465,
+      "stocks_assessed": 7,
+      "top": [
+        {
+          "symbol": "WOLF",
+          "action": "avoid",
+          "score": 0.18,
+          "reason": "Wolfspeed filed an 8-K on December 17, 2026, disclosing a $600 million strategic collaboration with Micron Technology including $200 million in pre-funded warrants. While fundamentally positive, the stock has already surged over 27% today, leaving high risk of",
+          "source": "sec_8k"
+        },
+        {
+          "symbol": "RKLB",
+          "action": "avoid",
+          "score": 0.13,
+          "reason": "Rocket Lab filed an 8-K on December 17, 2026, confirming the completion of its acquisition of Iridium Communications. Completion filings for previously announced acquisitions are largely administrative and frequently trigger 'sell the news' reactions.",
+          "source": "sec_8k"
+        },
+        {
+          "symbol": "IRD",
+          "action": "avoid",
+          "score": 0.1058,
+          "reason": "Opus Genetics announced on December 17, 2026 via Benzinga that it dosed the first participant in its Phase 3 trial for OPGx-LCA5. First-patient dosing is an incremental operational milestone that rarely generates sustained 1-3 day market outperformance.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "BZ",
+          "action": "avoid",
+          "score": 0.0592,
+          "reason": "Benz Mining announced on December 17, 2026 via Benzinga that it agreed to acquire the Balter Gold Project in Western Australia. Early-stage mining property acquisitions carry long lead times and minimal short-term cash flow impact.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "NWG",
+          "action": "avoid",
+          "score": 0.0571,
+          "reason": "NatWest Group announced an agreement to acquire Investec Group's UK corporate broking franchise on December 17, 2026. This small bolt-on acquisition is immaterial relative to NatWest's large market capitalization.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "IRDM",
+          "action": "avoid",
+          "score": 0.045,
+          "reason": "Iridium filed an 8-K on December 17, 2026, confirming the completion of its acquisition by Rocket Lab and notice of delisting. As an acquired entity undergoing delisting, there is no tradeable short-term upside.",
+          "source": "sec_8k"
+        },
+        {
+          "symbol": "ALKS",
+          "action": "avoid",
+          "score": 0.0338,
+          "reason": "Deutsche Bank raised its price target on Alkermes to $72 from $60 on December 17, 2026, maintaining a Buy rating. Routine sell-side price target revisions provide weak impetus for multi-day outperformance.",
+          "source": "benzinga"
+        }
+      ],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 465 items and assessed 7 stocks. None cleared the bar (score \u2265 0.30). Closest: WOLF at 0.18 \u2014 Wolfspeed filed an 8-K on December 17, 2026, disclosing a $600 million strategic collaboration with Micron Technology including $200 million in pre-funded warrants. While fundamentally positive, the stock has already sur",
+      "market_note": "Evaluated 7 candidate stock events. All evaluated events represent either already-priced-in moves, routine filings, or minor catalysts unlikely to yield 1-3 day outperformance.",
       "risk_actions": []
     }
   ],

@@ -237,6 +237,13 @@
       "seconds": 17.9,
       "placed": 0,
       "emails": 0
+    },
+    {
+      "t": "2026-12-17T14:31:35Z",
+      "phase": "open",
+      "seconds": 42.6,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [
@@ -297,10 +304,10 @@
       "detail": "<179751610010.2177.7548569641143018543@anchorline.pilot>"
     }
   ],
-  "last_news_scan": "2026-12-17T14:01:31Z",
+  "last_news_scan": "2026-12-17T14:30:59Z",
   "plan": {
     "date": "2026-12-17",
-    "executed": false,
+    "executed": true,
     "quiet_reason": "Read 612 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: MU at 0.15 \u2014 Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, this negative analyst r",
     "items": []
   },
