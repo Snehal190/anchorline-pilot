@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:24:29Z",
+  "generated_at": "2026-12-17T07:24:02Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99297.99,
+    "equity": 99314.19,
     "cash": 87154.79,
     "start": 100000.0,
-    "return_pct": -0.7020099999999974,
-    "pnl": -702.0099999999948,
-    "positions_value": 12143.200000000012,
-    "cash_pct": 87.77095085207665,
+    "return_pct": -0.6858099999999978,
+    "pnl": -685.8099999999977,
+    "positions_value": 12159.400000000009,
+    "cash_pct": 87.75663377005843,
     "status": "ACTIVE"
   },
   "stats": {
@@ -350,6 +350,13 @@
       "cash": 87154.79,
       "spy": 696.18,
       "phase": "premarket"
+    },
+    {
+      "t": "2026-12-17T07:24:01Z",
+      "equity": 99314.19,
+      "cash": 87154.79,
+      "spy": 696.18,
+      "phase": "premarket"
     }
   ],
   "spy_series": [
@@ -440,6 +447,10 @@
     {
       "t": "2026-12-17T05:24:29Z",
       "spy": 696.18
+    },
+    {
+      "t": "2026-12-17T07:24:01Z",
+      "spy": 696.18
     }
   ],
   "positions": [
@@ -451,17 +462,17 @@
       "market_value": 4820.8,
       "unrealized_pl": -31.28,
       "unrealized_pct": -0.645,
-      "weight_pct": 4.854881755411162
+      "weight_pct": 4.854089833487038
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 813.6,
-      "market_value": 7322.4,
-      "unrealized_pl": 156.860001,
-      "unrealized_pct": 2.189,
-      "weight_pct": 7.374167392512174
+      "price": 815.4,
+      "market_value": 7338.6,
+      "unrealized_pl": 173.060001,
+      "unrealized_pct": 2.415,
+      "weight_pct": 7.389276396454525
     }
   ],
   "trades": [
@@ -636,9 +647,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 813.4322,
-      "unrealized_pl": 155.349801,
-      "unrealized_pct": 2.168
+      "current_price": 815.4,
+      "unrealized_pl": 173.060001,
+      "unrealized_pct": 2.415
     },
     {
       "id": "T1216-CRTO-39500",
@@ -990,6 +1001,13 @@
         "seconds": 2.3,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T07:24:02Z",
+        "phase": "premarket",
+        "seconds": 2.0,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1066,8 +1084,8 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T05:24:28Z",
-    "ignored_emails": 80
+    "inbox_checked_at": "2026-12-17T07:24:00Z",
+    "ignored_emails": 81
   },
   "quote": {
     "text": "The individual investor should act consistently as an investor and not as a speculator.",
@@ -1852,8 +1870,8 @@
       "thought_tokens": 0,
       "gemini_usd": 0.0,
       "by_purpose": {},
-      "runs": 1,
-      "actions_minutes": 0.04
+      "runs": 2,
+      "actions_minutes": 0.07
     }
   ],
   "decisions": [
@@ -2565,6 +2583,18 @@
     },
     {
       "t": "2026-12-17T05:24:29Z",
+      "phase": "premarket",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T07:24:02Z",
       "phase": "premarket",
       "items_read": 0,
       "stocks_assessed": 0,
