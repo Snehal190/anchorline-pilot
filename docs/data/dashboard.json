@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:02:17Z",
+  "generated_at": "2026-12-17T17:12:29Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99603.24,
+    "equity": 99577.05,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.396759999999996,
-    "pnl": -396.75999999999476,
-    "positions_value": 12448.770000000004,
-    "cash_pct": 87.50164151286644,
+    "return_pct": -0.4229499999999997,
+    "pnl": -422.9499999999971,
+    "positions_value": 12422.580000000002,
+    "cash_pct": 87.52465553056653,
     "status": "ACTIVE"
   },
   "stats": {
@@ -464,6 +464,13 @@
       "cash": 87154.47,
       "spy": 715.84,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-17T17:12:29Z",
+      "equity": 99577.05,
+      "cash": 87154.47,
+      "spy": 715.295,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -610,6 +617,10 @@
     {
       "t": "2026-12-17T17:02:17Z",
       "spy": 715.84
+    },
+    {
+      "t": "2026-12-17T17:12:29Z",
+      "spy": 715.295
     }
   ],
   "positions": [
@@ -617,21 +628,21 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.52,
-      "market_value": 4879.68,
-      "unrealized_pl": 27.6,
-      "unrealized_pct": 0.569,
-      "weight_pct": 4.899117739543413
+      "price": 26.51,
+      "market_value": 4877.84,
+      "unrealized_pl": 25.76,
+      "unrealized_pct": 0.5309999999999999,
+      "weight_pct": 4.898558452976866
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 841.0101,
-      "market_value": 7569.0909,
-      "unrealized_pl": 403.550901,
-      "unrealized_pct": 5.632000000000001,
-      "weight_pct": 7.599241651175202
+      "price": 838.23,
+      "market_value": 7544.07,
+      "unrealized_pl": 378.530001,
+      "unrealized_pct": 5.283,
+      "weight_pct": 7.576113170655285
     }
   ],
   "trades": [
@@ -806,9 +817,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 841.59,
-      "unrealized_pl": 408.770001,
-      "unrealized_pct": 5.705
+      "current_price": 838.26,
+      "unrealized_pl": 378.800001,
+      "unrealized_pct": 5.286
     },
     {
       "id": "T1216-CRTO-39500",
@@ -849,9 +860,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.52,
-      "unrealized_pl": 27.6,
-      "unrealized_pct": 0.569
+      "current_price": 26.515,
+      "unrealized_pl": 26.68,
+      "unrealized_pct": 0.5499999999999999
     }
   ],
   "sources": [
@@ -993,13 +1004,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-16T18:20:32Z",
-        "phase": "intraday",
-        "seconds": 48.1,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-16T19:06:38Z",
         "phase": "intraday",
@@ -1167,6 +1171,13 @@
         "seconds": 39.4,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T17:12:29Z",
+        "phase": "intraday",
+        "seconds": 6.9,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1250,7 +1261,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T17:01:38Z",
+    "inbox_checked_at": "2026-12-17T17:12:23Z",
     "ignored_emails": 88
   },
   "quote": {
@@ -1983,26 +1994,26 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 715.84,
-      "change_pct": 2.83,
+      "price": 715.33,
+      "change_pct": 2.76,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 663.46,
-      "change_pct": 3.82,
+      "price": 662.69,
+      "change_pct": 3.7,
       "held": false
     },
     {
       "symbol": "CRTO",
       "price": 26.52,
-      "change_pct": 0.04,
+      "change_pct": 0.02,
       "held": true
     },
     {
       "symbol": "MU",
-      "price": 841.42,
-      "change_pct": 5.04,
+      "price": 838.29,
+      "change_pct": 4.65,
       "held": true
     }
   ],
@@ -2038,23 +2049,11 @@
       "by_purpose": {
         "news_evaluation": 0.059184
       },
-      "runs": 15,
-      "actions_minutes": 2.87
+      "runs": 16,
+      "actions_minutes": 2.99
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T15:02:27Z",
-      "phase": "open",
-      "items_read": 1,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 1 news items and filings; none was about a liquid, tradable US stock with a material event (0 removed by price/liquidity filters).",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T15:07:53Z",
       "phase": "open",
@@ -2825,6 +2824,18 @@
       "bought": [],
       "quiet_reason": "Read 72 items and assessed 9 stocks. None cleared the bar (score \u2265 0.30). Closest: BBVA at 0.08 \u2014 On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expected regulatory approv",
       "market_note": "Evaluated 9 candidate stocks. No high-conviction long opportunities were identified due to ticker misattributions in international news feeds and routine corporate/analyst updates lacking strong short-term catalysts.",
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T17:12:29Z",
+      "phase": "intraday",
+      "items_read": 52,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 52 news items and filings; none was about a liquid, tradable US stock with a material event (27 removed by price/liquidity filters).",
+      "market_note": null,
       "risk_actions": []
     }
   ],
