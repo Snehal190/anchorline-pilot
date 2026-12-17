@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:02:18Z",
+  "generated_at": "2026-12-17T20:40:10Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99631.62,
+    "equity": 99623.21,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.3683800000000015,
-    "pnl": -368.38000000000466,
-    "positions_value": 12477.149999999994,
-    "cash_pct": 87.47671672908662,
+    "return_pct": -0.3767899999999935,
+    "pnl": -376.7899999999936,
+    "positions_value": 12468.740000000005,
+    "cash_pct": 87.48410134545955,
     "status": "ACTIVE"
   },
   "stats": {
@@ -222,6 +222,10 @@
     {
       "t": 1797535800,
       "equity": 99542.91
+    },
+    {
+      "t": 1797539400,
+      "equity": 99669.67
     }
   ],
   "snapshots": [
@@ -518,6 +522,13 @@
       "cash": 87154.47,
       "spy": 718.375,
       "phase": "close"
+    },
+    {
+      "t": "2026-12-17T20:40:10Z",
+      "equity": 99623.21,
+      "cash": 87154.47,
+      "spy": 717.57,
+      "phase": "close"
     }
   ],
   "spy_series": [
@@ -688,6 +699,10 @@
     {
       "t": "2026-12-17T20:02:17Z",
       "spy": 718.375
+    },
+    {
+      "t": "2026-12-17T20:40:10Z",
+      "spy": 717.57
     }
   ],
   "positions": [
@@ -699,17 +714,17 @@
       "market_value": 4875.08,
       "unrealized_pl": 23.0,
       "unrealized_pct": 0.47400000000000003,
-      "weight_pct": 4.893105221013169
+      "weight_pct": 4.893518287555681
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 844.6749,
-      "market_value": 7602.0741,
-      "unrealized_pl": 436.534101,
-      "unrealized_pct": 6.0920000000000005,
-      "weight_pct": 7.630182165059647
+      "price": 843.65,
+      "market_value": 7592.85,
+      "unrealized_pl": 427.310001,
+      "unrealized_pct": 5.963,
+      "weight_pct": 7.621567303442641
     }
   ],
   "trades": [
@@ -884,9 +899,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 844.7566,
-      "unrealized_pl": 437.269401,
-      "unrealized_pct": 6.101999999999999
+      "current_price": 843.74,
+      "unrealized_pl": 428.120001,
+      "unrealized_pct": 5.975
     },
     {
       "id": "T1216-CRTO-39500",
@@ -1072,13 +1087,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-16T22:47:18Z",
-        "phase": "after",
-        "seconds": 1.8,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-16T23:09:43Z",
         "phase": "after",
         "seconds": 2.3,
@@ -1245,6 +1253,13 @@
         "seconds": 17.2,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T20:40:10Z",
+        "phase": "close",
+        "seconds": 17.3,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1328,7 +1343,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T20:02:01Z",
+    "inbox_checked_at": "2026-12-17T20:39:53Z",
     "ignored_emails": 88
   },
   "quote": {
@@ -2061,14 +2076,14 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 718.38,
-      "change_pct": 3.2,
+      "price": 717.57,
+      "change_pct": 3.08,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 665.99,
-      "change_pct": 4.22,
+      "price": 665.26,
+      "change_pct": 4.11,
       "held": false
     },
     {
@@ -2079,8 +2094,8 @@
     },
     {
       "symbol": "MU",
-      "price": 845.14,
-      "change_pct": 5.51,
+      "price": 843.59,
+      "change_pct": 5.31,
       "held": true
     }
   ],
@@ -2116,87 +2131,11 @@
       "by_purpose": {
         "news_evaluation": 0.123574
       },
-      "runs": 21,
-      "actions_minutes": 5.94
+      "runs": 22,
+      "actions_minutes": 6.23
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T19:06:38Z",
-      "phase": "intraday",
-      "items_read": 137,
-      "stocks_assessed": 43,
-      "top": [
-        {
-          "symbol": "TTC",
-          "action": "sell_if_held",
-          "score": 0.1925,
-          "reason": "The Toro Company reported record Q4 and FY26 financial results on December 16, 2026, per Benzinga, but its FY27 EPS outlook came in below consensus expectations. The soft forward guidance triggered a 3.3% decline in share price.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "QBTS",
-          "action": "buy",
-          "score": 0.184,
-          "reason": "D-Wave Quantum announced a $15 million purchase agreement with QuantumCT for a 17-qubit gate-model quantum computer on December 16, 2026, via Benzinga. This marks the company's first commercial sale of a gate-model system, providing significant revenue potenti",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "KOD",
-          "action": "avoid",
-          "score": 0.1798,
-          "reason": "Kodiak Sciences announced a proposed public offering of common stock on December 16, 2026, via Benzinga. Public equity offerings create share dilution and typically put immediate downward pressure on share prices.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "APLD",
-          "action": "avoid",
-          "score": 0.1523,
-          "reason": "Wells Fargo drastically reduced its price target on Applied Digital from $55 to $18 on December 16, 2026, while retaining a Buy rating, per Benzinga. A steep price target cut signals reduced short-term growth expectations.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "MDB",
-          "action": "avoid",
-          "score": 0.1111,
-          "reason": "Mizuho Securities lowered MongoDB's price target to $400 from $460 while maintaining a Buy rating on December 16, 2026, per Benzinga. Target price reductions generally exert mild downward sentiment on growth software equities.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "FLG",
-          "action": "avoid",
-          "score": 0.11,
-          "reason": "Liberty 77 Capital, affiliated with director Steven Mnuchin, disclosed acquiring $50.1 million of Flagstar Bank shares on December 16, 2026, via Benzinga. While sizable insider buying is positive, the transaction reflects ongoing institutional backing already ",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "BBIO",
-          "action": "avoid",
-          "score": 0.0635,
-          "reason": "BridgeBio Pharma CEO Neil Kumar sold 39,951 shares of common stock according to an SEC Form 4 filing reported by Benzinga on December 16, 2026. Routine executive share sales generally reflect personal portfolio management rather than fundamental shifts.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "GLXY",
-          "action": "avoid",
-          "score": 0.0635,
-          "reason": "Avalanche Treasury Corp. amended its loan agreement with Galaxy Digital Inc. to increase principal and adjust terms on December 16, 2026, according to Benzinga. Routine credit facility amendments do not provide a strong short-term bullish catalyst.",
-          "source": "benzinga"
-        }
-      ],
-      "rejected": [
-        {
-          "symbol": "QBTS",
-          "score": 0.184,
-          "why": "score 0.18 below threshold 0.30",
-          "reason": "D-Wave Quantum announced a $15 million purchase agreement with QuantumCT for a 17-qubit gate-model quantum computer on December 16, 2026, via Benzinga. This marks the company's first commercial sale of a gate-model system, providing significant revenue potential relative to its current revenue base."
-        }
-      ],
-      "bought": [],
-      "quiet_reason": "Read 137 items and assessed 43 stocks. None cleared the bar (score \u2265 0.30). Closest: TTC at 0.19 \u2014 The Toro Company reported record Q4 and FY26 financial results on December 16, 2026, per Benzinga, but its FY27 EPS outlook came in below consensus expectations. The soft forward guidance triggered a 3.3% decline in shar",
-      "market_note": " overall cautious macro backdrop with bond market warnings; selective evaluation of single-stock catalysts.",
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T19:50:07Z",
       "phase": "intraday",
@@ -2852,6 +2791,18 @@
     },
     {
       "t": "2026-12-17T20:02:18Z",
+      "phase": "close",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T20:40:10Z",
       "phase": "close",
       "items_read": 0,
       "stocks_assessed": 0,
