@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:32:08Z",
+  "generated_at": "2026-12-17T19:18:29Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99567.05,
+    "equity": 99547.0,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.4329499999999986,
-    "pnl": -432.9499999999971,
-    "positions_value": 12412.580000000002,
-    "cash_pct": 87.5334460546938,
+    "return_pct": -0.4530000000000034,
+    "pnl": -453.0,
+    "positions_value": 12392.529999999999,
+    "cash_pct": 87.5510763759832,
     "status": "ACTIVE"
   },
   "stats": {
@@ -500,6 +500,13 @@
       "cash": 87154.47,
       "spy": 717.54,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-17T19:18:29Z",
+      "equity": 99547.0,
+      "cash": 87154.47,
+      "spy": 716.53,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -662,6 +669,10 @@
     {
       "t": "2026-12-17T18:32:08Z",
       "spy": 717.54
+    },
+    {
+      "t": "2026-12-17T19:18:29Z",
+      "spy": 716.53
     }
   ],
   "positions": [
@@ -669,21 +680,21 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.505,
-      "market_value": 4876.92,
-      "unrealized_pl": 24.84,
-      "unrealized_pct": 0.512,
-      "weight_pct": 4.898126438415118
+      "price": 26.5,
+      "market_value": 4876.0,
+      "unrealized_pl": 23.92,
+      "unrealized_pct": 0.49300000000000005,
+      "weight_pct": 4.898188795242448
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 837.295,
-      "market_value": 7535.655,
-      "unrealized_pl": 370.115001,
-      "unrealized_pct": 5.165,
-      "weight_pct": 7.568422485149454
+      "price": 835.17,
+      "market_value": 7516.53,
+      "unrealized_pl": 350.990001,
+      "unrealized_pct": 4.898000000000001,
+      "weight_pct": 7.550734828774347
     }
   ],
   "trades": [
@@ -858,9 +869,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 837.38,
-      "unrealized_pl": 370.880001,
-      "unrealized_pct": 5.176
+      "current_price": 835.56,
+      "unrealized_pl": 354.500001,
+      "unrealized_pct": 4.947
     },
     {
       "id": "T1216-CRTO-39500",
@@ -1046,13 +1057,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-16T21:37:50Z",
-        "phase": "after",
-        "seconds": 2.2,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-16T22:22:59Z",
         "phase": "after",
         "seconds": 0.8,
@@ -1219,6 +1223,13 @@
         "seconds": 21.1,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T19:18:29Z",
+        "phase": "intraday",
+        "seconds": 90.3,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1302,7 +1313,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T18:31:53Z",
+    "inbox_checked_at": "2026-12-17T19:17:00Z",
     "ignored_emails": 88
   },
   "quote": {
@@ -1311,6 +1322,570 @@
     "date": "2026-12-18"
   },
   "news_feed": [
+    {
+      "id": "sec-51f549a077eded32",
+      "t": "2026-12-17T19:12:01Z",
+      "headline": "RENASANT CORP filed an 8-K: Item 5.02 (Director/officer change); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/715072/000071507226000095/0000715072-26-000095-index.htm",
+      "symbol": "RNST",
+      "verdict": "avoid",
+      "score": 0.04,
+      "change_pct": 2.62,
+      "note": "Renasant Corp filed a Form 8-K reporting routine director and officer changes under Item 5.02 on December 17, 2026. Executive governance changes without major strategic shifts are generally immaterial"
+    },
+    {
+      "id": "alp-146828003",
+      "t": "2026-12-17T19:05:04Z",
+      "headline": "Piper Sandler Adjusts UnitedHealth Group Price Target",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/piper-sandler-adjusts-unitedhealth-price-target-to-507-from-504-ce7850ddda8cf324",
+      "symbol": "PIPR",
+      "verdict": "avoid",
+      "score": 0.018,
+      "change_pct": 1.52,
+      "note": "Piper Sandler updated its price target on UnitedHealth Group. This is standard sell-side coverage of another company and has no direct material impact on Piper Sandler's own business."
+    },
+    {
+      "id": "alp-146826400",
+      "t": "2026-12-17T19:04:52Z",
+      "headline": "Morgan Stanley Adjusts Firefly Aerospace Price Target to $26",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-firefly-aerospace-pt-to-26-from-37-maintains-equalweight-rating-ce7850ddda8af721",
+      "symbol": "FLY",
+      "verdict": "avoid",
+      "score": 0.1269,
+      "change_pct": 2.92,
+      "note": "Morgan Stanley cut its price target on Firefly Aerospace to $26 from $37 while keeping an Equalweight rating on December 17, 2026. A substantial reduction in target price is a negative headwind rather"
+    },
+    {
+      "id": "alp-146826399",
+      "t": "2026-12-17T19:04:43Z",
+      "headline": "Jefferies Adjusts Price Target for The Progressive Corporation",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/jefferies-adjusts-price-target-on-progressive-to-230-from-231-ce7850ddd88df320",
+      "symbol": "JEF",
+      "verdict": "avoid",
+      "score": 0.018,
+      "change_pct": 1.01,
+      "note": "Jefferies issued price target adjustments for Progressive Corporation and Arthur J. Gallagher. These reports reflect research published by Jefferies on other companies and do not represent a material "
+    },
+    {
+      "id": "alp-146826398",
+      "t": "2026-12-17T19:04:43Z",
+      "headline": "Jefferies Adjusts Price Target for Arthur J. Gallagher & Co.",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-arthur-j-gallagher-price-target-to-327-from-319-ce7850ddd88df321",
+      "symbol": "JEF",
+      "verdict": "avoid",
+      "score": 0.018,
+      "change_pct": 1.01,
+      "note": "Jefferies issued price target adjustments for Progressive Corporation and Arthur J. Gallagher. These reports reflect research published by Jefferies on other companies and do not represent a material "
+    },
+    {
+      "id": "alp-146826397",
+      "t": "2026-12-17T19:04:33Z",
+      "headline": "Stiller's Soda Launches in Sprouts Farmers Market Stores",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.bevnet.com/news/2026/distribution-stillers-does-sprouts-cwench-extends-u-s-footprint",
+      "symbol": "SFM",
+      "verdict": "avoid",
+      "score": 0.0169,
+      "change_pct": 1.81,
+      "note": "Stiller's Soda announced the distribution of its products in Sprouts Farmers Market stores. Adding a single niche beverage supplier is part of ordinary operations and immaterial to overall Sprouts rev"
+    },
+    {
+      "id": "alp-146824798",
+      "t": "2026-12-17T19:03:57Z",
+      "headline": "Morgan Stanley Adjusts T-Mobile US Price Target to $180 From $196",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-t-mobile-us-price-target-to-180-from-196-ce7850ddda8cf424",
+      "symbol": "TMUS",
+      "verdict": "avoid",
+      "score": 0.1111,
+      "change_pct": 1.5,
+      "note": "Morgan Stanley reduced its price target for T-Mobile US to $180 from $196 on December 17, 2026. Lowering price targets typically creates mild selling pressure rather than upward momentum."
+    },
+    {
+      "id": "alp-146824794",
+      "t": "2026-12-17T19:03:42Z",
+      "headline": "UBS Adjusts California Resources Price Target to $56 From $61, Maintains Buy Rating",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/ubs-adjusts-california-resources-price-target-to-56-from-61-maintains-buy-rating-ce7850dddb8cf323",
+      "symbol": "CRC",
+      "verdict": "avoid",
+      "score": 0.0888,
+      "change_pct": -0.78,
+      "note": "UBS adjusted its price target for California Resources down to $56 from $61 while maintaining a Buy rating on December 17, 2026. A target price cut represents a neutral-to-negative catalyst in the sho"
+    },
+    {
+      "id": "alp-146824790",
+      "t": "2026-12-17T19:03:36Z",
+      "headline": "CSL Vifor and Travere Therapeutics Announce Swissmedic Approval of FILSPARI\u00ae (sparsentan) for IgA Nephropathy",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.finanzen.net/nachrichten/alle/csl_2?intpagenr=2",
+      "symbol": "TVTX",
+      "verdict": "avoid",
+      "score": 0.1142,
+      "change_pct": -0.41,
+      "note": "Travere Therapeutics and partner CSL Vifor received Swissmedic approval for FILSPARI in IgA Nephropathy on December 17, 2026. While positive regulatory news, the Swiss market is relatively small compa"
+    },
+    {
+      "id": "alp-146824788",
+      "t": "2026-12-17T19:03:34Z",
+      "headline": "UBS Adjusts Price Target on RPM International to $126 From $128, Keeps Buy Rating",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-rpm-international-to-126-from-128-keeps-buy-rating-ce7850dddb8cf225",
+      "symbol": "RPM",
+      "verdict": "avoid",
+      "score": 0.0338,
+      "change_pct": -0.49,
+      "note": "UBS adjusted its price target for RPM International to $126 from $128 while keeping a Buy rating on December 17, 2026, according to Benzinga. Minor price target adjustments by analysts do not constitu"
+    },
+    {
+      "id": "alp-146824786",
+      "t": "2026-12-17T19:03:29Z",
+      "headline": "Wells Fargo Adjusts MGM Resorts International Price Target",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/wells-fargo-adjusts-mgm-resorts-international-price-target-to-27-from-28-ce7850ddd889f125",
+      "symbol": "MGM",
+      "verdict": "avoid",
+      "score": 0.0793,
+      "change_pct": 4.59,
+      "note": "Wells Fargo trimmed its price target on MGM Resorts to $27 from $28 on December 17, 2026. The price target reduction is a negative incremental signpost."
+    },
+    {
+      "id": "alp-146824785",
+      "t": "2026-12-17T19:03:29Z",
+      "headline": "Analyst Maintains Price Target for ePlus Inc.",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.voxmarkets.com/articles/sidoti-company-looking-forward-to-next-year-we-expect-enterprise-ai-adoption-will-be-a-growing-tailwind-for-plus-in-2027-maintain-117-price-target",
+      "symbol": "PLUS",
+      "verdict": "avoid",
+      "score": 0.0338,
+      "change_pct": 0.97,
+      "note": "An analyst report maintained a $117 price target for ePlus Inc., noting its strong balance sheet on December 17, 2026. Reiterations without target raises or upgrades rarely generate actionable short-t"
+    },
+    {
+      "id": "alp-146824783",
+      "t": "2026-12-17T19:03:28Z",
+      "headline": "Shake Shack Announces Partnership to Enter Indonesian Market",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.businesswire.com/newsroom/industry/retail/restaurant-bar",
+      "symbol": "SHAK",
+      "verdict": "avoid",
+      "score": 0.0698,
+      "change_pct": 3.44,
+      "note": "Shake Shack announced an expansion into Indonesia for 2027 and received a Piper Sandler initiation with an Overweight rating and $104 price target on December 17, 2026, via Benzinga. The stock is alre"
+    },
+    {
+      "id": "alp-146824782",
+      "t": "2026-12-17T19:03:28Z",
+      "headline": "Piper Sandler Initiates Coverage of Shake Shack Inc.",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/hans/news/flash/1007905919/shake-shack-inc-piper-sandler-initiates-coverage-with-overweight-rating",
+      "symbol": "SHAK",
+      "verdict": "avoid",
+      "score": 0.0698,
+      "change_pct": 3.44,
+      "note": "Shake Shack announced an expansion into Indonesia for 2027 and received a Piper Sandler initiation with an Overweight rating and $104 price target on December 17, 2026, via Benzinga. The stock is alre"
+    },
+    {
+      "id": "alp-146824779",
+      "t": "2026-12-17T19:03:26Z",
+      "headline": "Community Financial System Announces Fourth Quarter and Full Year 2026 Earnings Conference Call",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://natlawreview.com/press-releases/community-financial-system-announces-fourth-quarter-and-full-year-2026",
+      "symbol": "CBU",
+      "verdict": "avoid",
+      "score": 0.019,
+      "change_pct": 0.77,
+      "note": "Community Financial System scheduled its Q4 and full year 2026 earnings conference call for January 26, 2027, reported by Benzinga on December 17, 2026. Scheduling an earnings call is a routine admini"
+    },
+    {
+      "id": "alp-146824776",
+      "t": "2026-12-17T19:03:22Z",
+      "headline": "Mitsubishi Electric Trane HVAC US Launches ComfortFLEX Program in Collaboration with EnergyHub",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://finviz.com/news/434797/mitsubishi-electric-trane-hvac-us-metus-launches-comfortflextm-to-bring-mini-split-heat-pumps-to-utility-flexibility-programs-nationwide-through-a-strategic-collaboration-with-energyhub",
+      "symbol": "ALRM",
+      "verdict": "avoid",
+      "score": 0.0444,
+      "change_pct": -1.85,
+      "note": "On December 17, 2026, Benzinga reported that Mitsubishi Electric Trane HVAC US launched the ComfortFLEX program using EnergyHub's DERMS platform. EnergyHub is a subsidiary of Alarm.com, making this a "
+    },
+    {
+      "id": "alp-146824771",
+      "t": "2026-12-17T19:03:15Z",
+      "headline": "Box and Anthropic Expand Collaboration to Advance Enterprise AI Agent Deployment",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/box-anthropic-expand-collaboration-to-advance-enterprise-ai-agent-deployment-ce7850ddda80f520",
+      "symbol": "BOX",
+      "verdict": "avoid",
+      "score": 0.0688,
+      "change_pct": 0.51,
+      "note": "Box and Anthropic expanded their partnership to deploy enterprise AI agents on the Box platform on December 17, 2026, per Benzinga. While AI partnerships carry positive sentiment, incremental collabor"
+    },
+    {
+      "id": "alp-146824770",
+      "t": "2026-12-17T19:03:15Z",
+      "headline": "Jefferies Maintains Buy Rating and Raises Price Target for MDU Resources",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/hans/news/post/1007912078/jefferies-maintains-mdu-resources-mduus-with-buy-rating-raises-target",
+      "symbol": "MDU",
+      "verdict": "avoid",
+      "score": 0.0476,
+      "change_pct": 0.51,
+      "note": "Jefferies maintained a Buy rating on MDU Resources and raised its price target from $22 to $25 on December 17, 2026, reported by Benzinga. Analyst target updates are secondary opinion pieces and carry"
+    },
+    {
+      "id": "alp-146824769",
+      "t": "2026-12-17T19:03:15Z",
+      "headline": "Vishay Intertechnology Introduces New Industrial Grade 9 mm Sealed Panel Potentiometer",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423799/0/en/vishay-intertechnology-9-mm-sealed-panel-potentiometer-enables-compact-reliable-control-designs-in-harsh-environments.html",
+      "symbol": "VSH",
+      "verdict": "avoid",
+      "score": 0.0381,
+      "change_pct": 7.81,
+      "note": "Vishay Intertechnology launched the Sfernice P9A potentiometer on December 17, 2026, per Benzinga. Individual electronic component releases are routine business activities with minimal short-term stoc"
+    },
+    {
+      "id": "alp-146824767",
+      "t": "2026-12-17T19:03:07Z",
+      "headline": "Moody's Maintains AstraZeneca's Ratings Following Rhythm Pharmaceuticals Acquisition Announcement",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/moody-s-maintains-astrazeneca-s-ratings-on-rhythm-pharmaceuticals-takeover-outlook-positive-ce7850dddb8ef02c",
+      "symbol": "RYTM",
+      "verdict": "avoid",
+      "score": 0.0677,
+      "change_pct": 0.05,
+      "note": "Moody's affirmed AstraZeneca's credit rating following its announced acquisition of Rhythm Pharmaceuticals on December 17, 2026, reported by Benzinga. Credit agency rating confirmations following deal"
+    },
+    {
+      "id": "alp-146824762",
+      "t": "2026-12-17T19:03:03Z",
+      "headline": "Wesco Anixter Announces Charity Partnerships with Crisis and Dublin Simon Community",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.morningstar.com/news/accesswire/1555042msn/wesco-anixter-announces-partnerships-with-crisis-and-dublin-simon-community",
+      "symbol": "WCC",
+      "verdict": "avoid",
+      "score": 0.0021,
+      "change_pct": 4.12,
+      "note": "Wesco Anixter announced new charity partnerships with Crisis and Dublin Simon Community on December 17, 2026 via Benzinga. Corporate charity initiatives carry no material financial impact on equity va"
+    },
+    {
+      "id": "alp-146824759",
+      "t": "2026-12-17T19:03:02Z",
+      "headline": "Elevar Therapeutics Announces Commercial Availability of LYRFIGTU\u2122 (lirafugratinib) in the U.S.",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423705/0/en/elevar-therapeutics-announces-lyrfigtu-lirafugratinib-is-now-commercially-available-in-the-u-s-for-patients-with-previously-treated-fgfr2-altered-cholangiocarcinoma.html",
+      "symbol": "RLAY",
+      "verdict": "avoid",
+      "score": 0.0762,
+      "change_pct": 4.84,
+      "note": "Elevar Therapeutics announced U.S. commercial availability of LYRFIGTU licensed from Relay Therapeutics on December 17, 2026 via Benzinga. While commercial launch is positive, royalty terms remain unq"
+    },
+    {
+      "id": "alp-146823196",
+      "t": "2026-12-17T19:02:56Z",
+      "headline": "Piper Sandler Initiates Coverage of CAVA Group, Inc. with Overweight Rating",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/hant/news/flash/1007905612/cava-group-inc-piper-sandler-initiates-coverage-with-overweight-rating",
+      "symbol": "CAVA",
+      "verdict": "avoid",
+      "score": 0.0254,
+      "change_pct": -0.02,
+      "note": "Piper Sandler initiated coverage on CAVA Group on December 17, 2026 via Benzinga with an Overweight rating and $78 target price. Sell-side analyst initiations are non-primary events that rarely genera"
+    },
+    {
+      "id": "alp-146823195",
+      "t": "2026-12-17T19:02:53Z",
+      "headline": "Lockheed Martin Completes PAC-3 Edge Seeker Compatibility Testing",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/pac-3-edge-team-completes-seeker-compatibility-test-advancing-future-interceptor-development-302969908.html",
+      "symbol": "LMT",
+      "verdict": "avoid",
+      "score": 0.0222,
+      "change_pct": 0.58,
+      "note": "Lockheed Martin was awarded a U.S. Army contract up to $135 million for the Guam Defense System on December 17, 2026 via Benzinga. A $135 million contract is immaterial relative to Lockheed Martin's a"
+    },
+    {
+      "id": "alp-146823194",
+      "t": "2026-12-17T19:02:53Z",
+      "headline": "Lockheed Martin Awarded U.S. Army Contract for Guam Defense System",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/lockheed-martin-erhaelt-auftrag-der-us-armee-ueber-bis-zu-135-mio-usd-fuer-verteidigungssystem-fuer-gua-ce7850ddda8ef127",
+      "symbol": "LMT",
+      "verdict": "avoid",
+      "score": 0.0222,
+      "change_pct": 0.58,
+      "note": "Lockheed Martin was awarded a U.S. Army contract up to $135 million for the Guam Defense System on December 17, 2026 via Benzinga. A $135 million contract is immaterial relative to Lockheed Martin's a"
+    },
+    {
+      "id": "alp-146823180",
+      "t": "2026-12-17T19:02:47Z",
+      "headline": "Piper Sandler Initiates Coverage of Texas Roadhouse with Overweight Rating",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/hans/news/flash/1007905958/texas-roadhouse-inc-piper-sandler-initiates-coverage-with-overweight-rating",
+      "symbol": "TXRH",
+      "verdict": "avoid",
+      "score": 0.0254,
+      "change_pct": -0.32,
+      "note": "Piper Sandler initiated coverage on Texas Roadhouse on December 17, 2026 via Benzinga with an Overweight rating and $230 target price. Sell-side initiations offer limited short-term catalyst power."
+    },
+    {
+      "id": "alp-146823178",
+      "t": "2026-12-17T19:02:46Z",
+      "headline": "CarMax Reports Third Quarter Fiscal 2027 Results",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://stockanalysis.com/stocks/kmx/",
+      "symbol": "KMX",
+      "verdict": "avoid",
+      "score": 0.2063,
+      "change_pct": 13.86,
+      "note": "CarMax reported Q3 fiscal 2027 financial results beating expectations and restarting share buybacks on December 17, 2026, per Benzinga. However, the stock has already surged 13.9% today, meaning the p"
+    },
+    {
+      "id": "alp-146823172",
+      "t": "2026-12-17T19:02:39Z",
+      "headline": "CIBC Raises Price Target on Keyera Corp.",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/news/post/1007913015/cibc-raises-price-target-on-five-energy-infrastructure-stocks",
+      "symbol": "KEY",
+      "verdict": "avoid",
+      "score": 0.0159,
+      "change_pct": 2.41,
+      "note": "CIBC Capital Markets raised its price target on Keyera Corp from CA$64 to CA$68 on December 17, 2026 via Benzinga. Incremental broker price target changes provide weak trade conviction."
+    },
+    {
+      "id": "alp-146823163",
+      "t": "2026-12-17T19:02:26Z",
+      "headline": "KeyBank Contributes $5,000 to 'Food 2 Families' Campaign",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://finviz.com/news/434831/keybank-donates-5000-to-food-2-families-campaign-to-support-feedmore-wny",
+      "symbol": "KEY",
+      "verdict": "avoid",
+      "score": 0.0159,
+      "change_pct": 2.41,
+      "note": "CIBC Capital Markets raised its price target on Keyera Corp from CA$64 to CA$68 on December 17, 2026 via Benzinga. Incremental broker price target changes provide weak trade conviction."
+    },
+    {
+      "id": "alp-146823159",
+      "t": "2026-12-17T19:02:22Z",
+      "headline": "AT&T Agrees to $59 Million Settlement Over Data Breaches",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/at-t-agrees-to-59-million-settlement-over-data-breaches-new-jersey-ag-says-ce7850dddd88f12c",
+      "symbol": "T",
+      "verdict": "avoid",
+      "score": 0.0793,
+      "change_pct": 0.85,
+      "note": "AT&T reached a $59 million settlement with 43 US states regarding historic data breaches from 2019 and 2024, reported by Benzinga on December 17, 2026. This cash outlay is a slight negative legal reso"
+    },
+    {
+      "id": "alp-146823156",
+      "t": "2026-12-17T19:02:20Z",
+      "headline": "Eversource Joins Mitsubishi Electric and EnergyHub for Grid Flexibility Program",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://businessnewsthisweek.com/business/mitsubishi-electric-trane-hvac-us-metus-launches-comfortflextm-to-bring-mini-split-heat-pumps-to-utility-flexibility-programs-nationwide-through-a-strategic-collaboration-with-energyhub/",
+      "symbol": "ES",
+      "verdict": "avoid",
+      "score": 0.0085,
+      "change_pct": 0.84,
+      "note": "Eversource joined Mitsubishi Electric and EnergyHub in a grid flexibility program on December 17, 2026 via Benzinga. Utility demand-response partnerships represent minor operational updates with negli"
+    },
+    {
+      "id": "alp-146823155",
+      "t": "2026-12-17T19:02:20Z",
+      "headline": "Glancy Prongay & Wolke LLP Announces Securities Fraud Investigation into Zoetis Inc.",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.businesswire.com/newsroom",
+      "symbol": "ZTS",
+      "verdict": "avoid",
+      "score": 0.0159,
+      "change_pct": 1.95,
+      "note": "Glancy Prongay & Wolke LLP announced a shareholder fraud investigation into Zoetis Inc. on December 17, 2026 via Benzinga. Standard law firm class action solicitations typically do not represent new m"
+    },
+    {
+      "id": "alp-146823152",
+      "t": "2026-12-17T19:02:19Z",
+      "headline": "United Airlines Announces New 'Coastliner' Transcontinental Service",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/uniteds-new-and-exclusive-transcontinental-aircraft-takes-off-january-7-tickets-for-coastliner-on-sale-today-302971103.html",
+      "symbol": "UAL",
+      "verdict": "avoid",
+      "score": 0.0476,
+      "change_pct": 0.01,
+      "note": "United Airlines announced its new 'Coastliner' service and a twice-weekly SFO-JAX nonstop route set for 2027. These are incremental operational route additions typical for major airlines and are unlik"
+    },
+    {
+      "id": "alp-146823151",
+      "t": "2026-12-17T19:02:19Z",
+      "headline": "United Airlines to Launch Nonstop Service Between San Francisco and Jacksonville",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423695/0/en/what-s-new-on-florida-s-historic-coast-for-2027.html",
+      "symbol": "UAL",
+      "verdict": "avoid",
+      "score": 0.0476,
+      "change_pct": 0.01,
+      "note": "United Airlines announced its new 'Coastliner' service and a twice-weekly SFO-JAX nonstop route set for 2027. These are incremental operational route additions typical for major airlines and are unlik"
+    },
+    {
+      "id": "alp-146823142",
+      "t": "2026-12-17T19:02:11Z",
+      "headline": "Quest Diagnostics Integrates Lab Data with b.well Connected Health Platform",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/leading-healthcare-organizations-connect-to-bwell-expanding-its-national-health-data-network-to-more-than-144-million-lives-302970976.html",
+      "symbol": "DGX",
+      "verdict": "avoid",
+      "score": 0.0508,
+      "change_pct": 0.59,
+      "note": "Quest Diagnostics partnered with b.well Connected Health to integrate laboratory data into patient health records, reported by Benzinga on December 17, 2026. This is a routine operational integration "
+    },
+    {
+      "id": "alp-146823141",
+      "t": "2026-12-17T19:02:11Z",
+      "headline": "CIBC Raises Price Target on Brookfield Infrastructure Partners",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/news/post/1007913015/cibc-raises-price-target-on-five-energy-infrastructure-stocks",
+      "symbol": "BIP",
+      "verdict": "avoid",
+      "score": 0.0159,
+      "change_pct": 1.77,
+      "note": "CIBC Capital Markets raised its price target on Brookfield Infrastructure Partners to $51 from $44 on December 17, 2026 via Benzinga. Broker price target updates carry minimal short-term trade momentu"
+    },
+    {
+      "id": "alp-146823135",
+      "t": "2026-12-17T19:02:08Z",
+      "headline": "AutoZone Board Approves Additional $1.5 Billion Share Repurchase Authorization",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.briefs.co/news/autozone-board-approves-another-1-5-billion-share-buyback/",
+      "symbol": "AZO",
+      "verdict": "avoid",
+      "score": 0.0666,
+      "change_pct": 0.64,
+      "note": "AutoZone authorized an additional $1.5 billion share repurchase program on December 17, 2026 via Benzinga. AutoZone routinely replenishes its buyback authorization, making incremental announcements la"
+    },
+    {
+      "id": "alp-146823134",
+      "t": "2026-12-17T19:02:07Z",
+      "headline": "Extole Launches Bidirectional Data Integration on Snowflake AI Data Cloud",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/extole-launches-bidirectional-data-integration-on-snowflake-ai-data-cloud-302970223.html",
+      "symbol": "SNOW",
+      "verdict": "avoid",
+      "score": 0.0592,
+      "change_pct": 2.95,
+      "note": "Morgan Stanley maintained a Buy rating on Snowflake while trimming its price target to $425 from $435, alongside Extole launching an integration on Snowflake, reported December 17, 2026, by Benzinga. "
+    },
+    {
+      "id": "alp-146823133",
+      "t": "2026-12-17T19:02:07Z",
+      "headline": "Morgan Stanley Maintains Buy Rating on Snowflake and Adjusts Price Target",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/news/post/1007917793/morgan-stanley-maintains-snowflake-snowus-with-buy-rating-cuts-target",
+      "symbol": "SNOW",
+      "verdict": "avoid",
+      "score": 0.0592,
+      "change_pct": 2.95,
+      "note": "Morgan Stanley maintained a Buy rating on Snowflake while trimming its price target to $425 from $435, alongside Extole launching an integration on Snowflake, reported December 17, 2026, by Benzinga. "
+    },
+    {
+      "id": "alp-146823130",
+      "t": "2026-12-17T19:02:05Z",
+      "headline": "Piper Sandler Initiates Coverage of Chipotle Mexican Grill with Neutral Rating",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/hans/news/flash/1007905717/chipotle-mexican-grill-inc-piper-sandler-initiates-coverage-with-neutral",
+      "symbol": "CMG",
+      "verdict": "avoid",
+      "score": 0.0127,
+      "change_pct": -3.17,
+      "note": "Piper Sandler initiated coverage on Chipotle Mexican Grill on December 17, 2026 via Benzinga with a Neutral rating and $38 price target. A neutral analyst initiation provides no positive catalyst."
+    },
+    {
+      "id": "alp-146821643",
+      "t": "2026-12-17T19:02:01Z",
+      "headline": "ConocoPhillips to Host Fourth-Quarter 2026 Earnings Conference Call",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.businesswire.com/newsroom/industry/energy",
+      "symbol": "COP",
+      "verdict": "avoid",
+      "score": 0.0021,
+      "change_pct": 2.56,
+      "note": "ConocoPhillips scheduled its Q4 2026 earnings conference call for February 4, 2027 on December 17, 2026 via Benzinga. Routine earnings date announcements contain no financial content."
+    },
+    {
+      "id": "alp-146823125",
+      "t": "2026-12-17T19:02:00Z",
+      "headline": "CIBC Raises Price Target on TC Energy",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/news/post/1007913015/cibc-raises-price-target-on-five-energy-infrastructure-stocks",
+      "symbol": "TRP",
+      "verdict": "avoid",
+      "score": 0.0159,
+      "change_pct": 1.67,
+      "note": "CIBC Capital Markets raised its price target on TC Energy to CA$105 from CA$103 on December 17, 2026 via Benzinga. Minor target price increases by analysts lack market-moving catalyst weight."
+    },
+    {
+      "id": "alp-146821633",
+      "t": "2026-12-17T19:01:49Z",
+      "headline": "IDBS Unveils AI-Native Scientific Workflow Platform 'Polar Nova'",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/idbs-opens-early-access-for-polar-nova-enabling-a-new-ai-operating-model-to-accelerate-biopharmaceutical-development-302971073.html",
+      "symbol": "DHR",
+      "verdict": "avoid",
+      "score": 0.0635,
+      "change_pct": 0.27,
+      "note": "Danaher subsidiary IDBS launched 'Polar Nova', an AI-native biopharmaceutical workflow platform, on December 17, 2026, as reported by Benzinga. While positive product innovation, product launches at s"
+    },
+    {
+      "id": "alp-146821630",
+      "t": "2026-12-17T19:01:47Z",
+      "headline": "Ryder System, Inc. Appoints Former ADP CEO Carlos A. Rodriguez to Board of Directors",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://investingnews.com/ryder-system-inc-elects-carlos-a-rodriguez-to-its-board-of-directors/",
+      "symbol": "ADP",
+      "verdict": "avoid",
+      "score": 0.019,
+      "change_pct": 0.73,
+      "note": "Benzinga reported on December 17, 2026, that former ADP CEO Carlos A. Rodriguez was appointed to the board of directors of Ryder System, Inc. This item relates to another company's board composition a"
+    },
+    {
+      "id": "alp-146821628",
+      "t": "2026-12-17T19:01:46Z",
+      "headline": "Homes & Villas by Marriott Bonvoy Launches Flex Pay Solution",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/homes--villas-by-marriott-bonvoy-gives-guests-more-flexibility-in-how-they-pay-for-their-stay-with-flex-pay-launch-302970848.html",
+      "symbol": "MAR",
+      "verdict": "avoid",
+      "score": 0.0476,
+      "change_pct": 0.12,
+      "note": "Homes & Villas by Marriott Bonvoy introduced a 'Flex Pay' buy-now-pay-later feature with Upgrade, Inc. on December 17, 2026, per Benzinga. This is a minor payment option feature launch with negligible"
+    },
+    {
+      "id": "alp-146821622",
+      "t": "2026-12-17T19:01:42Z",
+      "headline": "John Newman Joins Board of Directors of First Responders Children's Foundation",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/first-responders-childrens-foundation-announces-three-new-members-to-their-distinguished-national-board-of-directors-302970947.html",
+      "symbol": "CAT",
+      "verdict": "avoid",
+      "score": 0.0021,
+      "change_pct": 4.27,
+      "note": "Caterpillar executive John Newman was appointed to the Board of Directors of the First Responders Children's Foundation on December 17, 2026 via Benzinga. Nonprofit board appointments carry zero marke"
+    },
+    {
+      "id": "alp-146821619",
+      "t": "2026-12-17T19:01:35Z",
+      "headline": "Pfizer Announces Date for Fourth Quarter and Full Year 2026 Earnings Webcast",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
+      "symbol": "PFE",
+      "verdict": "avoid",
+      "score": 0.0021,
+      "change_pct": 1.75,
+      "note": "Pfizer announced scheduling for its Q4 and FY2026 earnings webcast for February 2, 2027 on December 17, 2026 via Benzinga. Earnings scheduling releases are routine administrative notices."
+    },
     {
       "id": "prn-afe67f32ebca5726",
       "t": "2026-12-17T18:16:00Z",
@@ -1466,595 +2041,31 @@
       "score": 0.0,
       "change_pct": 1.49,
       "note": "The news on Dec 17, 2026, from Benzinga reports on broker ABG Sundal Collier raising its price target on Himalaya Shipping, which is misattributed to US ticker ABG (Asbury Automotive Group). The event"
-    },
-    {
-      "id": "alp-146608978",
-      "t": "2026-12-17T16:32:21Z",
-      "headline": "Danske Bank Raises Price Target for Billerud",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_488637cc-fdda-4176-bbbb-a2395ff11b89",
-      "symbol": "BILL",
-      "verdict": "avoid",
-      "score": 0.0,
-      "change_pct": -0.13,
-      "note": "The Benzinga item from Dec 17, 2026, details Danske Bank raising its price target on Swedish paper company Billerud, misattributed to US fintech company BILL Holdings. The news has no fundamental bear"
-    },
-    {
-      "id": "alp-146608961",
-      "t": "2026-12-17T16:32:07Z",
-      "headline": "AcadeMedia Subsidiary Espira Acquires Two Preschools in Norway",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_2e8c3b2a-f117-4feb-8810-3ea5278e665f",
-      "symbol": "ACAD",
-      "verdict": "avoid",
-      "score": 0.0,
-      "change_pct": 1.8,
-      "note": "The Benzinga report from Dec 17, 2026, discusses Swedish education provider AcadeMedia acquiring two Norwegian preschools, misattributed to ACAD (Acadia Pharmaceuticals). The acquisition has no connec"
-    },
-    {
-      "id": "alp-146608957",
-      "t": "2026-12-17T16:32:05Z",
-      "headline": "Barclays Raises AstraZeneca Price Target to $223.41",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/news/post/1007892128/barclays-maintains-astrazeneca-aznus-with-buy-rating-raises-target-price",
-      "symbol": "AZN",
-      "verdict": "avoid",
-      "score": 0.0635,
-      "change_pct": 1.03,
-      "note": "Barclays raised AstraZeneca's price target modestly from $218.11 to $223.41 on Dec 17, 2026, while Moody's affirmed credit ratings following the Rhythm Pharmaceuticals acquisition. These routine analy"
-    },
-    {
-      "id": "alp-146608956",
-      "t": "2026-12-17T16:32:05Z",
-      "headline": "Moody's Maintains AstraZeneca's Credit Ratings Following Rhythm Pharmaceuticals Acquisition",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/moody-s-maintains-astrazeneca-s-ratings-on-rhythm-pharmaceuticals-takeover-outlook-positive-ce7850dddb8ef02c",
-      "symbol": "AZN",
-      "verdict": "avoid",
-      "score": 0.0635,
-      "change_pct": 1.03,
-      "note": "Barclays raised AstraZeneca's price target modestly from $218.11 to $223.41 on Dec 17, 2026, while Moody's affirmed credit ratings following the Rhythm Pharmaceuticals acquisition. These routine analy"
-    },
-    {
-      "id": "alp-146608953",
-      "t": "2026-12-17T16:32:02Z",
-      "headline": "Polenergia Subsidiary Signs Long-Term Energy Agreement with \u017babka Polska",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://pap-mediaroom.pl/biznes-i-finanse/polenergia-sa-402026-zawarcie-transakcji-typu-corporate-power-purchase-agreement",
-      "symbol": "PEP",
-      "verdict": "avoid",
-      "score": 0.0,
-      "change_pct": 0.33,
-      "note": "The Dec 17, 2026, news reported by Benzinga concerns Polish energy firm Polenergia (Warsaw ticker PEP) signing an agreement with \u017babka Polska, which has been misfiled under US beverage company PepsiCo"
-    },
-    {
-      "id": "alp-146608949",
-      "t": "2026-12-17T16:31:59Z",
-      "headline": "BBVA and Santander Receive ECB Approval to Apply 'Danish Compromise' to Insurance Holdings",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/santander-secures-ecb-approval-to-apply-danish-compromise-to-insurance-business-ce7850dcd181f220",
-      "symbol": "BBVA",
-      "verdict": "avoid",
-      "score": 0.0846,
-      "change_pct": 1.81,
-      "note": "On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expect"
-    },
-    {
-      "id": "alp-146607620",
-      "t": "2026-12-17T16:31:43Z",
-      "headline": "Allianz Trade to Integrate Brazilian Operations into Solunion Joint Venture",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-aktie-legt-zu-brasilien-sparte-von-allianz-trade-wandert-in-joint-venture-1036846162",
-      "symbol": "ALV",
-      "verdict": "avoid",
-      "score": 0.0,
-      "change_pct": 1.65,
-      "note": "The Dec 17, 2026, Benzinga report describes German insurer Allianz SE (ALV on European exchanges) integrating Brazilian credit insurance operations into its Solunion joint venture, misfiled under US a"
-    },
-    {
-      "id": "alp-146607618",
-      "t": "2026-12-17T16:31:34Z",
-      "headline": "Mitsubishi Electric Trane HVAC US Launches ComfortFLEX for Utility Flexibility Programs",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://finviz.com/news/434797/mitsubishi-electric-trane-hvac-us-metus-launches-comfortflextm-to-bring-mini-split-heat-pumps-to-utility-flexibility-programs-nationwide-through-a-strategic-collaboration-with-energyhub",
-      "symbol": "TT",
-      "verdict": "avoid",
-      "score": 0.0423,
-      "change_pct": 0.18,
-      "note": "On Dec 17, 2026, joint venture METUS announced the launch of the ComfortFLEX program to integrate residential heat pumps into utility flexibility programs. This is an incremental product marketing ini"
-    },
-    {
-      "id": "prn-db17f99949e38f0b",
-      "t": "2026-12-17T16:12:00Z",
-      "headline": "TCOM SHAREHOLDER ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Trip.com Group Limited (NASDAQ: TCOM) Investors of Securities Class Action Lawsuit Deadline on January 25, 2027",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/tcom-shareholder-action-reminder-faruqi--faruqi-llp-reminds-tripcom-group-limited-nasdaq-tcom-investors-of-securities-class-action-lawsuit-deadline-on-january-25-2027-302970404.html",
-      "symbol": "TCOM",
-      "verdict": "avoid",
-      "score": 0.0468,
-      "change_pct": -0.08,
-      "note": "Faruqi & Faruqi issued a press release on December 17, 2026, reminding investors of a class action lawsuit deadline against Trip.com Group. Lawsuit solicitation notices are routine legal publicity and"
-    },
-    {
-      "id": "alp-146569770",
-      "t": "2026-12-17T16:02:30Z",
-      "headline": "Synopsys Authorizes New $2.5 Billion Share Repurchase Program",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/synopsys-tops-up-share-buyback-capacity-to-up-to-2-50-billion-ce7850dddb8bf42d",
-      "symbol": "SNPS",
-      "verdict": "avoid",
-      "score": 0.1396,
-      "change_pct": 4.85,
-      "note": "Synopsys authorized a new $2.5 billion share repurchase program on December 17, 2026. While buybacks offer long-term capital support, shares jumped nearly 5% following the news, largely pricing in the"
-    },
-    {
-      "id": "alp-146569769",
-      "t": "2026-12-17T16:02:25Z",
-      "headline": "Baird Adjusts Price Target on Stryker to $341 From $334",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-stryker-to-341-from-334-ce7850ddd881f023",
-      "symbol": "SYK",
-      "verdict": "avoid",
-      "score": 0.0476,
-      "change_pct": -0.47,
-      "note": "Baird raised its price target for Stryker from $334 to $341 on December 17, 2026. Minor target price revisions provide insufficient catalyst momentum for a multi-day trade."
-    },
-    {
-      "id": "alp-146569768",
-      "t": "2026-12-17T16:02:19Z",
-      "headline": "Morgan Stanley Adjusts Salesforce Price Target",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-salesforce-to-185-from-235-ce7850ddd88eff20",
-      "symbol": "CRM",
-      "verdict": "avoid",
-      "score": 0.1354,
-      "change_pct": 0.76,
-      "note": "Morgan Stanley cut its price target on Salesforce from $235 to $185 on December 17, 2026. Negative target reductions create persistent downside sentiment."
-    },
-    {
-      "id": "alp-146569767",
-      "t": "2026-12-17T16:02:18Z",
-      "headline": "BNP Paribas Adjusts AMETEK Price Target to $280 From $290",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-ametek-price-target-to-280-from-290-ce7850ddd88df723",
-      "symbol": "AME",
-      "verdict": "avoid",
-      "score": 0.0635,
-      "change_pct": 1.6,
-      "note": "BNP Paribas lowered its price target for AMETEK from $290 to $280 on December 17, 2026. A reduced price target offers no positive catalyst for long positions."
-    },
-    {
-      "id": "alp-146569766",
-      "t": "2026-12-17T16:02:15Z",
-      "headline": "Susquehanna Adjusts Lam Research Price Target to $435 From $475",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://de.marketscreener.com/boerse-nachrichten/lam-research-corporation-susquehanna-gibt-eine-kauf-bewertung-ab-ce7850ddd88bf126",
-      "symbol": "LRCX",
-      "verdict": "avoid",
-      "score": 0.1037,
-      "change_pct": 6.78,
-      "note": "Susquehanna reduced Lam Research's price target from $475 to $435 on December 17, 2026. Despite the stock rising alongside broader semiconductor momentum, the specific news item is negative."
-    },
-    {
-      "id": "alp-146569762",
-      "t": "2026-12-17T16:02:06Z",
-      "headline": "Mizuho Securities Adjusts Price Target on Simon Property Group",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://de.marketscreener.com/boerse-nachrichten/simon-property-group-inc-mizuho-securities-bleibt-neutral-ce7850ddd88bff26",
-      "symbol": "SPG",
-      "verdict": "avoid",
-      "score": 0.0508,
-      "change_pct": 0.76,
-      "note": "Mizuho Securities lowered its price target on Simon Property Group while maintaining a neutral rating on December 17, 2026. Neutral analyst updates carry no actionable upside catalyst."
-    },
-    {
-      "id": "alp-146569761",
-      "t": "2026-12-17T16:02:02Z",
-      "headline": "CVS Pharmacy Launches Exclusive Disney x Blockbuster Collectibles",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/blockbuster-is-back-the-magic-of-disney-meets-the-nostalgia-of-blockbuster-in-new-vhs-inspired-collectibles-from-pmi-302970234.html",
-      "symbol": "CVS",
-      "verdict": "avoid",
-      "score": 0.019,
-      "change_pct": 0.33,
-      "note": "CVS Pharmacy announced an exclusive line of Disney x Blockbuster collectible merchandise on December 17, 2026. Novelty retail promotions of this size have negligible impact on CVS's consolidated earni"
-    },
-    {
-      "id": "prn-c569a1bee0d6ac77",
-      "t": "2026-12-17T16:02:00Z",
-      "headline": "ERCOT Confirms Studied Load Classifications for Galaxy's Caspian and Selene Projects",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/ercot-confirms-studied-load-classifications-for-galaxys-caspian-and-selene-projects-302970977.html",
-      "symbol": "GLXY",
-      "verdict": "avoid",
-      "score": 0.0866,
-      "change_pct": 13.56,
-      "note": "Galaxy Digital announced via PR Newswire on December 17, 2026, that ERCOT confirmed load classifications for its Caspian and Selene projects. Although power grid classification is positive, the stock "
-    },
-    {
-      "id": "alp-146568463",
-      "t": "2026-12-17T16:01:46Z",
-      "headline": "Interactive Brokers Launches Weekend Trading for US Stocks and ETFs",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.businesswire.com/newsroom",
-      "symbol": "IBKR",
-      "verdict": "avoid",
-      "score": 0.11,
-      "change_pct": 4.47,
-      "note": "Interactive Brokers announced the launch of 24/7 weekend trading for US stocks on December 17, 2026. While a strong platform addition, the stock surged 4.5% during the trading session, leaving it vuln"
-    },
-    {
-      "id": "alp-146568461",
-      "t": "2026-12-17T16:01:46Z",
-      "headline": "Piper Sandler Raises Shopify Price Target",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/hans/news/flash/1007884949/shopify-inc-piper-sandler-raises-target-price-to-190-from",
-      "symbol": "SHOP",
-      "verdict": "avoid",
-      "score": 0.0635,
-      "change_pct": -1.46,
-      "note": "Piper Sandler raised its price target on Shopify to $190 from $172 on December 17, 2026. Routine price target revisions by sell-side analysts rarely generate sustained multi-day outperformance."
-    },
-    {
-      "id": "alp-146568459",
-      "t": "2026-12-17T16:01:44Z",
-      "headline": "Cellebrite Launches Genesis On-Prem for Controlled Digital Investigations",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/br/comunicados-para-a-imprensa/cellebrite-amplia-o-alcance-de-sua-plataforma-de-ia-agentiva-com-o-genesis-em-versao-local-on-premises-302970772.html",
-      "symbol": "CLBT",
-      "verdict": "avoid",
-      "score": 0.0888,
-      "change_pct": 1.04,
-      "note": "Cellebrite announced the limited availability launch of Genesis On-Prem on December 17, 2026. Early-stage product availability announcements typically require several quarters to materialize into repo"
-    },
-    {
-      "id": "alp-146568458",
-      "t": "2026-12-17T16:01:44Z",
-      "headline": "hello\u00ae Launches New Hydroxyapatite & Whitening Fluoride-Free Toothpaste",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/hello-expands-portfolio-with-new-hydroxyapatite--whitening-fluoride-free-toothpaste-302970116.html",
-      "symbol": "CL",
-      "verdict": "avoid",
-      "score": 0.036,
-      "change_pct": -0.1,
-      "note": "Colgate-Palmolive's hello brand launched a new hydroxyapatite fluoride-free toothpaste on December 17, 2026. Incremental line extensions in consumer staples do not move short-term market valuation."
-    },
-    {
-      "id": "alp-146568456",
-      "t": "2026-12-17T16:01:43Z",
-      "headline": "Mercantile Partners with American Express to Launch Business Credit Card for Michigan Legal Professionals",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/mercantile-partners-with-american-express-and-the-state-bar-of-michigan-launch-a-small-business-card-for-legal-professionals-302968966.html",
-      "symbol": "AXP",
-      "verdict": "avoid",
-      "score": 0.0127,
-      "change_pct": 2.66,
-      "note": "On December 17, 2026, Benzinga reported that Mercantile partnered with American Express to launch a specialized business credit card for State Bar of Michigan legal professionals. This regional niche "
-    },
-    {
-      "id": "alp-146568455",
-      "t": "2026-12-17T16:01:42Z",
-      "headline": "Benz Mining Corp. Acquires Balter Gold Project from Gold Fields Subsidiary",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.newsfilecorp.com/release/329139/Benz-Announces-Balter-Gold-Project-Acquisition",
-      "symbol": "GFI",
-      "verdict": "avoid",
-      "score": 0.0635,
-      "change_pct": 0.36,
-      "note": "Benz Mining Corp. agreed to acquire the Balter Gold Project from a subsidiary of Gold Fields on December 17, 2026. This minor asset disposition is immaterial relative to Gold Fields' overall global po"
-    },
-    {
-      "id": "alp-146568454",
-      "t": "2026-12-17T16:01:42Z",
-      "headline": "RTX's Raytheon Awarded $1.9 Billion Contract for Patriot Systems in Germany",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html",
-      "symbol": "RTX",
-      "verdict": "avoid",
-      "score": 0.11,
-      "change_pct": 0.05,
-      "note": "Raytheon was awarded a $1.9 billion contract to supply Patriot defense systems to Germany on December 17, 2026. Multi-year defense awards are routine operations for defense primes like RTX and are typ"
-    },
-    {
-      "id": "alp-146568451",
-      "t": "2026-12-17T16:01:38Z",
-      "headline": "Public Storage Announces Multi-Year Partnership with Fluent, Inc.",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423560/0/en/fluent-partners-with-public-storage-to-turn-digital-customer-engagement-into-a-new-revenue-engine.html",
-      "symbol": "PSA",
-      "verdict": "avoid",
-      "score": 0.0085,
-      "change_pct": -0.59,
-      "note": "Public Storage announced a multi-year partnership with Fluent, Inc. on December 17, 2026, to offer post-transaction digital checkout offers. Integrating ancillary offer software into digital checkouts"
-    },
-    {
-      "id": "alp-146568450",
-      "t": "2026-12-17T16:01:38Z",
-      "headline": "General Electric Pension Trust Seeds JUSE ETF Launch",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/jp-morgan-asset-management-launches-jpmorgan-us-analyst-etf-juse-on-nasdaq-302970142.html",
-      "symbol": "GE",
-      "verdict": "avoid",
-      "score": 0.0032,
-      "change_pct": 1.77,
-      "note": "Benzinga reported on December 17, 2026, that the General Electric Pension Trust seeded $250 million into the launch of the JUSE active ETF. Routine investment management decisions by an affiliated pen"
-    },
-    {
-      "id": "alp-146531559",
-      "t": "2026-12-17T15:32:32Z",
-      "headline": "Morgan Stanley Downgrades SolarEdge Technologies to Underweight",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://de.marketscreener.com/boerse-nachrichten/solaredge-technologies-inc-von-morgan-stanley-auf-verkauf-zurueckgestuft-ce7850ddd98df120",
-      "symbol": "SEDG",
-      "verdict": "avoid",
-      "score": 0.1523,
-      "change_pct": 1.09,
-      "note": "Morgan Stanley downgraded SolarEdge to Underweight with a $15 price target on December 17, 2026. Significant analyst downgrades present upside risk headwinds."
-    },
-    {
-      "id": "alp-146530276",
-      "t": "2026-12-17T15:31:36Z",
-      "headline": "Airbus Wins German Armed Forces Contract for Missile Detection Satellites",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/airbus-wins-german-army-contract-for-space-based-missile-detection-satellites-ce7850dddb8ef025",
-      "symbol": "AIR",
-      "verdict": "avoid",
-      "score": 0.0085,
-      "change_pct": 3.08,
-      "note": "On December 17, 2026, Benzinga reported that Airbus won a satellite contract with the German Armed Forces. Ticker AIR represents AAR Corp, a US aviation services provider, rather than European aerospa"
-    },
-    {
-      "id": "sec-2d3906fff1bb9a98",
-      "t": "2026-12-17T14:24:26Z",
-      "headline": "Rocket Lab Corp filed an 8-K: Item 1.01 (Entry into a material agreement); Item 2.01 (Completed acquisition or disposal); Item 2.03 (other); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
-      "symbol": "RKLB",
-      "verdict": "avoid",
-      "score": 0.13,
-      "change_pct": 3.97,
-      "note": "Rocket Lab filed an 8-K on December 17, 2026, confirming the completion of its acquisition of Iridium Communications. Completion filings for previously announced acquisitions are largely administrativ"
-    },
-    {
-      "id": "sec-6942d69f0179d5e7",
-      "t": "2026-12-17T14:17:36Z",
-      "headline": "Iridium Communications Inc. filed an 8-K: Item 2.01 (Completed acquisition or disposal); Item 3.01 (Delisting notice); Item 3.03 (other); Item 5.01 (other); Item 5.02 (Director/officer change); Item 5.03 (other); Item 8.",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/0000950103-26-019386-index.htm",
-      "symbol": "IRDM",
-      "verdict": "avoid",
-      "score": 0.045,
-      "change_pct": 0.0,
-      "note": "Iridium filed an 8-K on December 17, 2026, confirming the completion of its acquisition by Rocket Lab and notice of delisting. As an acquired entity undergoing delisting, there is no tradeable short-t"
-    },
-    {
-      "id": "sec-389d19b362033d3c",
-      "t": "2026-12-17T14:12:07Z",
-      "headline": "WOLFSPEED, INC. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 3.02 (other); Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/0001193125-26-500457-index.htm",
-      "symbol": "WOLF",
-      "verdict": "avoid",
-      "score": 0.18,
-      "change_pct": 27.35,
-      "note": "Wolfspeed filed an 8-K on December 17, 2026, disclosing a $600 million strategic collaboration with Micron Technology including $200 million in pre-funded warrants. While fundamentally positive, the s"
-    },
-    {
-      "id": "alp-146384503",
-      "t": "2026-12-17T13:01:57Z",
-      "headline": "Wells Fargo Downgrades Micron Technology to Equalweight",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-micron-technology-to-equalweight-from-overweight-ce7850dcd08cf725",
-      "symbol": "MU",
-      "verdict": "sell_if_held",
-      "score": 0.1513,
-      "change_pct": null,
-      "note": "Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, thi"
-    },
-    {
-      "id": "sec-afddbbd202a125b9",
-      "t": "2026-12-16T19:26:06Z",
-      "headline": "ALBANY INNOVATIVE MATERIALS, INC. /DE/ filed an 8-K: Item 5.02 (Director/officer change); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/819793/000162828026079551/0001628280-26-079551-index.htm",
-      "symbol": "AIN",
-      "verdict": "avoid",
-      "score": 0.015,
-      "change_pct": 1.57,
-      "note": "Albany Innovative Materials filed an SEC Form 8-K on December 16, 2026, reporting a leadership update under Item 5.02. Executive and director changes are routine corporate governance events that typic"
-    },
-    {
-      "id": "alp-145818824",
-      "t": "2026-12-16T19:03:19Z",
-      "headline": "Stifel Maintains Hold Rating on Warby Parker, Lowers Price Target to $22",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/hans/news/post/1007777020",
-      "symbol": "WRBY",
-      "verdict": "avoid",
-      "score": 0.0127,
-      "change_pct": -3.72,
-      "note": "Stifel maintained a Hold rating on Warby Parker while lowering its price target to $22 on December 16, 2026, per Benzinga. A target price reduction with a neutral rating is a negative signal for near-"
-    },
-    {
-      "id": "alp-145818822",
-      "t": "2026-12-16T19:03:11Z",
-      "headline": "UBS Adjusts Price Target on Weatherford International to $102 From $106, Maintains Buy Rating",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/ubs-adjusts-price-target-on-weatherford-international-to-102-from-106-maintains-buy-rating-ce7850dcd880f420",
-      "symbol": "WFRD",
-      "verdict": "avoid",
-      "score": 0.0127,
-      "change_pct": 0.4,
-      "note": "UBS lowered its price target on Weatherford International to $102 from $106 while maintaining a Buy rating on December 16, 2026, via Benzinga. A price target cut signals reduced short-term expectation"
-    },
-    {
-      "id": "alp-145818821",
-      "t": "2026-12-16T19:03:09Z",
-      "headline": "Anthropic in Talks With Blackstone for $17 Billion Debt Deal",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/anthropic-in-talks-with-goldman-apollo-blackstone-on-17-billion-debt-deal-bloomberg-reports-ce7850dcda89f72d",
-      "symbol": "BX",
-      "verdict": "avoid",
-      "score": 0.0338,
-      "change_pct": -0.09,
-      "note": "Benzinga reported on December 16, 2026, that Blackstone is in talks for a $17 billion debt deal with Anthropic and that its sponsored REIT acquired a mall in Patna, India. Preliminary deal discussions"
-    },
-    {
-      "id": "alp-145818820",
-      "t": "2026-12-16T19:03:09Z",
-      "headline": "Scotiabank Upgrades Price Target for Public Service Enterprise Group",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://ch.marketscreener.com/boerse-nachrichten/public-service-enterprise-group-inc-scotiabank-gibt-eine-kauf-bewertung-ab-ce7850dcd98bf527",
-      "symbol": "PEG",
-      "verdict": "avoid",
-      "score": 0.0222,
-      "change_pct": 0.96,
-      "note": "Scotiabank raised its price target for Public Service Enterprise Group to $83 from $77 while maintaining a Buy rating on December 16, 2026, per Benzinga. Analyst price target increases on utility stoc"
-    },
-    {
-      "id": "alp-145818819",
-      "t": "2026-12-16T19:03:09Z",
-      "headline": "Blackstone-Sponsored Nexus Select Trust Expands India Real Estate Portfolio",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://htsyndication.com/vc-circle/article/blackstone-backed-nexus-to-buy-patna-mall-from-ambuja-neotia-group%2C-to-back-more-projects/107101877",
-      "symbol": "BX",
-      "verdict": "avoid",
-      "score": 0.0338,
-      "change_pct": -0.09,
-      "note": "Benzinga reported on December 16, 2026, that Blackstone is in talks for a $17 billion debt deal with Anthropic and that its sponsored REIT acquired a mall in Patna, India. Preliminary deal discussions"
-    },
-    {
-      "id": "alp-145818816",
-      "t": "2026-12-16T19:03:03Z",
-      "headline": "BofA Securities Maintains Hold Rating on Freshpet, Sets $72 Price Target",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/news/post/1007782913/bofa-securities-maintains-freshpet-frptus-with-hold-rating-announces-target",
-      "symbol": "FRPT",
-      "verdict": "avoid",
-      "score": 0.0127,
-      "change_pct": 1.99,
-      "note": "BofA Securities maintained its Hold rating on Freshpet with a $72 price target on December 16, 2026, reported by Benzinga. Rating reiterations with neutral stances provide no catalyst for price apprec"
-    },
-    {
-      "id": "alp-145818814",
-      "t": "2026-12-16T19:03:01Z",
-      "headline": "Cushman & Wakefield Appoints New Executive Vice Chairs for Capital Markets",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.businesswire.com/newsroom/industry/construction-property/commercial-real-estate",
-      "symbol": "CWK",
-      "verdict": "avoid",
-      "score": 0.0127,
-      "change_pct": 2.71,
-      "note": "Cushman & Wakefield hired two Executive Vice Chairs to lead regional capital markets practices on December 16, 2026, per Benzinga. New personnel additions in specialized practice groups represent stan"
-    },
-    {
-      "id": "alp-145818813",
-      "t": "2026-12-16T19:03:01Z",
-      "headline": "Customers Bank Provides Venture Debt Facility to SuperDial",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422624/0/en/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams.html",
-      "symbol": "CUBI",
-      "verdict": "avoid",
-      "score": 0.0127,
-      "change_pct": 1.73,
-      "note": "Customers Bank announced providing a venture debt facility for SuperDial's $38.5M funding round on December 16, 2026, according to Benzinga. Routine lending transactions in tech debt are standard core"
-    },
-    {
-      "id": "alp-145817498",
-      "t": "2026-12-16T19:03:01Z",
-      "headline": "WillScot Marks Over 20 Years of Partnership with Habitat for Humanity International",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://quantisnow.com/insight/willscot-and-habitat-for-humanity-celebrate-more-than-two-decades-6831150",
-      "symbol": "WSC",
-      "verdict": "avoid",
-      "score": 0.0021,
-      "change_pct": 0.76,
-      "note": "WillScot published a press release reported by Benzinga on December 16, 2026, highlighting two decades of partnership and $8 million in lifetime contributions to Habitat for Humanity. Philanthropic mi"
-    },
-    {
-      "id": "alp-145818810",
-      "t": "2026-12-16T19:03:00Z",
-      "headline": "Wells Fargo Adjusts Price Target for Cipher Digital",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/ja/news/post/1007782950/wells-fargo-maintains-cipher-digital-cifrus-with-buy-rating-cuts",
-      "symbol": "CIFR",
-      "verdict": "avoid",
-      "score": 0.0169,
-      "change_pct": 2.62,
-      "note": "Wells Fargo maintained its bullish rating on Cipher Digital but significantly cut the price target from $15 to $10 on December 16, 2026, via Benzinga. A 33% reduction in price target reflects diminish"
-    },
-    {
-      "id": "alp-145818808",
-      "t": "2026-12-16T19:03:00Z",
-      "headline": "SkyWest Launches New Premium CRJ450 Aircraft with United Airlines",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/uniteds-most-premium-regional-jet-takes-flight-this-month-302969689.html",
-      "symbol": "SKYW",
-      "verdict": "avoid",
-      "score": 0.0423,
-      "change_pct": -1.21,
-      "note": "SkyWest introduced a new premium CRJ450 aircraft type in partnership with United Airlines on December 16, 2026, as cited by Benzinga. The fleet update reflects standard contract fulfillment rather tha"
-    },
-    {
-      "id": "alp-145817496",
-      "t": "2026-12-16T19:03:00Z",
-      "headline": "Covista Foundation Funds $120,000 in Grants for Rural Nurse Well-Being",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422984/0/en/american-nurses-foundation-announces-eight-awardees-of-nurse-well-being-grants-to-advance-rural-nursing-workforce.html",
-      "symbol": "CVSA",
-      "verdict": "avoid",
-      "score": 0.018,
-      "change_pct": -0.04,
-      "note": "Covista Foundation funded $120,000 in grants for rural nurse well-being as reported by Benzinga on December 16, 2026. This small charitable grant is immaterial to the company's valuation and operating"
-    },
-    {
-      "id": "alp-145817495",
-      "t": "2026-12-16T19:03:00Z",
-      "headline": "Truist Securities Maintains Hold Rating on ONEOK",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/ja/news/post/1007809837",
-      "symbol": "OKE",
-      "verdict": "avoid",
-      "score": 0.0338,
-      "change_pct": -0.24,
-      "note": "Truist Securities reiterated a Hold rating on ONEOK with a $100 price target on December 16, 2026, per Benzinga. Routine rating reiterations contain no new information to drive short-term price moveme"
-    },
-    {
-      "id": "alp-145817494",
-      "t": "2026-12-16T19:02:59Z",
-      "headline": "QuantumCT Enters into $15M Purchase Agreement for a D-Wave Gate-Model Quantum Computer",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.barchart.com/press-releases/9307258/quantumct-enters-into-15m-purchase-agreement-for-a-d-wave-gate-model-quantum-computer",
-      "symbol": "QBTS",
-      "verdict": "buy",
-      "score": 0.184,
-      "change_pct": 0.97,
-      "note": "D-Wave Quantum announced a $15 million purchase agreement with QuantumCT for a 17-qubit gate-model quantum computer on December 16, 2026, via Benzinga. This marks the company's first commercial sale o"
     }
   ],
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 717.54,
-      "change_pct": 3.08,
+      "price": 716.53,
+      "change_pct": 2.93,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 665.22,
-      "change_pct": 4.1,
+      "price": 664.02,
+      "change_pct": 3.91,
       "held": false
     },
     {
       "symbol": "CRTO",
       "price": 26.5,
-      "change_pct": -0.02,
+      "change_pct": -0.04,
       "held": true
     },
     {
       "symbol": "MU",
-      "price": 837.39,
-      "change_pct": 4.54,
+      "price": 835.24,
+      "change_pct": 4.27,
       "held": true
     }
   ],
@@ -2082,90 +2093,19 @@
     },
     {
       "date": "2026-12-17",
-      "gemini_calls": 8,
-      "input_tokens": 18193,
-      "output_tokens": 8575,
-      "thought_tokens": 14873,
-      "gemini_usd": 0.07944,
+      "gemini_calls": 11,
+      "input_tokens": 27072,
+      "output_tokens": 14742,
+      "thought_tokens": 21937,
+      "gemini_usd": 0.123574,
       "by_purpose": {
-        "news_evaluation": 0.07944
+        "news_evaluation": 0.123574
       },
-      "runs": 19,
-      "actions_minutes": 4.15
+      "runs": 20,
+      "actions_minutes": 5.65
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T16:45:17Z",
-      "phase": "intraday",
-      "items_read": 62,
-      "stocks_assessed": 10,
-      "top": [
-        {
-          "symbol": "CRTO",
-          "action": "buy",
-          "score": 0.3237,
-          "reason": "AppLovin submitted a binding offer to acquire Criteo for $27.50 per share in cash, valuing the company at $1.5 billion on December 16, 2026 (source: Benzinga, event_id alp-145642848). Trading at $26.365, the cash acquisition offer provides a concrete catalyst ",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "SAN",
-          "action": "avoid",
-          "score": 0.1185,
-          "reason": "Banco Santander shareholders approved issuing up to 166.3 million new shares for the acquisition of Santander Brasil on December 16, 2026 (source: Benzinga, event_id alp-145641756). Equity issuance creates near-term share dilution risk for parent shareholders.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "JCI",
-          "action": "avoid",
-          "score": 0.0762,
-          "reason": "Evercore ISI upgraded Johnson Controls from In Line to Outperform with a $160 price target on December 16, 2026 (source: Benzinga, event_id alp-145642854). While positive, standard sell-side analyst upgrades without corporate earnings changes offer limited alp",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "UBS",
-          "action": "avoid",
-          "score": 0.055,
-          "reason": "AlphaValue/Baader Europe upgraded UBS Group AG from sell to buy on December 16, 2026 (source: Benzinga, event_id alp-145642832). Minor regional broker upgrades rarely generate sustained multi-day outperformance.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "SHEL",
-          "action": "avoid",
-          "score": 0.0476,
-          "reason": "Bank of America and Shell announced a fuel rewards partner program on December 16, 2026 (source: Benzinga, event_id alp-145641753). Marketing partnerships of this scale are immaterial to Shell's global earnings.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "HSBC",
-          "action": "avoid",
-          "score": 0.0476,
-          "reason": "HSBC filed notice detailing ongoing routine share repurchase activity on December 16, 2026 (source: Benzinga, event_id alp-145641755). Routine execution of pre-announced buyback programs is already priced into shares.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "ABG",
-          "action": "avoid",
-          "score": 0.0338,
-          "reason": "The news reported on December 16, 2026 via Benzinga (event_id alp-145642849) concerns broker ABG Sundal Collier upgrading HMS Networks, which represents ticker confusion with Asbury Automotive Group. It provides no fundamental catalyst for ABG US.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "ATO",
-          "action": "avoid",
-          "score": 0.0338,
-          "reason": "The news on December 16, 2026 from Benzinga (event_id alp-145641768) reports a data center contract extension for French IT company Atos, not Atmos Energy. The event is irrelevant to Atmos Energy stock.",
-          "source": "benzinga"
-        }
-      ],
-      "rejected": [],
-      "bought": [
-        "CRTO"
-      ],
-      "quiet_reason": null,
-      "market_note": "Evaluating news events for candidate stocks. CRTO has a definitive binding acquisition offer from AppLovin at $27.50 per share in cash, providing a strong catalyst and upside potential.",
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T18:20:32Z",
       "phase": "intraday",
@@ -2900,6 +2840,75 @@
       "bought": [],
       "quiet_reason": "Read 4 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: CLBT at 0.09 \u2014 Cellebrite announced the expansion of its agentic AI platform Genesis to on-premises deployments via a PR Newswire press release on December 17, 2026. While extending agentic AI to offline law enforcement and defense cli",
       "market_note": "Evaluating candidate stock CLBT following a product release announcement.",
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T19:18:29Z",
+      "phase": "intraday",
+      "items_read": 157,
+      "stocks_assessed": 41,
+      "top": [
+        {
+          "symbol": "KMX",
+          "action": "avoid",
+          "score": 0.2063,
+          "reason": "CarMax reported Q3 fiscal 2027 financial results beating expectations and restarting share buybacks on December 17, 2026, per Benzinga. However, the stock has already surged 13.9% today, meaning the positive catalyst is fully priced in for a 1-3 day horizon.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "FLY",
+          "action": "avoid",
+          "score": 0.1269,
+          "reason": "Morgan Stanley cut its price target on Firefly Aerospace to $26 from $37 while keeping an Equalweight rating on December 17, 2026. A substantial reduction in target price is a negative headwind rather than a buy catalyst.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "TVTX",
+          "action": "avoid",
+          "score": 0.1142,
+          "reason": "Travere Therapeutics and partner CSL Vifor received Swissmedic approval for FILSPARI in IgA Nephropathy on December 17, 2026. While positive regulatory news, the Swiss market is relatively small compared to US/EU markets, limiting short-term revenue impact and",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "TMUS",
+          "action": "avoid",
+          "score": 0.1111,
+          "reason": "Morgan Stanley reduced its price target for T-Mobile US to $180 from $196 on December 17, 2026. Lowering price targets typically creates mild selling pressure rather than upward momentum.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "CRC",
+          "action": "avoid",
+          "score": 0.0888,
+          "reason": "UBS adjusted its price target for California Resources down to $56 from $61 while maintaining a Buy rating on December 17, 2026. A target price cut represents a neutral-to-negative catalyst in the short term.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "T",
+          "action": "avoid",
+          "score": 0.0793,
+          "reason": "AT&T reached a $59 million settlement with 43 US states regarding historic data breaches from 2019 and 2024, reported by Benzinga on December 17, 2026. This cash outlay is a slight negative legal resolution and does not present a buy catalyst.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "MGM",
+          "action": "avoid",
+          "score": 0.0793,
+          "reason": "Wells Fargo trimmed its price target on MGM Resorts to $27 from $28 on December 17, 2026. The price target reduction is a negative incremental signpost.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "RLAY",
+          "action": "avoid",
+          "score": 0.0762,
+          "reason": "Elevar Therapeutics announced U.S. commercial availability of LYRFIGTU licensed from Relay Therapeutics on December 17, 2026 via Benzinga. While commercial launch is positive, royalty terms remain unquantified and shares already gained 4.8% on the session.",
+          "source": "benzinga"
+        }
+      ],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 157 items and assessed 41 stocks. None cleared the bar (score \u2265 0.30). Closest: KMX at 0.21 \u2014 CarMax reported Q3 fiscal 2027 financial results beating expectations and restarting share buybacks on December 17, 2026, per Benzinga. However, the stock has already surged 13.9% today, meaning the positive catalyst is ",
+      "market_note": " Evaluated 11 candidate stock events. No high-conviction long opportunities identified as events consist of routine analyst notes on third-party companies, minor route/product announcements, price target reductions, routine 8-K filings, and minor regional regulatory approvals.",
       "risk_actions": []
     }
   ],
