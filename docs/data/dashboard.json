@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:11:27Z",
+  "generated_at": "2026-12-17T22:32:17Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -526,6 +526,13 @@
       "cash": 94815.3,
       "spy": 719.07,
       "phase": "after"
+    },
+    {
+      "t": "2026-12-17T22:32:17Z",
+      "equity": 99685.78,
+      "cash": 94815.3,
+      "spy": 719.07,
+      "phase": "after"
     }
   ],
   "spy_series": [
@@ -703,6 +710,10 @@
     },
     {
       "t": "2026-12-17T21:11:26Z",
+      "spy": 719.07
+    },
+    {
+      "t": "2026-12-17T22:32:17Z",
       "spy": 719.07
     }
   ],
@@ -1099,13 +1110,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-16T23:25:36Z",
-        "phase": "after",
-        "seconds": 3.0,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-17T01:32:03Z",
         "phase": "after",
         "seconds": 1.5,
@@ -1272,6 +1276,13 @@
         "seconds": 2.8,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T22:32:17Z",
+        "phase": "after",
+        "seconds": 2.2,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1355,7 +1366,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T21:11:25Z",
+    "inbox_checked_at": "2026-12-17T22:32:16Z",
     "ignored_emails": 88
   },
   "quote": {
@@ -2094,8 +2105,8 @@
     },
     {
       "symbol": "QQQ",
-      "price": 667.55,
-      "change_pct": 4.46,
+      "price": 663.52,
+      "change_pct": 3.83,
       "held": false
     },
     {
@@ -2137,23 +2148,11 @@
       "by_purpose": {
         "news_evaluation": 0.123574
       },
-      "runs": 23,
-      "actions_minutes": 6.28
+      "runs": 24,
+      "actions_minutes": 6.32
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T20:35:19Z",
-      "phase": "close",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": null,
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T21:37:50Z",
       "phase": "after",
@@ -2801,6 +2800,18 @@
     },
     {
       "t": "2026-12-17T21:11:27Z",
+      "phase": "after",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T22:32:17Z",
       "phase": "after",
       "items_read": 0,
       "stocks_assessed": 0,
