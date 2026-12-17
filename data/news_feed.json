@@ -1,5 +1,17 @@
 [
   {
+    "id": "prn-afe67f32ebca5726",
+    "t": "2026-12-17T18:16:00Z",
+    "headline": "Cellebrite \u00e9tend la port\u00e9e de sa plateforme d'IA agentique avec Genesis On-Premises",
+    "source": "PR Newswire (company press release)",
+    "url": "https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html",
+    "symbol": "CLBT",
+    "verdict": "avoid",
+    "score": 0.0866,
+    "change_pct": 2.59,
+    "note": "Cellebrite announced the expansion of its agentic AI platform Genesis to on-premises deployments via a PR Newswire press release on December 17, 2026. While extending agentic AI to offline law enforce"
+  },
+  {
     "id": "alp-146736001",
     "t": "2026-12-17T18:02:25Z",
     "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
@@ -1426,17 +1438,5 @@
     "score": 0.0143,
     "change_pct": -0.33,
     "note": "Jefferies raised its price target on Bristol-Myers Squibb to $80 from $77, reported by Benzinga on Dec 16, 2026. The minor rating target change is offset by broader concerns around recent clinical tri"
-  },
-  {
-    "id": "alp-145611674",
-    "t": "2026-12-16T16:02:13Z",
-    "headline": "Meta Introduces Scroll Break Reminders and Algorithm Controls for Teens in the US",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.marketscreener.com/news/meta-introduces-scroll-break-reminders-algorithm-controls-in-us-for-teens-using-instagram-facebook-ce7850dcd88cf52d",
-    "symbol": "META",
-    "verdict": "avoid",
-    "score": 0.0143,
-    "change_pct": 1.31,
-    "note": "Meta introduced safety features including scroll break reminders on Instagram and Facebook on Dec 16, 2026, per Benzinga. Safety enhancements are compliance-focused and offer no near-term earnings cat"
   }
 ]

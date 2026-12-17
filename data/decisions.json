@@ -1164,5 +1164,25 @@
     "quiet_reason": "Read 12 items and assessed 5 stocks. None cleared the bar (score \u2265 0.30). Closest: CFR at 0.07 \u2014 Benzinga reported on Dec 17, 2026 (alp-146735999) that Swiss watch export data for November showed growth in Richemont's high-end segment. Monthly macroeconomic export data provides weak short-term catalyst power as luxu",
     "market_note": null,
     "risk_actions": []
+  },
+  {
+    "t": "2026-12-17T18:32:08Z",
+    "phase": "intraday",
+    "items_read": 4,
+    "stocks_assessed": 1,
+    "top": [
+      {
+        "symbol": "CLBT",
+        "action": "avoid",
+        "score": 0.0866,
+        "reason": "Cellebrite announced the expansion of its agentic AI platform Genesis to on-premises deployments via a PR Newswire press release on December 17, 2026. While extending agentic AI to offline law enforcement and defense clients broadens market reach, standard pro",
+        "source": "prnewswire"
+      }
+    ],
+    "rejected": [],
+    "bought": [],
+    "quiet_reason": "Read 4 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: CLBT at 0.09 \u2014 Cellebrite announced the expansion of its agentic AI platform Genesis to on-premises deployments via a PR Newswire press release on December 17, 2026. While extending agentic AI to offline law enforcement and defense cli",
+    "market_note": "Evaluating candidate stock CLBT following a product release announcement.",
+    "risk_actions": []
   }
 ]
