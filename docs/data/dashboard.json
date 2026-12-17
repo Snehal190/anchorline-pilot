@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:43:33Z",
+  "generated_at": "2026-12-17T14:01:42Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99454.41,
+    "equity": 99332.75,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.5455899999999958,
-    "pnl": -545.5899999999965,
-    "positions_value": 12299.940000000002,
-    "cash_pct": 87.63258461841963,
+    "return_pct": -0.667249999999997,
+    "pnl": -667.25,
+    "positions_value": 12178.279999999999,
+    "cash_pct": 87.73991458003529,
     "status": "ACTIVE"
   },
   "stats": {
@@ -417,6 +417,13 @@
       "cash": 87154.47,
       "spy": 696.18,
       "phase": "premarket"
+    },
+    {
+      "t": "2026-12-17T14:01:41Z",
+      "equity": 99332.75,
+      "cash": 87154.47,
+      "spy": 696.18,
+      "phase": "premarket"
     }
   ],
   "spy_series": [
@@ -543,6 +550,10 @@
     {
       "t": "2026-12-17T12:43:32Z",
       "spy": 696.18
+    },
+    {
+      "t": "2026-12-17T14:01:41Z",
+      "spy": 696.18
     }
   ],
   "positions": [
@@ -550,21 +561,21 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.64,
-      "market_value": 4901.76,
-      "unrealized_pl": 49.68,
-      "unrealized_pct": 1.024,
-      "weight_pct": 4.928650222750304
+      "price": 26.42,
+      "market_value": 4861.28,
+      "unrealized_pl": 9.2,
+      "unrealized_pct": 0.19,
+      "weight_pct": 4.893934779818338
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 822.02,
-      "market_value": 7398.18,
-      "unrealized_pl": 232.640001,
-      "unrealized_pct": 3.247,
-      "weight_pct": 7.438765158830061
+      "price": 813.0746,
+      "market_value": 7317.6714,
+      "unrealized_pl": 152.131401,
+      "unrealized_pct": 2.1229999999999998,
+      "weight_pct": 7.366826550155915
     }
   ],
   "trades": [
@@ -739,9 +750,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 822.02,
-      "unrealized_pl": 232.640001,
-      "unrealized_pct": 3.247
+      "current_price": 812.39,
+      "unrealized_pl": 145.970001,
+      "unrealized_pct": 2.037
     },
     {
       "id": "T1216-CRTO-39500",
@@ -782,9 +793,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.64,
-      "unrealized_pl": 49.68,
-      "unrealized_pct": 1.024
+      "current_price": 26.42,
+      "unrealized_pl": 9.2,
+      "unrealized_pct": 0.19
     }
   ],
   "sources": [
@@ -926,13 +937,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-16T15:02:27Z",
-        "phase": "open",
-        "seconds": 25.3,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-16T15:07:53Z",
         "phase": "open",
@@ -1100,6 +1104,13 @@
         "seconds": 2.0,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T14:01:42Z",
+        "phase": "premarket",
+        "seconds": 17.9,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1151,6 +1162,13 @@
         "ok": true,
         "channel": "gmail",
         "detail": "<179743333187.60211.17716739305020995604@anchorline.pilot>"
+      },
+      {
+        "t": "2026-12-17T14:01:41Z",
+        "subject": "Anchorline pilot \u00b7 Thu 17 Dec \u00b7 1 bought, 2 sold \u00b7 portfolio -0.66%",
+        "ok": true,
+        "channel": "gmail",
+        "detail": "<179751610010.2177.7548569641143018543@anchorline.pilot>"
       }
     ],
     "errors": [
@@ -1176,8 +1194,8 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T12:43:31Z",
-    "ignored_emails": 86
+    "inbox_checked_at": "2026-12-17T14:01:25Z",
+    "ignored_emails": 87
   },
   "quote": {
     "text": "The individual investor should act consistently as an investor and not as a speculator.",
@@ -1186,16 +1204,232 @@
   },
   "news_feed": [
     {
-      "id": "alp-145856011",
-      "t": "2026-12-16T19:31:29Z",
-      "headline": "Jefferies Maintains Buy Rating on MercadoLibre",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/news/post/1007761434/jefferies-maintains-mercadolibre-melius-with-buy-rating",
-      "symbol": "MELI",
+      "id": "sec-7b3dff778fe1b83c",
+      "t": "2026-12-17T14:00:40Z",
+      "headline": "HUDSON TECHNOLOGIES INC /NY filed an 8-K: Item 1.01 (Entry into a material agreement); Item 1.02 (Termination of a material agreement); Item 2.03 (other); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/925528/000110465926138118/0001104659-26-138118-index.htm",
+      "symbol": "HDSN",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
+    },
+    {
+      "id": "sec-bc0ed869cb346163",
+      "t": "2026-12-17T14:00:32Z",
+      "headline": "Future Vision II Acquisition Corp. filed an 8-K: Item 3.01 (Delisting notice); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/2010653/000182912626013531/0001829126-26-013531-index.htm",
+      "symbol": "FVNNR",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-139957b1627c7b82",
+      "t": "2026-12-17T14:00:14Z",
+      "headline": "MAMMOTH ENERGY SERVICES, INC. filed an 8-K: Item 5.02 (Director/officer change)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1679268/000162828026079978/0001628280-26-079978-index.htm",
+      "symbol": "TUSK",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "prn-2a54db7f0d1445b0",
+      "t": "2026-12-17T14:00:00Z",
+      "headline": "SR BANCORP, INC. ANNOUNCES PAYMENT OF QUARTERLY CASH DIVIDEND OF $0.06 PER SHARE",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/sr-bancorp-inc-announces-payment-of-quarterly-cash-dividend-of-0-06-per-share-302970130.html",
+      "symbol": "SRBK",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "prn-1e3ebb1c78ff7428",
+      "t": "2026-12-17T14:00:00Z",
+      "headline": "SuperCom Wins 5th Electronic Monitoring Contract in Alabama to Support New County Program",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/supercom-wins-5th-electronic-monitoring-contract-in-alabama-to-support-new-county-program-302970829.html",
+      "symbol": "SPCB",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "prn-cca116357c72c223",
+      "t": "2026-12-17T14:00:00Z",
+      "headline": "RTX's Raytheon awarded $1.9 billion contract to produce truck-mounted Patriot interceptor configuration for Germany",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/rtxs-raytheon-awarded-1-9-billion-contract-to-produce-truck-mounted-patriot-interceptor-configuration-for-germany-302970792.html",
+      "symbol": "RTX",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "prn-ceec737261f2fbdb",
+      "t": "2026-12-17T14:00:00Z",
+      "headline": "Velo3D to Support Parallax's Development of Gas Turbine Technology for AI Infrastructure",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/velo3d-to-support-parallaxs-development-of-gas-turbine-technology-for-ai-infrastructure-302970127.html",
+      "symbol": "VELO",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "prn-5121fc36104ac639",
+      "t": "2026-12-17T14:00:00Z",
+      "headline": "Encompass Health and Memorial Health announce plans to build a 60-bed inpatient rehabilitation hospital in Springfield, Illinois",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/encompass-health-and-memorial-health-announce-plans-to-build-a-60-bed-inpatient-rehabilitation-hospital-in-springfield-illinois-302970823.html",
+      "symbol": "EHC",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "prn-4d0ef0b711f1a055",
+      "t": "2026-12-17T14:00:00Z",
+      "headline": "Webull Expands Partnership With X, Bringing Real-Time Market Conversation Into Trading Platform",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/webull-expands-partnership-with-x-bringing-real-time-market-conversation-into-trading-platform-302970778.html",
+      "symbol": "BULL",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-cd6a84a91b485a6d",
+      "t": "2026-12-17T13:57:36Z",
+      "headline": "INNOVATIVE SOLUTIONS & SUPPORT INC filed an 8-K: Item 2.02 (Results of operations); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/836690/000110465926138117/0001104659-26-138117-index.htm",
+      "symbol": "IA",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-164841a2f1376407",
+      "t": "2026-12-17T13:54:19Z",
+      "headline": "AYTU BIOPHARMA, INC filed an 8-K: Item 1.02 (Termination of a material agreement); Item 2.01 (Completed acquisition or disposal); Item 3.01 (Delisting notice); Item 3.03 (other); Item 5.01 (other); Item 5.02 (Director/of",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926040098/0001437749-26-040098-index.htm",
+      "symbol": "AYTU",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-21c5c8b2a2a9669c",
+      "t": "2026-12-17T13:53:50Z",
+      "headline": "Pathfinder Bancorp, Inc. filed an 8-K: Item 5.02 (Director/officer change)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1609065/000119312526500431/0001193125-26-500431-index.htm",
+      "symbol": "PBHC",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-6ac76a86d754f82f",
+      "t": "2026-12-17T13:49:31Z",
+      "headline": "IN8BIO, INC. filed an 8-K: Item 8.01 (Other events)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1740279/000119312526500423/0001193125-26-500423-index.htm",
+      "symbol": "INAB",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-8c5a839d07061b9b",
+      "t": "2026-12-17T13:36:39Z",
+      "headline": "Alcoa Corp filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410/0001193125-26-500410-index.htm",
+      "symbol": "AA",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-15f7616314be8ce2",
+      "t": "2026-12-17T13:35:13Z",
+      "headline": "SS Innovations International, Inc. filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026130302/0001213900-26-130302-index.htm",
+      "symbol": "SSII",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-e3b7662ae319b9cd",
+      "t": "2026-12-17T13:33:06Z",
+      "headline": "CytoDyn Inc. filed an 8-K: Item 5.02 (Director/officer change); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1175680/000117568026000047/0001175680-26-000047-index.htm",
+      "symbol": "CYDY",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-58ca385ad676fbd9",
+      "t": "2026-12-17T13:32:56Z",
+      "headline": "BioCardia, Inc. filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/925741/000143774926040096/0001437749-26-040096-index.htm",
+      "symbol": "BCDA",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-d83cbd8cd6d97c64",
+      "t": "2026-12-17T13:32:50Z",
+      "headline": "Optimum Communications, Inc. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 1.03 (Bankruptcy); Item 2.04 (other); Item 5.02 (Director/officer change); Item 7.01 (Regulation FD disclosure); Item 8.01 (Oth",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm",
+      "symbol": "OPTU",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-146384503",
+      "t": "2026-12-17T13:01:57Z",
+      "headline": "Wells Fargo Downgrades Micron Technology to Equalweight",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-micron-technology-to-equalweight-from-overweight-ce7850dcd08cf725",
+      "symbol": "MU",
+      "verdict": "sell_if_held",
+      "score": 0.1513,
+      "change_pct": null,
+      "note": "Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, thi"
     },
     {
       "id": "sec-afddbbd202a125b9",
@@ -1210,54 +1444,6 @@
       "note": "Albany Innovative Materials filed an SEC Form 8-K on December 16, 2026, reporting a leadership update under Item 5.02. Executive and director changes are routine corporate governance events that typic"
     },
     {
-      "id": "prn-587f1bad00a84e7e",
-      "t": "2026-12-16T19:14:00Z",
-      "headline": "Medline's Mpower\u2122 demonstrates measurable impact across healthcare supply chains",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/medlines-mpower-demonstrates-measurable-impact-across-healthcare-supply-chains-302969743.html",
-      "symbol": "MLDN",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-ba0bf88c5ac9cf6d",
-      "t": "2026-12-16T19:06:59Z",
-      "headline": "FIRST FINANCIAL CORP /IN/ filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/714562/000071456226000074/0000714562-26-000074-index.htm",
-      "symbol": "THFF",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145818826",
-      "t": "2026-12-16T19:03:39Z",
-      "headline": "Archer Aviation Partners with UAE's GANS to Test ZEE AI Platform",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/archer-aviation-teams-up-with-uae-s-gans-to-test-zee-ai-platform-ce7850dcd888f123",
-      "symbol": "ACHR",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145818825",
-      "t": "2026-12-16T19:03:28Z",
-      "headline": "Teradyne Insider Executes Share Sale",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/teradyne-insider-sold-shares-worth-894-520-according-to-a-recent-sec-filing-ce7850dcda8df522",
-      "symbol": "TER",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
       "id": "alp-145818824",
       "t": "2026-12-16T19:03:19Z",
       "headline": "Stifel Maintains Hold Rating on Warby Parker, Lowers Price Target to $22",
@@ -1268,18 +1454,6 @@
       "score": 0.0127,
       "change_pct": -3.72,
       "note": "Stifel maintained a Hold rating on Warby Parker while lowering its price target to $22 on December 16, 2026, per Benzinga. A target price reduction with a neutral rating is a negative signal for near-"
-    },
-    {
-      "id": "alp-145818823",
-      "t": "2026-12-16T19:03:14Z",
-      "headline": "AtriCure to Participate in the J.P. Morgan 45th Annual Healthcare Conference",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://ceo.ca/newsroom?id=156bd0753671",
-      "symbol": "ATRC",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
     },
     {
       "id": "alp-145818822",
@@ -1330,18 +1504,6 @@
       "note": "Benzinga reported on December 16, 2026, that Blackstone is in talks for a $17 billion debt deal with Anthropic and that its sponsored REIT acquired a mall in Patna, India. Preliminary deal discussions"
     },
     {
-      "id": "alp-145818818",
-      "t": "2026-12-16T19:03:08Z",
-      "headline": "McKesson Insider Executes Share Sale",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://de.marketscreener.com/boerse-nachrichten/mckesson-insider-verkaufte-laut-aktueller-sec-einreichung-aktien-im-wert-von-1-240-605-usd-ce7850dcdd8af422",
-      "symbol": "MCK",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
       "id": "alp-145818816",
       "t": "2026-12-16T19:03:03Z",
       "headline": "BofA Securities Maintains Hold Rating on Freshpet, Sets $72 Price Target",
@@ -1352,18 +1514,6 @@
       "score": 0.0127,
       "change_pct": 1.99,
       "note": "BofA Securities maintained its Hold rating on Freshpet with a $72 price target on December 16, 2026, reported by Benzinga. Rating reiterations with neutral stances provide no catalyst for price apprec"
-    },
-    {
-      "id": "alp-145818817",
-      "t": "2026-12-16T19:03:03Z",
-      "headline": "WisdomTree Integrates Tokenized Money Market Fund with Privy and Tempo",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.businesswire.com/newsroom/industry/professional-services/cryptocurrency",
-      "symbol": "WT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
     },
     {
       "id": "alp-145818814",
@@ -1448,18 +1598,6 @@
       "score": 0.0338,
       "change_pct": -0.24,
       "note": "Truist Securities reiterated a Hold rating on ONEOK with a $100 price target on December 16, 2026, per Benzinga. Routine rating reiterations contain no new information to drive short-term price moveme"
-    },
-    {
-      "id": "alp-145817497",
-      "t": "2026-12-16T19:03:00Z",
-      "headline": "NETSCOUT Named a Technology Leader in QKS Group SPARK Matrix\u2122 for Network Detection and Response",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/netscout-positioned-as-a-leader-and-emerging-innovator-in-the-spark-matrix-network-detection-and-response-2026-by-qks-group-302969303.html",
-      "symbol": "NTCT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
     },
     {
       "id": "alp-145817494",
@@ -1570,54 +1708,6 @@
       "note": "10x Genomics announced collaborations with UC San Diego to advance cancer diagnostic research using single-cell technologies on December 16, 2026, according to Benzinga. While academic research partne"
     },
     {
-      "id": "alp-145817487",
-      "t": "2026-12-16T19:02:57Z",
-      "headline": "Republic Business Credit Expands Team with Seven New Hires",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/republic-business-credit-welcomes-seven-team-members-as-it-closes-out-15th-anniversary-year-302968845.html",
-      "symbol": "RNST",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145817484",
-      "t": "2026-12-16T19:02:56Z",
-      "headline": "American Airlines Increases Frequent Flyer Status Requirements",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/american-airlines-raises-frequent-flyer-status-requirements-ce7850dcd88eff2d",
-      "symbol": "AAL",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145817483",
-      "t": "2026-12-16T19:02:55Z",
-      "headline": "Planet Fitness Announces Opening of Its 3,000th Club",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/planet-fitness-announces-opening-of-its-3-000th-club-in-rock-hill-south-carolina-ce7850dcdb8df222",
-      "symbol": "PLNT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "sec-a7c5f6536dc40b19",
-      "t": "2026-12-16T19:02:55Z",
-      "headline": "THOR INDUSTRIES INC filed an 8-K: Item 5.07 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/730263/000073026326000042/0000730263-26-000042-index.htm",
-      "symbol": "THO",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
       "id": "alp-145817482",
       "t": "2026-12-16T19:02:53Z",
       "headline": "Construction Partners, Inc. Partners with Wyre AI for Preconstruction Technology",
@@ -1678,54 +1768,6 @@
       "note": "Mizuho Securities lowered MongoDB's price target to $400 from $460 while maintaining a Buy rating on December 16, 2026, per Benzinga. Target price reductions generally exert mild downward sentiment on"
     },
     {
-      "id": "alp-145817477",
-      "t": "2026-12-16T19:02:49Z",
-      "headline": "Citigroup Adjusts SLB Price Target to $60",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/citigroup-adjusts-slb-price-target-to-60-from-62-ce7850dcda8af626",
-      "symbol": "SLB",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145817476",
-      "t": "2026-12-16T19:02:45Z",
-      "headline": "Park Hyatt Riviera Maya Opens as Brand's First All-Inclusive Resort",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.caribbeannewsdigital.com/prnewswire?rkey=20261216ES21864&filter=10706",
-      "symbol": "H",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145817475",
-      "t": "2026-12-16T19:02:45Z",
-      "headline": "Barclays Adjusts Price Target on Zebra Technologies to $424 From $432",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/barclays-adjusts-price-target-on-zebra-technologies-to-424-from-432-ce7850dcda8af426",
-      "symbol": "ZBRA",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145817474",
-      "t": "2026-12-16T19:02:45Z",
-      "headline": "Cleveland-Cliffs CFO Purchases Shares",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/hans/news/post/1007795025/cleveland-cliffs-insider-bought-shares-worth-510875-according-to-a",
-      "symbol": "CLF",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
       "id": "alp-145817472",
       "t": "2026-12-16T19:02:43Z",
       "headline": "BNP Paribas Initiates Coverage on Est\u00e9e Lauder With Outperform Rating",
@@ -1736,30 +1778,6 @@
       "score": 0.0338,
       "change_pct": -0.06,
       "note": "BNP Paribas initiated coverage on Estee Lauder on December 16, 2026, with an Outperform rating and $145 price target per Benzinga. Broker coverage initiations without new earnings catalysts generally "
-    },
-    {
-      "id": "alp-145817473",
-      "t": "2026-12-16T19:02:43Z",
-      "headline": "Axsome Therapeutics Commercial Chief Resigns",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.finanznachrichten.de/nachrichten-branche/pharma.htm",
-      "symbol": "AXSM",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-145817471",
-      "t": "2026-12-16T19:02:42Z",
-      "headline": "DoubleVerify Launches Podcast Brand Suitability Controls with The Trade Desk",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422619/0/en/dv-ushers-in-greater-cross-platform-brand-suitability-precision-and-control-across-podcasts-on-adswizz-audacy-and-spotify.html",
-      "symbol": "TTD",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
     },
     {
       "id": "alp-145817464",
@@ -1915,8 +1933,8 @@
     },
     {
       "symbol": "QQQ",
-      "price": 640.0,
-      "change_pct": 0.15,
+      "price": 648.9,
+      "change_pct": 1.55,
       "held": false
     },
     {
@@ -1927,8 +1945,8 @@
     },
     {
       "symbol": "MU",
-      "price": 801.03,
-      "change_pct": 0.0,
+      "price": 812.0,
+      "change_pct": 1.37,
       "held": true
     }
   ],
@@ -1956,32 +1974,19 @@
     },
     {
       "date": "2026-12-17",
-      "gemini_calls": 0,
-      "input_tokens": 0,
-      "output_tokens": 0,
-      "thought_tokens": 0,
-      "gemini_usd": 0.0,
-      "by_purpose": {},
-      "runs": 10,
-      "actions_minutes": 0.32
+      "gemini_calls": 1,
+      "input_tokens": 1210,
+      "output_tokens": 190,
+      "thought_tokens": 1248,
+      "gemini_usd": 0.004919,
+      "by_purpose": {
+        "news_evaluation": 0.004919
+      },
+      "runs": 11,
+      "actions_minutes": 0.62
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T14:32:20Z",
-      "phase": "open",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [
-        "NGVT",
-        "HRMY"
-      ],
-      "quiet_reason": "No new company news or filings arrived since the last check.",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T14:35:23Z",
       "phase": "open",
@@ -2698,6 +2703,26 @@
       "bought": [],
       "quiet_reason": null,
       "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T14:01:42Z",
+      "phase": "premarket",
+      "items_read": 612,
+      "stocks_assessed": 1,
+      "top": [
+        {
+          "symbol": "MU",
+          "action": "sell_if_held",
+          "score": 0.1513,
+          "reason": "Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, this negative analyst rating change creates sell-side headwind ",
+          "source": "benzinga"
+        }
+      ],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 612 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: MU at 0.15 \u2014 Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, this negative analyst r",
+      "market_note": "Evaluating analyst downgrade on held stock Micron Technology (MU).",
       "risk_actions": []
     }
   ],
