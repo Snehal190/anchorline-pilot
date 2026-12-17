@@ -1,5 +1,65 @@
 [
   {
+    "id": "alp-146692808",
+    "t": "2026-12-17T17:32:17Z",
+    "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.marketscreener.com/news/compass-pathways-plans-to-donate-comp360-to-va-for-veterans-if-fda-approved-ce7850ddd98ff220",
+    "symbol": "CMPS",
+    "verdict": "avoid",
+    "score": 0.0508,
+    "change_pct": 11.41,
+    "note": "COMPASS Pathways announced on December 17, 2026 via Benzinga a plan to donate its COMP360 psilocybin therapy to the VA contingent upon future FDA approval. While driving a sharp initial price pop, the"
+  },
+  {
+    "id": "alp-146692807",
+    "t": "2026-12-17T17:32:08Z",
+    "headline": "Aon Advises Enlight on Acquisition of EEF",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612170600PRIMZONEFULLFEED9897889",
+    "symbol": "AON",
+    "verdict": "avoid",
+    "score": 0.0254,
+    "change_pct": 0.08,
+    "note": "Aon announced via Benzinga on December 17, 2026 that it acted as advisor to Enlight on a 370 million euro acquisition. Serving as an M&A advisor is routine business for a large broker and provides neg"
+  },
+  {
+    "id": "alp-146691370",
+    "t": "2026-12-17T17:31:53Z",
+    "headline": "Brightstar Lottery Extends Contract with WestLotto to Upgrade Central System",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
+    "symbol": "BRSL",
+    "verdict": "avoid",
+    "score": 0.0635,
+    "change_pct": 2.98,
+    "note": "Brightstar Lottery announced a contract extension with WestLotto to upgrade its central lottery system in Germany via Benzinga on December 17, 2026. Contract renewals are routine business activities, "
+  },
+  {
+    "id": "alp-146691366",
+    "t": "2026-12-17T17:31:52Z",
+    "headline": "Arqit Quantum Inc. Announces Fiscal Year 2026 Financial Results",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423474/0/en/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026.html",
+    "symbol": "ARQQ",
+    "verdict": "avoid",
+    "score": 0.0677,
+    "change_pct": 6.51,
+    "note": "Arqit Quantum reported FY2026 financial results via Benzinga on December 17, 2026, showing revenue growth to $990,000 from $530,000. Despite percentage growth, absolute annual revenue remains under $1"
+  },
+  {
+    "id": "prn-464f3629cfe1ac41",
+    "t": "2026-12-17T17:18:00Z",
+    "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
+    "source": "PR Newswire (company press release)",
+    "url": "https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html",
+    "symbol": "CNC",
+    "verdict": "avoid",
+    "score": 0.0192,
+    "change_pct": 3.42,
+    "note": "Centene subsidiary Carolina Complete Health announced a community partnership with the Diaper Bank of North Carolina via PR Newswire on December 17, 2026. This local philanthropic initiative has no im"
+  },
+  {
     "id": "prn-5a35adac643602d9",
     "t": "2026-12-17T17:00:00Z",
     "headline": "Kyndryl accelerates agentic AI innovation with the Autonomous Enterprise",
@@ -1378,65 +1438,5 @@
     "score": 0.0383,
     "change_pct": 0.14,
     "note": "U.S. Bank was named the inaugural winner of Quantum Metric's AI Enterprise Innovation Award on December 16, 2026, according to Benzinga. This recognition highlights digital customer experience integra"
-  },
-  {
-    "id": "alp-145610641",
-    "t": "2026-12-16T16:01:58Z",
-    "headline": "ScribeUp Data Indicates Netflix Maintains Lowest Subscriber Churn Rate Among Major Streamers",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.morningstar.com/news/accesswire/1554293msn/scribeup-finds-more-than-1-in-3-streaming-subscribers-dropped-a-service-in-2026-netflix-had-the-lowest-drop-rate",
-    "symbol": "NFLX",
-    "verdict": "avoid",
-    "score": 0.067,
-    "change_pct": 0.83,
-    "note": "A report by ScribeUp reported on December 16, 2026 via Benzinga shows Netflix maintained the lowest subscriber churn rate among major streamers in 2026. While confirming strong subscriber retention, t"
-  },
-  {
-    "id": "alp-145610637",
-    "t": "2026-12-16T16:01:53Z",
-    "headline": "UniFirst Corporation Limits Financial Disclosure Ahead of Cintas Acquisition",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.quantisnow.com/insight/unifirst-corporation-plans-to-announce-first-quarter-results-on-january-6830857",
-    "symbol": "CTAS",
-    "verdict": "avoid",
-    "score": 0.0383,
-    "change_pct": -0.51,
-    "note": "UniFirst announced it will limit Q1 disclosures due to its pending acquisition by Cintas, as reported by Benzinga on Dec 16, 2026. This is a procedural update regarding a previously announced merger a"
-  },
-  {
-    "id": "alp-145610636",
-    "t": "2026-12-16T16:01:52Z",
-    "headline": "Like Air\u00ae Expands Drizzled Rice Cakes Variety Pack to Additional Costco Regions",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.prnewswire.com/news-releases/like-air-gears-up-for-januarys-better-for-you-season-with-light-flavorful-snacks-302969455.html",
-    "symbol": "COST",
-    "verdict": "avoid",
-    "score": 0.0203,
-    "change_pct": 0.04,
-    "note": "Like Air announced on December 16, 2026 via Benzinga that it is expanding distribution of its rice cakes variety pack to additional Costco regions. This vendor product expansion is negligible to Costc"
-  },
-  {
-    "id": "alp-145610634",
-    "t": "2026-12-16T16:01:49Z",
-    "headline": "Bank of America Adjusts UPS Price Target",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.moomoo.com/ja/news/post/1007769493/bofa-securities-maintains-united-parcel-service-upsus-with-hold-rating",
-    "symbol": "UPS",
-    "verdict": "avoid",
-    "score": 0.0574,
-    "change_pct": -0.43,
-    "note": "Bank of America analyst Ken Hoexter maintained a Neutral rating on UPS while slightly raising the price target from $114 to $115 on December 16, 2026, reported by Benzinga. A minor $1 price target twe"
-  },
-  {
-    "id": "alp-145610633",
-    "t": "2026-12-16T16:01:48Z",
-    "headline": "Cantor Fitzgerald Adjusts Camtek Price Target to $100",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.moomoo.com/ja/news/post/1007782918/cantor-fitzgerald-maintains-camtek-camtus-with-hold-rating-cuts-target",
-    "symbol": "CAMT",
-    "verdict": "avoid",
-    "score": 0.1076,
-    "change_pct": 1.47,
-    "note": "Cantor Fitzgerald lowered its price target on Camtek from $125 to $100 while maintaining a Neutral rating on December 16, 2026, according to Benzinga. A significant price target reduction is a negativ"
   }
 ]

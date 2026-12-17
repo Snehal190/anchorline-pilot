@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:12:29Z",
+  "generated_at": "2026-12-17T17:47:28Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99577.05,
+    "equity": 99586.39,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.4229499999999997,
-    "pnl": -422.9499999999971,
-    "positions_value": 12422.580000000002,
-    "cash_pct": 87.52465553056653,
+    "return_pct": -0.4136099999999976,
+    "pnl": -413.6100000000006,
+    "positions_value": 12431.919999999998,
+    "cash_pct": 87.51644677550819,
     "status": "ACTIVE"
   },
   "stats": {
@@ -210,6 +210,10 @@
     {
       "t": 1797525000,
       "equity": 99560.65
+    },
+    {
+      "t": 1797528600,
+      "equity": 99577.91
     }
   ],
   "snapshots": [
@@ -471,6 +475,13 @@
       "cash": 87154.47,
       "spy": 715.295,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-17T17:47:28Z",
+      "equity": 99586.39,
+      "cash": 87154.47,
+      "spy": 716.42,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -621,6 +632,10 @@
     {
       "t": "2026-12-17T17:12:29Z",
       "spy": 715.295
+    },
+    {
+      "t": "2026-12-17T17:47:28Z",
+      "spy": 716.42
     }
   ],
   "positions": [
@@ -628,21 +643,21 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.51,
-      "market_value": 4877.84,
-      "unrealized_pl": 25.76,
-      "unrealized_pct": 0.5309999999999999,
-      "weight_pct": 4.898558452976866
+      "price": 26.515,
+      "market_value": 4878.76,
+      "unrealized_pl": 26.68,
+      "unrealized_pct": 0.5499999999999999,
+      "weight_pct": 4.899022848403281
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 838.23,
-      "market_value": 7544.07,
-      "unrealized_pl": 378.530001,
-      "unrealized_pct": 5.283,
-      "weight_pct": 7.576113170655285
+      "price": 839.32,
+      "market_value": 7553.88,
+      "unrealized_pl": 388.340001,
+      "unrealized_pct": 5.42,
+      "weight_pct": 7.58525336644897
     }
   ],
   "trades": [
@@ -817,9 +832,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 838.26,
-      "unrealized_pl": 378.800001,
-      "unrealized_pct": 5.286
+      "current_price": 839.2,
+      "unrealized_pl": 387.260001,
+      "unrealized_pct": 5.404
     },
     {
       "id": "T1216-CRTO-39500",
@@ -860,9 +875,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.515,
-      "unrealized_pl": 26.68,
-      "unrealized_pct": 0.5499999999999999
+      "current_price": 26.51,
+      "unrealized_pl": 25.76,
+      "unrealized_pct": 0.5309999999999999
     }
   ],
   "sources": [
@@ -1004,13 +1019,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-16T19:06:38Z",
-        "phase": "intraday",
-        "seconds": 110.9,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-16T19:50:07Z",
         "phase": "intraday",
@@ -1178,6 +1186,13 @@
         "seconds": 6.9,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T17:47:28Z",
+        "phase": "intraday",
+        "seconds": 22.1,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1261,7 +1276,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T17:12:23Z",
+    "inbox_checked_at": "2026-12-17T17:47:07Z",
     "ignored_emails": 88
   },
   "quote": {
@@ -1270,6 +1285,66 @@
     "date": "2026-12-17"
   },
   "news_feed": [
+    {
+      "id": "alp-146692808",
+      "t": "2026-12-17T17:32:17Z",
+      "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/compass-pathways-plans-to-donate-comp360-to-va-for-veterans-if-fda-approved-ce7850ddd98ff220",
+      "symbol": "CMPS",
+      "verdict": "avoid",
+      "score": 0.0508,
+      "change_pct": 11.41,
+      "note": "COMPASS Pathways announced on December 17, 2026 via Benzinga a plan to donate its COMP360 psilocybin therapy to the VA contingent upon future FDA approval. While driving a sharp initial price pop, the"
+    },
+    {
+      "id": "alp-146692807",
+      "t": "2026-12-17T17:32:08Z",
+      "headline": "Aon Advises Enlight on Acquisition of EEF",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202612170600PRIMZONEFULLFEED9897889",
+      "symbol": "AON",
+      "verdict": "avoid",
+      "score": 0.0254,
+      "change_pct": 0.08,
+      "note": "Aon announced via Benzinga on December 17, 2026 that it acted as advisor to Enlight on a 370 million euro acquisition. Serving as an M&A advisor is routine business for a large broker and provides neg"
+    },
+    {
+      "id": "alp-146691370",
+      "t": "2026-12-17T17:31:53Z",
+      "headline": "Brightstar Lottery Extends Contract with WestLotto to Upgrade Central System",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/contracts-list/",
+      "symbol": "BRSL",
+      "verdict": "avoid",
+      "score": 0.0635,
+      "change_pct": 2.98,
+      "note": "Brightstar Lottery announced a contract extension with WestLotto to upgrade its central lottery system in Germany via Benzinga on December 17, 2026. Contract renewals are routine business activities, "
+    },
+    {
+      "id": "alp-146691366",
+      "t": "2026-12-17T17:31:52Z",
+      "headline": "Arqit Quantum Inc. Announces Fiscal Year 2026 Financial Results",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423474/0/en/arqit-quantum-inc-announces-financial-results-for-fiscal-year-2026.html",
+      "symbol": "ARQQ",
+      "verdict": "avoid",
+      "score": 0.0677,
+      "change_pct": 6.51,
+      "note": "Arqit Quantum reported FY2026 financial results via Benzinga on December 17, 2026, showing revenue growth to $990,000 from $530,000. Despite percentage growth, absolute annual revenue remains under $1"
+    },
+    {
+      "id": "prn-464f3629cfe1ac41",
+      "t": "2026-12-17T17:18:00Z",
+      "headline": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html",
+      "symbol": "CNC",
+      "verdict": "avoid",
+      "score": 0.0192,
+      "change_pct": 3.42,
+      "note": "Centene subsidiary Carolina Complete Health announced a community partnership with the Diaper Bank of North Carolina via PR Newswire on December 17, 2026. This local philanthropic initiative has no im"
+    },
     {
       "id": "prn-5a35adac643602d9",
       "t": "2026-12-17T17:00:00Z",
@@ -1929,79 +2004,19 @@
       "score": 0.1523,
       "change_pct": 3.47,
       "note": "Wells Fargo drastically reduced its price target on Applied Digital from $55 to $18 on December 16, 2026, while retaining a Buy rating, per Benzinga. A steep price target cut signals reduced short-ter"
-    },
-    {
-      "id": "alp-145817486",
-      "t": "2026-12-16T19:02:57Z",
-      "headline": "10x Genomics and UC San Diego Partner to Advance Cancer Diagnostics Research",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/10x-genomics-uc-san-diego-team-up-to-advance-cancer-diagnostics-research-ce7850dcd881f22d",
-      "symbol": "TXG",
-      "verdict": "avoid",
-      "score": 0.037,
-      "change_pct": 14.4,
-      "note": "10x Genomics announced collaborations with UC San Diego to advance cancer diagnostic research using single-cell technologies on December 16, 2026, according to Benzinga. While academic research partne"
-    },
-    {
-      "id": "alp-145817485",
-      "t": "2026-12-16T19:02:57Z",
-      "headline": "10x Genomics Announces Collaboration to Advance Research in Diagnostic Applications of Single Cell and Spatial Technologies",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/10x-genomics-announces-collaboration-to-advance-research-in-diagnostic-applications-of-single-cell-and-spatial-technologies-across-pancreatic-kidney-and-prostate-cancers-302968560.html",
-      "symbol": "TXG",
-      "verdict": "avoid",
-      "score": 0.037,
-      "change_pct": 14.4,
-      "note": "10x Genomics announced collaborations with UC San Diego to advance cancer diagnostic research using single-cell technologies on December 16, 2026, according to Benzinga. While academic research partne"
-    },
-    {
-      "id": "alp-145817482",
-      "t": "2026-12-16T19:02:53Z",
-      "headline": "Construction Partners, Inc. Partners with Wyre AI for Preconstruction Technology",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://natlawreview.com/press-releases/cppi-selects-wyre-ai-power-preconstruction-scoping-and-design-quality",
-      "symbol": "ROAD",
-      "verdict": "avoid",
-      "score": 0.0476,
-      "change_pct": 2.64,
-      "note": "Construction Partners announced a software partnership with Wyre AI to integrate preconstruction technology on December 16, 2026, via Benzinga. Standard software vendor integrations rarely act as near"
-    },
-    {
-      "id": "alp-145817481",
-      "t": "2026-12-16T19:02:52Z",
-      "headline": "Morgan Stanley Maintains Hold Rating on Planet Labs",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/hans/news/post/1007776640/morgan-stanley-maintains-planet-labs-plus-with-hold-rating-cuts",
-      "symbol": "PL",
-      "verdict": "avoid",
-      "score": 0.0338,
-      "change_pct": -1.69,
-      "note": "Morgan Stanley maintained its Hold rating on Planet Labs on December 16, 2026, as reported by Benzinga. Routine analyst maintenance offers no new catalysts for outperformance."
-    },
-    {
-      "id": "alp-145817480",
-      "t": "2026-12-16T19:02:50Z",
-      "headline": "Kodiak Sciences Announces Proposed Public Offering of Common Stock",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F39_767e3e24-55a9-4983-9985-3cf8871c5824",
-      "symbol": "KOD",
-      "verdict": "avoid",
-      "score": 0.1798,
-      "change_pct": 10.92,
-      "note": "Kodiak Sciences announced a proposed public offering of common stock on December 16, 2026, via Benzinga. Public equity offerings create share dilution and typically put immediate downward pressure on "
     }
   ],
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 715.33,
-      "change_pct": 2.76,
+      "price": 716.42,
+      "change_pct": 2.92,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 662.69,
-      "change_pct": 3.7,
+      "price": 664.1,
+      "change_pct": 3.92,
       "held": false
     },
     {
@@ -2012,8 +2027,8 @@
     },
     {
       "symbol": "MU",
-      "price": 838.29,
-      "change_pct": 4.65,
+      "price": 839.25,
+      "change_pct": 4.77,
       "held": true
     }
   ],
@@ -2041,31 +2056,19 @@
     },
     {
       "date": "2026-12-17",
-      "gemini_calls": 5,
-      "input_tokens": 13194,
-      "output_tokens": 6618,
-      "thought_tokens": 10911,
-      "gemini_usd": 0.059184,
+      "gemini_calls": 6,
+      "input_tokens": 15256,
+      "output_tokens": 7386,
+      "thought_tokens": 12693,
+      "gemini_usd": 0.067865,
       "by_purpose": {
-        "news_evaluation": 0.059184
+        "news_evaluation": 0.067865
       },
-      "runs": 16,
-      "actions_minutes": 2.99
+      "runs": 17,
+      "actions_minutes": 3.36
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T15:07:53Z",
-      "phase": "open",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "No new company news or filings arrived since the last check.",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T15:59:20Z",
       "phase": "intraday",
@@ -2836,6 +2839,54 @@
       "bought": [],
       "quiet_reason": "Read 52 news items and filings; none was about a liquid, tradable US stock with a material event (27 removed by price/liquidity filters).",
       "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T17:47:28Z",
+      "phase": "intraday",
+      "items_read": 20,
+      "stocks_assessed": 5,
+      "top": [
+        {
+          "symbol": "ARQQ",
+          "action": "avoid",
+          "score": 0.0677,
+          "reason": "Arqit Quantum reported FY2026 financial results via Benzinga on December 17, 2026, showing revenue growth to $990,000 from $530,000. Despite percentage growth, absolute annual revenue remains under $1 million alongside persistent operating losses.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "BRSL",
+          "action": "avoid",
+          "score": 0.0635,
+          "reason": "Brightstar Lottery announced a contract extension with WestLotto to upgrade its central lottery system in Germany via Benzinga on December 17, 2026. Contract renewals are routine business activities, and financial terms were not detailed enough to guarantee ou",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "CMPS",
+          "action": "avoid",
+          "score": 0.0508,
+          "reason": "COMPASS Pathways announced on December 17, 2026 via Benzinga a plan to donate its COMP360 psilocybin therapy to the VA contingent upon future FDA approval. While driving a sharp initial price pop, the move relies on uncertain regulatory approval and represents",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "AON",
+          "action": "avoid",
+          "score": 0.0254,
+          "reason": "Aon announced via Benzinga on December 17, 2026 that it acted as advisor to Enlight on a 370 million euro acquisition. Serving as an M&A advisor is routine business for a large broker and provides negligible revenue relative to Aon's total market cap.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "CNC",
+          "action": "avoid",
+          "score": 0.0192,
+          "reason": "Centene subsidiary Carolina Complete Health announced a community partnership with the Diaper Bank of North Carolina via PR Newswire on December 17, 2026. This local philanthropic initiative has no impact on Centene's overall financial performance or valuation",
+          "source": "prnewswire"
+        }
+      ],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 20 items and assessed 5 stocks. None cleared the bar (score \u2265 0.30). Closest: ARQQ at 0.07 \u2014 Arqit Quantum reported FY2026 financial results via Benzinga on December 17, 2026, showing revenue growth to $990,000 from $530,000. Despite percentage growth, absolute annual revenue remains under $1 million alongside p",
+      "market_note": "Evaluated all five candidate events. None meet the threshold for a conviction buy action as they consist of routine advisory notices, local CSR events, speculative conditional product donations, minor revenue micro-cap filings, or routine contract renewals.",
       "risk_actions": []
     }
   ],
