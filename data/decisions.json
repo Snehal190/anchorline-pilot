@@ -987,5 +987,74 @@
     "quiet_reason": "Read 59 items and assessed 20 stocks. None cleared the bar (score \u2265 0.30). Closest: SEDG at 0.15 \u2014 Morgan Stanley downgraded SolarEdge to Underweight with a $15 price target on December 17, 2026. Significant analyst downgrades present upside risk headwinds.",
     "market_note": "Evaluated all five candidate events. No clear, actionable buy opportunities were identified due to high pre-existing price moves, ticker mismatches, or immaterial partnership/pension announcements.",
     "risk_actions": []
+  },
+  {
+    "t": "2026-12-17T17:02:17Z",
+    "phase": "intraday",
+    "items_read": 72,
+    "stocks_assessed": 9,
+    "top": [
+      {
+        "symbol": "BBVA",
+        "action": "avoid",
+        "score": 0.0846,
+        "reason": "On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expected regulatory approval is unlikely to spark immediate short-",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "KD",
+        "action": "avoid",
+        "score": 0.0825,
+        "reason": "Kyndryl issued a press release via PR Newswire on Dec 17, 2026, announcing early adoption of SAP's in-application AI for enterprise operations. Early technology adoption and internal workflow modernization announcements rarely translate into near-term revenue ",
+        "source": "prnewswire"
+      },
+      {
+        "symbol": "AZN",
+        "action": "avoid",
+        "score": 0.0635,
+        "reason": "Barclays raised AstraZeneca's price target modestly from $218.11 to $223.41 on Dec 17, 2026, while Moody's affirmed credit ratings following the Rhythm Pharmaceuticals acquisition. These routine analyst target tweaks and credit rating affirmations do not prese",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "TT",
+        "action": "avoid",
+        "score": 0.0423,
+        "reason": "On Dec 17, 2026, joint venture METUS announced the launch of the ComfortFLEX program to integrate residential heat pumps into utility flexibility programs. This is an incremental product marketing initiative unlikely to trigger a material short-term stock rall",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "ABG",
+        "action": "avoid",
+        "score": 0.0,
+        "reason": "The news on Dec 17, 2026, from Benzinga reports on broker ABG Sundal Collier raising its price target on Himalaya Shipping, which is misattributed to US ticker ABG (Asbury Automotive Group). The event is entirely irrelevant to Asbury Automotive Group.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "BILL",
+        "action": "avoid",
+        "score": 0.0,
+        "reason": "The Benzinga item from Dec 17, 2026, details Danske Bank raising its price target on Swedish paper company Billerud, misattributed to US fintech company BILL Holdings. The news has no fundamental bearing on BILL Holdings.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "PEP",
+        "action": "avoid",
+        "score": 0.0,
+        "reason": "The Dec 17, 2026, news reported by Benzinga concerns Polish energy firm Polenergia (Warsaw ticker PEP) signing an agreement with \u017babka Polska, which has been misfiled under US beverage company PepsiCo (PEP). It contains no operational relevance for PepsiCo.",
+        "source": "benzinga"
+      },
+      {
+        "symbol": "ACAD",
+        "action": "avoid",
+        "score": 0.0,
+        "reason": "The Benzinga report from Dec 17, 2026, discusses Swedish education provider AcadeMedia acquiring two Norwegian preschools, misattributed to ACAD (Acadia Pharmaceuticals). The acquisition has no connection to Acadia Pharmaceuticals.",
+        "source": "benzinga"
+      }
+    ],
+    "rejected": [],
+    "bought": [],
+    "quiet_reason": "Read 72 items and assessed 9 stocks. None cleared the bar (score \u2265 0.30). Closest: BBVA at 0.08 \u2014 On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expected regulatory approv",
+    "market_note": "Evaluated 9 candidate stocks. No high-conviction long opportunities were identified due to ticker misattributions in international news feeds and routine corporate/analyst updates lacking strong short-term catalysts.",
+    "risk_actions": []
   }
 ]

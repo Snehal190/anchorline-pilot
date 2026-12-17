@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:17:23Z",
+  "generated_at": "2026-12-17T17:02:17Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99502.13,
+    "equity": 99603.24,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.49787000000000026,
-    "pnl": -497.86999999999534,
-    "positions_value": 12347.660000000003,
-    "cash_pct": 87.59055710666695,
+    "return_pct": -0.396759999999996,
+    "pnl": -396.75999999999476,
+    "positions_value": 12448.770000000004,
+    "cash_pct": 87.50164151286644,
     "status": "ACTIVE"
   },
   "stats": {
@@ -206,6 +206,10 @@
     {
       "t": 1797521400,
       "equity": 99499.15
+    },
+    {
+      "t": 1797525000,
+      "equity": 99560.65
     }
   ],
   "snapshots": [
@@ -453,6 +457,13 @@
       "cash": 87154.47,
       "spy": 713.68,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-17T17:02:17Z",
+      "equity": 99603.24,
+      "cash": 87154.47,
+      "spy": 715.84,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -595,6 +606,10 @@
     {
       "t": "2026-12-17T16:17:23Z",
       "spy": 713.68
+    },
+    {
+      "t": "2026-12-17T17:02:17Z",
+      "spy": 715.84
     }
   ],
   "positions": [
@@ -606,17 +621,17 @@
       "market_value": 4879.68,
       "unrealized_pl": 27.6,
       "unrealized_pct": 0.569,
-      "weight_pct": 4.904096022869058
+      "weight_pct": 4.899117739543413
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 829.775,
-      "market_value": 7467.975,
-      "unrealized_pl": 302.435001,
-      "unrealized_pct": 4.221,
-      "weight_pct": 7.505341845445922
+      "price": 841.0101,
+      "market_value": 7569.0909,
+      "unrealized_pl": 403.550901,
+      "unrealized_pct": 5.632000000000001,
+      "weight_pct": 7.599241651175202
     }
   ],
   "trades": [
@@ -791,9 +806,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 830.865,
-      "unrealized_pl": 312.245001,
-      "unrealized_pct": 4.358
+      "current_price": 841.59,
+      "unrealized_pl": 408.770001,
+      "unrealized_pct": 5.705
     },
     {
       "id": "T1216-CRTO-39500",
@@ -834,9 +849,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.525,
-      "unrealized_pl": 28.52,
-      "unrealized_pct": 0.588
+      "current_price": 26.52,
+      "unrealized_pl": 27.6,
+      "unrealized_pct": 0.569
     }
   ],
   "sources": [
@@ -978,13 +993,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-16T16:45:17Z",
-        "phase": "intraday",
-        "seconds": 51.7,
-        "placed": 1,
-        "emails": 0
-      },
       {
         "t": "2026-12-16T18:20:32Z",
         "phase": "intraday",
@@ -1152,6 +1160,13 @@
         "seconds": 50.0,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T17:02:17Z",
+        "phase": "intraday",
+        "seconds": 39.4,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1235,8 +1250,8 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T16:16:34Z",
-    "ignored_emails": 87
+    "inbox_checked_at": "2026-12-17T17:01:38Z",
+    "ignored_emails": 88
   },
   "quote": {
     "text": "The individual investor should act consistently as an investor and not as a speculator.",
@@ -1244,6 +1259,126 @@
     "date": "2026-12-17"
   },
   "news_feed": [
+    {
+      "id": "prn-5a35adac643602d9",
+      "t": "2026-12-17T17:00:00Z",
+      "headline": "Kyndryl accelerates agentic AI innovation with the Autonomous Enterprise",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/kyndryl-accelerates-agentic-ai-innovation-with-the-autonomous-enterprise-302971006.html",
+      "symbol": "KD",
+      "verdict": "avoid",
+      "score": 0.0825,
+      "change_pct": 1.94,
+      "note": "Kyndryl issued a press release via PR Newswire on Dec 17, 2026, announcing early adoption of SAP's in-application AI for enterprise operations. Early technology adoption and internal workflow moderniz"
+    },
+    {
+      "id": "alp-146608994",
+      "t": "2026-12-17T16:32:52Z",
+      "headline": "ABG Sundal Collier Raises Price Target for Himalaya Shipping",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_4a9398a1-e8e1-4778-b2d0-4748842eb1fc",
+      "symbol": "ABG",
+      "verdict": "avoid",
+      "score": 0.0,
+      "change_pct": 1.49,
+      "note": "The news on Dec 17, 2026, from Benzinga reports on broker ABG Sundal Collier raising its price target on Himalaya Shipping, which is misattributed to US ticker ABG (Asbury Automotive Group). The event"
+    },
+    {
+      "id": "alp-146608978",
+      "t": "2026-12-17T16:32:21Z",
+      "headline": "Danske Bank Raises Price Target for Billerud",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/hall-koll/nyheter.html?a=%2Ftelegram%2Favanza%2F13_488637cc-fdda-4176-bbbb-a2395ff11b89",
+      "symbol": "BILL",
+      "verdict": "avoid",
+      "score": 0.0,
+      "change_pct": -0.13,
+      "note": "The Benzinga item from Dec 17, 2026, details Danske Bank raising its price target on Swedish paper company Billerud, misattributed to US fintech company BILL Holdings. The news has no fundamental bear"
+    },
+    {
+      "id": "alp-146608961",
+      "t": "2026-12-17T16:32:07Z",
+      "headline": "AcadeMedia Subsidiary Espira Acquires Two Preschools in Norway",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F1_2e8c3b2a-f117-4feb-8810-3ea5278e665f",
+      "symbol": "ACAD",
+      "verdict": "avoid",
+      "score": 0.0,
+      "change_pct": 1.8,
+      "note": "The Benzinga report from Dec 17, 2026, discusses Swedish education provider AcadeMedia acquiring two Norwegian preschools, misattributed to ACAD (Acadia Pharmaceuticals). The acquisition has no connec"
+    },
+    {
+      "id": "alp-146608957",
+      "t": "2026-12-17T16:32:05Z",
+      "headline": "Barclays Raises AstraZeneca Price Target to $223.41",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/news/post/1007892128/barclays-maintains-astrazeneca-aznus-with-buy-rating-raises-target-price",
+      "symbol": "AZN",
+      "verdict": "avoid",
+      "score": 0.0635,
+      "change_pct": 1.03,
+      "note": "Barclays raised AstraZeneca's price target modestly from $218.11 to $223.41 on Dec 17, 2026, while Moody's affirmed credit ratings following the Rhythm Pharmaceuticals acquisition. These routine analy"
+    },
+    {
+      "id": "alp-146608956",
+      "t": "2026-12-17T16:32:05Z",
+      "headline": "Moody's Maintains AstraZeneca's Credit Ratings Following Rhythm Pharmaceuticals Acquisition",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/moody-s-maintains-astrazeneca-s-ratings-on-rhythm-pharmaceuticals-takeover-outlook-positive-ce7850dddb8ef02c",
+      "symbol": "AZN",
+      "verdict": "avoid",
+      "score": 0.0635,
+      "change_pct": 1.03,
+      "note": "Barclays raised AstraZeneca's price target modestly from $218.11 to $223.41 on Dec 17, 2026, while Moody's affirmed credit ratings following the Rhythm Pharmaceuticals acquisition. These routine analy"
+    },
+    {
+      "id": "alp-146608953",
+      "t": "2026-12-17T16:32:02Z",
+      "headline": "Polenergia Subsidiary Signs Long-Term Energy Agreement with \u017babka Polska",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://pap-mediaroom.pl/biznes-i-finanse/polenergia-sa-402026-zawarcie-transakcji-typu-corporate-power-purchase-agreement",
+      "symbol": "PEP",
+      "verdict": "avoid",
+      "score": 0.0,
+      "change_pct": 0.33,
+      "note": "The Dec 17, 2026, news reported by Benzinga concerns Polish energy firm Polenergia (Warsaw ticker PEP) signing an agreement with \u017babka Polska, which has been misfiled under US beverage company PepsiCo"
+    },
+    {
+      "id": "alp-146608949",
+      "t": "2026-12-17T16:31:59Z",
+      "headline": "BBVA and Santander Receive ECB Approval to Apply 'Danish Compromise' to Insurance Holdings",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/santander-secures-ecb-approval-to-apply-danish-compromise-to-insurance-business-ce7850dcd181f220",
+      "symbol": "BBVA",
+      "verdict": "avoid",
+      "score": 0.0846,
+      "change_pct": 1.81,
+      "note": "On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expect"
+    },
+    {
+      "id": "alp-146607620",
+      "t": "2026-12-17T16:31:43Z",
+      "headline": "Allianz Trade to Integrate Brazilian Operations into Solunion Joint Venture",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/allianz-aktie-legt-zu-brasilien-sparte-von-allianz-trade-wandert-in-joint-venture-1036846162",
+      "symbol": "ALV",
+      "verdict": "avoid",
+      "score": 0.0,
+      "change_pct": 1.65,
+      "note": "The Dec 17, 2026, Benzinga report describes German insurer Allianz SE (ALV on European exchanges) integrating Brazilian credit insurance operations into its Solunion joint venture, misfiled under US a"
+    },
+    {
+      "id": "alp-146607618",
+      "t": "2026-12-17T16:31:34Z",
+      "headline": "Mitsubishi Electric Trane HVAC US Launches ComfortFLEX for Utility Flexibility Programs",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://finviz.com/news/434797/mitsubishi-electric-trane-hvac-us-metus-launches-comfortflextm-to-bring-mini-split-heat-pumps-to-utility-flexibility-programs-nationwide-through-a-strategic-collaboration-with-energyhub",
+      "symbol": "TT",
+      "verdict": "avoid",
+      "score": 0.0423,
+      "change_pct": 0.18,
+      "note": "On Dec 17, 2026, joint venture METUS announced the launch of the ComfortFLEX program to integrate residential heat pumps into utility flexibility programs. This is an incremental product marketing ini"
+    },
     {
       "id": "prn-db17f99949e38f0b",
       "t": "2026-12-17T16:12:00Z",
@@ -1843,139 +1978,19 @@
       "score": 0.1798,
       "change_pct": 10.92,
       "note": "Kodiak Sciences announced a proposed public offering of common stock on December 16, 2026, via Benzinga. Public equity offerings create share dilution and typically put immediate downward pressure on "
-    },
-    {
-      "id": "alp-145817479",
-      "t": "2026-12-16T19:02:49Z",
-      "headline": "UBS Adjusts Chime Financial Price Target to $38 From $34, Maintains Neutral Rating",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/ubs-adjusts-chime-financial-price-target-to-38-from-34-maintains-neutral-rating-ce7850dcdb8bf025",
-      "symbol": "CHYM",
-      "verdict": "avoid",
-      "score": 0.0476,
-      "change_pct": 0.65,
-      "note": "UBS maintained a Neutral rating on Chime Financial while adjusting its price target to $38 from $34 on December 16, 2026, reported by Benzinga. Incremental price target adjustments under a Neutral rat"
-    },
-    {
-      "id": "alp-145817478",
-      "t": "2026-12-16T19:02:49Z",
-      "headline": "Mizuho Securities Adjusts MongoDB Price Target to $400",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/th/options/MDB261218C420000-US/news?chain_id=Name1K9-3FXPhg.1lhe7ig&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A28,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fth%2Fcommunity%2Fprofile%2Fsb-research-70529145%22%7D",
-      "symbol": "MDB",
-      "verdict": "avoid",
-      "score": 0.1111,
-      "change_pct": 0.08,
-      "note": "Mizuho Securities lowered MongoDB's price target to $400 from $460 while maintaining a Buy rating on December 16, 2026, per Benzinga. Target price reductions generally exert mild downward sentiment on"
-    },
-    {
-      "id": "alp-145817472",
-      "t": "2026-12-16T19:02:43Z",
-      "headline": "BNP Paribas Initiates Coverage on Est\u00e9e Lauder With Outperform Rating",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/bnp-paribas-initiates-coverage-on-estee-lauder-with-outperform-rating-145-price-target-ce7850dcda8bfe24",
-      "symbol": "EL",
-      "verdict": "avoid",
-      "score": 0.0338,
-      "change_pct": -0.06,
-      "note": "BNP Paribas initiated coverage on Estee Lauder on December 16, 2026, with an Outperform rating and $145 price target per Benzinga. Broker coverage initiations without new earnings catalysts generally "
-    },
-    {
-      "id": "alp-145817464",
-      "t": "2026-12-16T19:02:39Z",
-      "headline": "The Toro Company Reports Record Fourth-Quarter and Full-Year Fiscal 2026 Financial Results",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.businesswire.com/newsroom/subject/earnings",
-      "symbol": "TTC",
-      "verdict": "sell_if_held",
-      "score": 0.1925,
-      "change_pct": -3.33,
-      "note": "The Toro Company reported record Q4 and FY26 financial results on December 16, 2026, per Benzinga, but its FY27 EPS outlook came in below consensus expectations. The soft forward guidance triggered a "
-    },
-    {
-      "id": "alp-145817463",
-      "t": "2026-12-16T19:02:39Z",
-      "headline": "Vornado Realty Trust Declares Common Dividend of $0.74 Per Share",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423005/0/en/vornado-declares-common-dividend-of-74-per-share.html",
-      "symbol": "VNO",
-      "verdict": "avoid",
-      "score": 0.0085,
-      "change_pct": -0.74,
-      "note": "Vornado Realty Trust declared its quarterly common dividend of $0.74 per share on December 16, 2026, as reported by Benzinga. Regular quarterly dividend declarations are fully anticipated by market pa"
-    },
-    {
-      "id": "alp-145817457",
-      "t": "2026-12-16T19:02:36Z",
-      "headline": "Citigroup Maintains Buy Rating and Raises Price Target for Celsius Holdings",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/news/post/1007776681/citi-maintains-celsius-holdings-celhus-with-buy-rating-raises-target",
-      "symbol": "CELH",
-      "verdict": "avoid",
-      "score": 0.0338,
-      "change_pct": -1.44,
-      "note": "Citigroup raised its price target for Celsius Holdings to $48 from $40 while retaining a Buy rating on December 16, 2026, per Benzinga. Price target tweaks in the absence of fresh company data rarely "
-    },
-    {
-      "id": "alp-145817453",
-      "t": "2026-12-16T19:02:33Z",
-      "headline": "Akzo Nobel and Axalta Outline Leadership and Structure for Combined Entity",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/hans/news/post/1007788202/akzo-axalta-name-wiebe-wiecher-as-chief-operating-officer-of",
-      "symbol": "AXTA",
-      "verdict": "avoid",
-      "score": 0.0508,
-      "change_pct": 1.11,
-      "note": "Axalta and Akzo Nobel outlined executive appointments and structure for their $25 billion merger on December 16, 2026, according to Benzinga. Operational structural updates for previously announced me"
-    },
-    {
-      "id": "alp-145817451",
-      "t": "2026-12-16T19:02:32Z",
-      "headline": "DA Davidson Analyst Raises Duolingo Price Target to $190",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/ja/news/post/1007776587/da-davidson-maintains-duolingo-duolus-with-buy-rating-raises-target",
-      "symbol": "DUOL",
-      "verdict": "avoid",
-      "score": 0.0222,
-      "change_pct": -1.41,
-      "note": "DA Davidson raised its price target for Duolingo to $190 from $180 on December 16, 2026, per Benzinga. Routine sell-side target adjustments do not provide sufficient catalyst strength for initiating a"
-    },
-    {
-      "id": "alp-145817445",
-      "t": "2026-12-16T19:02:28Z",
-      "headline": "Mark Shapiro Departs Tempus AI to Become CEO of S2N Health",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.businesswire.com/newsroom",
-      "symbol": "TEM",
-      "verdict": "avoid",
-      "score": 0.0317,
-      "change_pct": 4.7,
-      "note": "Benzinga reported on December 16, 2026, that Senior VP Mark Shapiro has departed Tempus AI to become CEO of S2N Health. Executive departures are generally neutral to negative corporate events and do n"
-    },
-    {
-      "id": "alp-145817440",
-      "t": "2026-12-16T19:02:24Z",
-      "headline": "RBC Analyst Report Projects Inline Q1 Results for Accenture",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://ch.marketscreener.com/boerse-nachrichten/accenture-duerfte-laut-rbc-ergebnisse-fuer-das-1-quartal-im-rahmen-der-erwartungen-vorlegen-und-progn-ce7850dcda8bf622",
-      "symbol": "ACN",
-      "verdict": "avoid",
-      "score": 0.0296,
-      "change_pct": -5.02,
-      "note": "RBC published a research note on December 16, 2026, forecasting that Accenture will report in-line Q1 results and reaffirm guidance, per Benzinga. Expectations of unexceptional earnings matching conse"
     }
   ],
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 713.68,
-      "change_pct": 2.52,
+      "price": 715.84,
+      "change_pct": 2.83,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 661.16,
-      "change_pct": 3.46,
+      "price": 663.46,
+      "change_pct": 3.82,
       "held": false
     },
     {
@@ -1986,8 +2001,8 @@
     },
     {
       "symbol": "MU",
-      "price": 829.77,
-      "change_pct": 3.59,
+      "price": 841.42,
+      "change_pct": 5.04,
       "held": true
     }
   ],
@@ -2015,31 +2030,19 @@
     },
     {
       "date": "2026-12-17",
-      "gemini_calls": 4,
-      "input_tokens": 10300,
-      "output_tokens": 4863,
-      "thought_tokens": 8540,
-      "gemini_usd": 0.045359,
+      "gemini_calls": 5,
+      "input_tokens": 13194,
+      "output_tokens": 6618,
+      "thought_tokens": 10911,
+      "gemini_usd": 0.059184,
       "by_purpose": {
-        "news_evaluation": 0.045359
+        "news_evaluation": 0.059184
       },
-      "runs": 14,
-      "actions_minutes": 2.21
+      "runs": 15,
+      "actions_minutes": 2.87
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T14:54:14Z",
-      "phase": "open",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "No new company news or filings arrived since the last check.",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T15:02:27Z",
       "phase": "open",
@@ -2753,6 +2756,75 @@
       "bought": [],
       "quiet_reason": "Read 59 items and assessed 20 stocks. None cleared the bar (score \u2265 0.30). Closest: SEDG at 0.15 \u2014 Morgan Stanley downgraded SolarEdge to Underweight with a $15 price target on December 17, 2026. Significant analyst downgrades present upside risk headwinds.",
       "market_note": "Evaluated all five candidate events. No clear, actionable buy opportunities were identified due to high pre-existing price moves, ticker mismatches, or immaterial partnership/pension announcements.",
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T17:02:17Z",
+      "phase": "intraday",
+      "items_read": 72,
+      "stocks_assessed": 9,
+      "top": [
+        {
+          "symbol": "BBVA",
+          "action": "avoid",
+          "score": 0.0846,
+          "reason": "On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expected regulatory approval is unlikely to spark immediate short-",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "KD",
+          "action": "avoid",
+          "score": 0.0825,
+          "reason": "Kyndryl issued a press release via PR Newswire on Dec 17, 2026, announcing early adoption of SAP's in-application AI for enterprise operations. Early technology adoption and internal workflow modernization announcements rarely translate into near-term revenue ",
+          "source": "prnewswire"
+        },
+        {
+          "symbol": "AZN",
+          "action": "avoid",
+          "score": 0.0635,
+          "reason": "Barclays raised AstraZeneca's price target modestly from $218.11 to $223.41 on Dec 17, 2026, while Moody's affirmed credit ratings following the Rhythm Pharmaceuticals acquisition. These routine analyst target tweaks and credit rating affirmations do not prese",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "TT",
+          "action": "avoid",
+          "score": 0.0423,
+          "reason": "On Dec 17, 2026, joint venture METUS announced the launch of the ComfortFLEX program to integrate residential heat pumps into utility flexibility programs. This is an incremental product marketing initiative unlikely to trigger a material short-term stock rall",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "ABG",
+          "action": "avoid",
+          "score": 0.0,
+          "reason": "The news on Dec 17, 2026, from Benzinga reports on broker ABG Sundal Collier raising its price target on Himalaya Shipping, which is misattributed to US ticker ABG (Asbury Automotive Group). The event is entirely irrelevant to Asbury Automotive Group.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "BILL",
+          "action": "avoid",
+          "score": 0.0,
+          "reason": "The Benzinga item from Dec 17, 2026, details Danske Bank raising its price target on Swedish paper company Billerud, misattributed to US fintech company BILL Holdings. The news has no fundamental bearing on BILL Holdings.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "PEP",
+          "action": "avoid",
+          "score": 0.0,
+          "reason": "The Dec 17, 2026, news reported by Benzinga concerns Polish energy firm Polenergia (Warsaw ticker PEP) signing an agreement with \u017babka Polska, which has been misfiled under US beverage company PepsiCo (PEP). It contains no operational relevance for PepsiCo.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "ACAD",
+          "action": "avoid",
+          "score": 0.0,
+          "reason": "The Benzinga report from Dec 17, 2026, discusses Swedish education provider AcadeMedia acquiring two Norwegian preschools, misattributed to ACAD (Acadia Pharmaceuticals). The acquisition has no connection to Acadia Pharmaceuticals.",
+          "source": "benzinga"
+        }
+      ],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 72 items and assessed 9 stocks. None cleared the bar (score \u2265 0.30). Closest: BBVA at 0.08 \u2014 On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expected regulatory approv",
+      "market_note": "Evaluated 9 candidate stocks. No high-conviction long opportunities were identified due to ticker misattributions in international news feeds and routine corporate/analyst updates lacking strong short-term catalysts.",
       "risk_actions": []
     }
   ],
