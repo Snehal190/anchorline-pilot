@@ -149,7 +149,7 @@
     "id": "T1216-MU-31694",
     "symbol": "MU",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "created_at": "2026-12-16T14:34:54Z",
     "entry_date": "2026-12-16",
     "qty": 9.0,
@@ -193,7 +193,20 @@
     "entry_notional": 7165.54,
     "current_price": 843.74,
     "unrealized_pl": 428.120001,
-    "unrealized_pct": 5.975
+    "unrealized_pct": 5.975,
+    "exit_price": 851.2033,
+    "closed_at": "2026-12-17T20:55:32.087434Z",
+    "exit_reason": "take-profit hit (+7.0%)",
+    "pnl": 495.29,
+    "return_pct": 6.912,
+    "spy_exit": 719.07,
+    "spy_return_pct": 3.913,
+    "alpha_pct": 2.999,
+    "days_held": 2,
+    "learned": true,
+    "learning_notes": [
+      "Benzinga via Alpaca News: trust 0.42 -> 0.46 (beat the S&P 500 by 3.00% on MU)"
+    ]
   },
   {
     "id": "T1216-CRTO-39500",
@@ -241,8 +254,8 @@
     "entry_price": 26.37,
     "opened_at": "2026-12-16T16:45:01.525039809Z",
     "entry_notional": 4852.08,
-    "current_price": 26.495,
-    "unrealized_pl": 23.0,
-    "unrealized_pct": 0.47400000000000003
+    "current_price": 26.47,
+    "unrealized_pl": 18.4,
+    "unrealized_pct": 0.379
   }
 ]

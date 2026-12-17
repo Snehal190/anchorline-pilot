@@ -44,12 +44,12 @@
     "name": "Benzinga via Alpaca News",
     "kind": "Financial newswire (secondary)",
     "prior": 0.55,
-    "a": 5.5,
+    "a": 6.499666666666666,
     "b": 7.5,
-    "trades": 2,
-    "wins": 0,
+    "trades": 3,
+    "wins": 1,
     "losses": 2,
-    "sum_alpha": -10.468,
+    "sum_alpha": -7.469,
     "history": [
       {
         "t": "2026-12-16T15:34:05Z",
@@ -66,6 +66,14 @@
         "alpha_pct": -5.304,
         "trust_before": 0.4783,
         "trust_after": 0.4231
+      },
+      {
+        "t": "2026-12-17T21:11:26Z",
+        "trade": "T1216-MU-31694",
+        "symbol": "MU",
+        "alpha_pct": 2.999,
+        "trust_before": 0.4231,
+        "trust_after": 0.4643
       }
     ]
   },

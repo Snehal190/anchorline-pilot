@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:40:10Z",
+  "generated_at": "2026-12-17T21:11:27Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,65 +7,56 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99623.21,
-    "cash": 87154.47,
+    "equity": 99685.78,
+    "cash": 94815.3,
     "start": 100000.0,
-    "return_pct": -0.3767899999999935,
-    "pnl": -376.7899999999936,
-    "positions_value": 12468.740000000005,
-    "cash_pct": 87.48410134545955,
+    "return_pct": -0.3142199999999984,
+    "pnl": -314.22000000000116,
+    "positions_value": 4870.479999999996,
+    "cash_pct": 95.11416773786593,
     "status": "ACTIVE"
   },
   "stats": {
-    "completed": 2,
-    "open": 2,
-    "wins": 0,
-    "realized_pnl": -827.59,
-    "avg_return_pct": -5.252,
-    "avg_alpha_pct": -5.234,
+    "completed": 3,
+    "open": 1,
+    "wins": 1,
+    "realized_pnl": -332.3,
+    "avg_return_pct": -1.198,
+    "avg_alpha_pct": -2.49,
     "best": {
-      "id": "T1216-NGVT-31505",
-      "symbol": "NGVT",
+      "id": "T1216-MU-31694",
+      "symbol": "MU",
       "side": "long",
       "status": "closed",
-      "created_at": "2026-12-16T14:31:45Z",
+      "created_at": "2026-12-16T14:34:54Z",
       "entry_date": "2026-12-16",
-      "qty": 141.0,
-      "est_price": 55.33,
-      "stop_price": 53.12,
-      "take_profit_price": 59.2,
+      "qty": 9.0,
+      "est_price": 794.78,
+      "stop_price": 762.99,
+      "take_profit_price": 850.41,
       "exit_due": "2026-12-18",
-      "score": 0.39,
-      "materiality": 0.8,
-      "confidence": 0.75,
-      "trust_at_entry": 0.65,
-      "sector": "Materials",
-      "event_type": "Divestiture & Share Buyback",
-      "reason": "Ingevity filed an 8-K on December 16, 2026, announcing the sale of its APT segment for up to $200 million in total consideration and authorizing a new $500 million share repurchase program. The major capital return authorization and strategic portfolio transformation provide strong structural tailwinds while the stock remains flat today.",
-      "risks": "Closing conditions for the APT segment sale could delay planned capital returns.",
+      "score": 0.3272,
+      "materiality": 0.85,
+      "confidence": 0.7,
+      "trust_at_entry": 0.55,
+      "sector": "Information Technology",
+      "event_type": "strategic_partnership",
+      "reason": "Micron entered into strategic agreements with Apple involving an $8.5 billion financial commitment for custom memory solutions for Apple's 5G modems on Dec 16, 2026 via Benzinga. This massive binding long-term deal guarantees significant high-margin revenue growth and secures Micron's positioning in tier-1 smartphone modems.",
+      "risks": "Modem production delays or broad tech sector selling could dampen multi-day upside momentum.",
       "sources": [
-        "benzinga",
-        "sec_8k"
+        "benzinga"
       ],
       "events": [
         {
-          "id": "alp-145498205",
+          "id": "alp-145520961",
           "source": "benzinga",
           "source_name": "Benzinga (via Alpaca News)",
-          "headline": "Ingevity to Sell Advanced Polymer Technologies Division and Authorizes $500 Million Share Buyback",
-          "url": "https://www.marketscreener.com/news/ingevity-to-sell-advanced-polymer-technologies-division-approves-500-million-share-buyback-ce7850dfd089f22c",
-          "published_at": "2026-12-16T14:04:20Z"
-        },
-        {
-          "id": "sec-1d95fb7704fc9415",
-          "source": "sec_8k",
-          "source_name": "SEC EDGAR 8-K filing",
-          "headline": "Ingevity Corp filed an 8-K: Item 1.01 (Entry into a material agreement); Item 2.06 (Impairments); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
-          "url": "https://www.sec.gov/Archives/edgar/data/1653477/000114036126048221/0001140361-26-048221-index.htm",
-          "published_at": "2026-12-16T11:05:20Z"
+          "headline": "Micron and Apple Expand Strategic Partnership with $8.5 Billion Commitment",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422694/14450/en/micron-and-apple-expand-partnership-with-american-made-memory.html",
+          "published_at": "2026-12-16T14:31:36Z"
         }
       ],
-      "spy_entry": 691.49,
+      "spy_entry": 691.99,
       "rules_snapshot": {
         "max_position_pct": 10.0,
         "max_hold_days": 3,
@@ -73,27 +64,26 @@
         "take_profit_pct": 7.0,
         "min_score": 0.3
       },
-      "entry_order_id": "8de842ab-1c99-49a0-97d6-a03f38aa6ccc",
+      "entry_order_id": "32b051df-d8e4-4b56-99f4-b038f2d667b9",
       "bracket": true,
-      "entry_price": 55.767305,
-      "opened_at": "2026-12-16T14:33:54.556168952Z",
-      "entry_notional": 7863.19,
-      "current_price": 53.93,
-      "unrealized_pl": -259.060005,
-      "unrealized_pct": -3.295,
-      "exit_price": 52.85,
-      "closed_at": "2026-12-16T16:40:06.603126Z",
-      "exit_reason": "stop-loss hit (-4.0%)",
-      "pnl": -411.34,
-      "return_pct": -5.231,
-      "spy_exit": 691.99,
-      "spy_return_pct": 0.072,
-      "alpha_pct": -5.304,
-      "days_held": 1,
+      "entry_price": 796.171111,
+      "opened_at": "2026-12-16T14:36:49.396067992Z",
+      "entry_notional": 7165.54,
+      "current_price": 843.74,
+      "unrealized_pl": 428.120001,
+      "unrealized_pct": 5.975,
+      "exit_price": 851.2033,
+      "closed_at": "2026-12-17T20:55:32.087434Z",
+      "exit_reason": "take-profit hit (+7.0%)",
+      "pnl": 495.29,
+      "return_pct": 6.912,
+      "spy_exit": 719.07,
+      "spy_return_pct": 3.913,
+      "alpha_pct": 2.999,
+      "days_held": 2,
       "learned": true,
       "learning_notes": [
-        "Benzinga via Alpaca News: trust 0.48 -> 0.42 (lagged the S&P 500 by 5.30% on NGVT)",
-        "SEC EDGAR 8-K filing: trust 0.57 -> 0.50 (lagged the S&P 500 by 5.30% on NGVT)"
+        "Benzinga via Alpaca News: trust 0.42 -> 0.46 (beat the S&P 500 by 3.00% on MU)"
       ]
     },
     "worst": {
@@ -529,6 +519,13 @@
       "cash": 87154.47,
       "spy": 717.57,
       "phase": "close"
+    },
+    {
+      "t": "2026-12-17T21:11:26Z",
+      "equity": 99685.78,
+      "cash": 94815.3,
+      "spy": 719.07,
+      "phase": "after"
     }
   ],
   "spy_series": [
@@ -703,6 +700,10 @@
     {
       "t": "2026-12-17T20:40:10Z",
       "spy": 717.57
+    },
+    {
+      "t": "2026-12-17T21:11:26Z",
+      "spy": 719.07
     }
   ],
   "positions": [
@@ -710,21 +711,11 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.495,
-      "market_value": 4875.08,
-      "unrealized_pl": 23.0,
-      "unrealized_pct": 0.47400000000000003,
-      "weight_pct": 4.893518287555681
-    },
-    {
-      "symbol": "MU",
-      "qty": 9.0,
-      "avg_entry": 796.171111,
-      "price": 843.65,
-      "market_value": 7592.85,
-      "unrealized_pl": 427.310001,
-      "unrealized_pct": 5.963,
-      "weight_pct": 7.621567303442641
+      "price": 26.47,
+      "market_value": 4870.48,
+      "unrealized_pl": 18.4,
+      "unrealized_pct": 0.379,
+      "weight_pct": 4.885832262134078
     }
   ],
   "trades": [
@@ -864,7 +855,7 @@
       "id": "T1216-MU-31694",
       "symbol": "MU",
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "created_at": "2026-12-16T14:34:54Z",
       "entry_date": "2026-12-16",
       "qty": 9.0,
@@ -901,7 +892,20 @@
       "entry_notional": 7165.54,
       "current_price": 843.74,
       "unrealized_pl": 428.120001,
-      "unrealized_pct": 5.975
+      "unrealized_pct": 5.975,
+      "exit_price": 851.2033,
+      "closed_at": "2026-12-17T20:55:32.087434Z",
+      "exit_reason": "take-profit hit (+7.0%)",
+      "pnl": 495.29,
+      "return_pct": 6.912,
+      "spy_exit": 719.07,
+      "spy_return_pct": 3.913,
+      "alpha_pct": 2.999,
+      "days_held": 2,
+      "learned": true,
+      "learning_notes": [
+        "Benzinga via Alpaca News: trust 0.42 -> 0.46 (beat the S&P 500 by 3.00% on MU)"
+      ]
     },
     {
       "id": "T1216-CRTO-39500",
@@ -942,9 +946,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.495,
-      "unrealized_pl": 23.0,
-      "unrealized_pct": 0.47400000000000003
+      "current_price": 26.47,
+      "unrealized_pl": 18.4,
+      "unrealized_pct": 0.379
     }
   ],
   "sources": [
@@ -992,9 +996,9 @@
       "name": "Benzinga via Alpaca News",
       "kind": "Financial newswire (secondary)",
       "prior": 0.55,
-      "trust": 0.4230769230769231,
-      "trades": 2,
-      "wins": 0,
+      "trust": 0.46427295887997333,
+      "trades": 3,
+      "wins": 1,
       "losses": 2,
       "history": [
         {
@@ -1012,6 +1016,14 @@
           "alpha_pct": -5.304,
           "trust_before": 0.4783,
           "trust_after": 0.4231
+        },
+        {
+          "t": "2026-12-17T21:11:26Z",
+          "trade": "T1216-MU-31694",
+          "symbol": "MU",
+          "alpha_pct": 2.999,
+          "trust_before": 0.4231,
+          "trust_after": 0.4643
         }
       ]
     },
@@ -1086,13 +1098,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-16T23:09:43Z",
-        "phase": "after",
-        "seconds": 2.3,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-16T23:25:36Z",
         "phase": "after",
@@ -1260,6 +1265,13 @@
         "seconds": 17.3,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T21:11:27Z",
+        "phase": "after",
+        "seconds": 2.8,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1343,7 +1355,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T20:39:53Z",
+    "inbox_checked_at": "2026-12-17T21:11:25Z",
     "ignored_emails": 88
   },
   "quote": {
@@ -2076,26 +2088,20 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 717.57,
-      "change_pct": 3.08,
+      "price": 719.07,
+      "change_pct": 3.3,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 665.26,
-      "change_pct": 4.11,
+      "price": 667.55,
+      "change_pct": 4.46,
       "held": false
     },
     {
       "symbol": "CRTO",
-      "price": 26.5,
-      "change_pct": -0.06,
-      "held": true
-    },
-    {
-      "symbol": "MU",
-      "price": 843.59,
-      "change_pct": 5.31,
+      "price": 26.46,
+      "change_pct": -0.19,
       "held": true
     }
   ],
@@ -2131,31 +2137,11 @@
       "by_purpose": {
         "news_evaluation": 0.123574
       },
-      "runs": 22,
-      "actions_minutes": 6.23
+      "runs": 23,
+      "actions_minutes": 6.28
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T19:50:07Z",
-      "phase": "intraday",
-      "items_read": 6,
-      "stocks_assessed": 1,
-      "top": [
-        {
-          "symbol": "AIN",
-          "action": "avoid",
-          "score": 0.015,
-          "reason": "Albany Innovative Materials filed an SEC Form 8-K on December 16, 2026, reporting a leadership update under Item 5.02. Executive and director changes are routine corporate governance events that typically lack short-term market-moving momentum. Without detaile",
-          "source": "sec_8k"
-        }
-      ],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 6 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: AIN at 0.01 \u2014 Albany Innovative Materials filed an SEC Form 8-K on December 16, 2026, reporting a leadership update under Item 5.02. Executive and director changes are routine corporate governance events that typically lack short-term",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T20:35:19Z",
       "phase": "close",
@@ -2804,6 +2790,18 @@
     {
       "t": "2026-12-17T20:40:10Z",
       "phase": "close",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T21:11:27Z",
+      "phase": "after",
       "items_read": 0,
       "stocks_assessed": 0,
       "top": [],
