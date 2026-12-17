@@ -1,5 +1,65 @@
 [
   {
+    "id": "alp-146736001",
+    "t": "2026-12-17T18:02:25Z",
+    "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
+    "symbol": "AAL",
+    "verdict": "avoid",
+    "score": 0.019,
+    "change_pct": -0.29,
+    "note": "The cited Benzinga news item from Dec 17, 2026 (alp-146736001) describes a restructuring deal between Grangex and Anglo American. This news item is misattributed to American Airlines Group (AAL) and p"
+  },
+  {
+    "id": "alp-146736000",
+    "t": "2026-12-17T18:02:16Z",
+    "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126",
+    "symbol": "WTW",
+    "verdict": "avoid",
+    "score": 0.0635,
+    "change_pct": -0.15,
+    "note": "Jefferies raised its price target for Willis Towers Watson to $436 from $401 while maintaining a Buy rating (alp-146736000, Benzinga, Dec 17, 2026). Incremental price target tweaks without a rating up"
+  },
+  {
+    "id": "alp-146735999",
+    "t": "2026-12-17T18:02:02Z",
+    "headline": "Richemont High-End Segment Shows Growth in November Swiss Watch Export Data",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.milanofinanza.it/fashion/gli-stati-uniti-trainano-l-export-dell-orologeria-svizzera-16-202612171146549730",
+    "symbol": "CFR",
+    "verdict": "avoid",
+    "score": 0.074,
+    "change_pct": 1.62,
+    "note": "Benzinga reported on Dec 17, 2026 (alp-146735999) that Swiss watch export data for November showed growth in Richemont's high-end segment. Monthly macroeconomic export data provides weak short-term ca"
+  },
+  {
+    "id": "alp-146734545",
+    "t": "2026-12-17T18:01:37Z",
+    "headline": "Vodafone Greece Outlines 2027 Strategic Investment Plans",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.euro2day.gr/news/enterprises/article/2385328/vodafone-exagora-sto-ict-oloklhronetai-to-due-dili.html",
+    "symbol": "VOD",
+    "verdict": "avoid",
+    "score": 0.0508,
+    "change_pct": 2.25,
+    "note": "Vodafone Greece outlined strategic investment priorities for 2027 in a report published by Benzinga on Dec 17, 2026 (alp-146734545). Multi-year capital plans by a regional operating subsidiary are rou"
+  },
+  {
+    "id": "alp-146734544",
+    "t": "2026-12-17T18:01:35Z",
+    "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
+    "symbol": "SNY",
+    "verdict": "avoid",
+    "score": 0.0508,
+    "change_pct": -0.35,
+    "note": "Sanofi signed a six-year API supply contract with EUROAPI on Dec 17, 2026 (alp-146734544, Benzinga). Given EUROAPI is a former spinoff of Sanofi, maintaining an ongoing supply agreement represents sta"
+  },
+  {
     "id": "alp-146692808",
     "t": "2026-12-17T17:32:17Z",
     "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
@@ -1378,65 +1438,5 @@
     "score": 0.0143,
     "change_pct": 1.31,
     "note": "Meta introduced safety features including scroll break reminders on Instagram and Facebook on Dec 16, 2026, per Benzinga. Safety enhancements are compliance-focused and offer no near-term earnings cat"
-  },
-  {
-    "id": "alp-145611673",
-    "t": "2026-12-16T16:02:12Z",
-    "headline": "Erste Group Downgrades Ross Stores, Inc. to Hold",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.streetinsider.com/Analyst+Comments//27481027.html",
-    "symbol": "ROST",
-    "verdict": "avoid",
-    "score": 0.0383,
-    "change_pct": 2.31,
-    "note": "Erste Group downgraded Ross Stores to Hold on Dec 16, 2026, as reported by Benzinga. Brokerage downgrades generally discourage short-term buyers."
-  },
-  {
-    "id": "alp-145611672",
-    "t": "2026-12-16T16:02:09Z",
-    "headline": "Baird Adjusts Price Target on McKesson to $1,228 From $1,225",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.marketscreener.com/news/baird-adjusts-price-target-on-mckesson-to-1-228-from-1-225-ce7850dcd88cf524",
-    "symbol": "MCK",
-    "verdict": "avoid",
-    "score": 0.0072,
-    "change_pct": 0.42,
-    "note": "Baird raised McKesson's price target from $1,225 to $1,228 on Dec 16, 2026, via Benzinga. A $3 adjustment on a $1000+ stock is negligible and lacks trade momentum."
-  },
-  {
-    "id": "alp-145611671",
-    "t": "2026-12-16T16:02:05Z",
-    "headline": "Royal Caribbean Group Announces New Celebrity Cruises 'Nirvana Series' Ship Class",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.prnewswire.com/news-releases/following-the-award-winning-edge-series-celebrity-cruises-unveils-nirvana-its-most-revolutionary-ship-class-yet-302969247.html",
-    "symbol": "RCL",
-    "verdict": "avoid",
-    "score": 0.0335,
-    "change_pct": -0.57,
-    "note": "Royal Caribbean contracted to build two new Celebrity Cruises vessels on Dec 16, 2026, per Benzinga. Long-term fleet expansions represent multi-year capex commitment rather than immediate share driver"
-  },
-  {
-    "id": "alp-145611670",
-    "t": "2026-12-16T16:02:02Z",
-    "headline": "Manulife John Hancock Investments Launches Disciplined Value Mid Cap Select ETF",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.prnewswire.com/news-releases/financial-services-latest-news/banking-financial-services-list/",
-    "symbol": "MFC",
-    "verdict": "avoid",
-    "score": 0.0143,
-    "change_pct": 0.43,
-    "note": "Manulife John Hancock Investments launched an actively managed mid-cap ETF on Dec 16, 2026, according to Benzinga. Standard ETF launches do not materially impact parent earnings in the near term."
-  },
-  {
-    "id": "alp-145610642",
-    "t": "2026-12-16T16:01:59Z",
-    "headline": "U.S. Bank Named Inaugural Winner of AI Enterprise Innovation Award",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422636/0/en/u-s-bank-named-inaugural-winner-of-quantum-metric-s-ai-enterprise-innovation-award.html",
-    "symbol": "USB",
-    "verdict": "avoid",
-    "score": 0.0383,
-    "change_pct": 0.14,
-    "note": "U.S. Bank was named the inaugural winner of Quantum Metric's AI Enterprise Innovation Award on December 16, 2026, according to Benzinga. This recognition highlights digital customer experience integra"
   }
 ]
