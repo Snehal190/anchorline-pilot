@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:31:35Z",
+  "generated_at": "2026-12-17T15:31:33Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99484.13,
+    "equity": 99501.67,
     "cash": 87154.47,
     "start": 100000.0,
-    "return_pct": -0.515869999999996,
-    "pnl": -515.8699999999953,
-    "positions_value": 12329.660000000003,
-    "cash_pct": 87.6064051623108,
+    "return_pct": -0.4983300000000024,
+    "pnl": -498.33000000000175,
+    "positions_value": 12347.199999999997,
+    "cash_pct": 87.5909620411396,
     "status": "ACTIVE"
   },
   "stats": {
@@ -201,7 +201,11 @@
     },
     {
       "t": 1797517800,
-      "equity": 99375.79
+      "equity": 99397.87
+    },
+    {
+      "t": 1797521400,
+      "equity": 99499.15
     }
   ],
   "snapshots": [
@@ -435,6 +439,13 @@
       "cash": 87154.47,
       "spy": 706.14,
       "phase": "open"
+    },
+    {
+      "t": "2026-12-17T15:31:33Z",
+      "equity": 99501.67,
+      "cash": 87154.47,
+      "spy": 711.755,
+      "phase": "open"
     }
   ],
   "spy_series": [
@@ -569,6 +580,10 @@
     {
       "t": "2026-12-17T14:31:35Z",
       "spy": 706.14
+    },
+    {
+      "t": "2026-12-17T15:31:33Z",
+      "spy": 711.755
     }
   ],
   "positions": [
@@ -576,21 +591,21 @@
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.4601,
-      "market_value": 4868.6584,
-      "unrealized_pl": 16.5784,
-      "unrealized_pct": 0.34199999999999997,
-      "weight_pct": 4.893904585585661
+      "price": 26.53,
+      "market_value": 4881.52,
+      "unrealized_pl": 29.44,
+      "unrealized_pct": 0.607,
+      "weight_pct": 4.905967909885332
     },
     {
       "symbol": "MU",
       "qty": 9.0,
       "avg_entry": 796.171111,
-      "price": 828.9795,
-      "market_value": 7460.8155,
-      "unrealized_pl": 295.275501,
-      "unrealized_pct": 4.1209999999999996,
-      "weight_pct": 7.499503187091247
+      "price": 829.52,
+      "market_value": 7465.68,
+      "unrealized_pl": 300.140001,
+      "unrealized_pct": 4.189,
+      "weight_pct": 7.503070048975058
     }
   ],
   "trades": [
@@ -765,9 +780,9 @@
       "entry_price": 796.171111,
       "opened_at": "2026-12-16T14:36:49.396067992Z",
       "entry_notional": 7165.54,
-      "current_price": 823.905,
-      "unrealized_pl": 249.605001,
-      "unrealized_pct": 3.483
+      "current_price": 829.22,
+      "unrealized_pl": 297.440001,
+      "unrealized_pct": 4.151
     },
     {
       "id": "T1216-CRTO-39500",
@@ -808,9 +823,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.47,
-      "unrealized_pl": 18.4,
-      "unrealized_pct": 0.379
+      "current_price": 26.53,
+      "unrealized_pl": 29.44,
+      "unrealized_pct": 0.607
     }
   ],
   "sources": [
@@ -952,13 +967,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-16T15:59:20Z",
-        "phase": "intraday",
-        "seconds": 2.8,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-16T16:19:59Z",
         "phase": "intraday",
@@ -1126,6 +1134,13 @@
         "seconds": 42.6,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-17T15:31:33Z",
+        "phase": "open",
+        "seconds": 3.2,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1209,7 +1224,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T14:30:53Z",
+    "inbox_checked_at": "2026-12-17T15:31:30Z",
     "ignored_emails": 87
   },
   "quote": {
@@ -1219,60 +1234,180 @@
   },
   "news_feed": [
     {
-      "id": "sec-f83d5de4d6b9bf9f",
-      "t": "2026-12-17T14:29:40Z",
-      "headline": "MICROVISION, INC. filed an 8-K: Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226057156/0001493152-26-057156-index.htm",
-      "symbol": "MVIS",
+      "id": "alp-146495023",
+      "t": "2026-12-17T15:03:39Z",
+      "headline": "Goldman Sachs Upgrades Dr. Sulaiman Al Habib Medical Services Group to Buy",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/dr-sulaiman-al-habib-medical-services-group-company-von-goldman-sachs-zum-kaufen-aufgeruestet-ce7850ddd880f321",
+      "symbol": "4013",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "sec-23568945a4eda8ad",
-      "t": "2026-12-17T14:29:39Z",
-      "headline": "Xtant Medical Holdings, Inc. filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1453593/000149315226057155/0001493152-26-057155-index.htm",
-      "symbol": "XTNT",
+      "id": "alp-146492506",
+      "t": "2026-12-17T15:01:42Z",
+      "headline": "HSBC Holdings plc Announces Share Repurchase and Cancellation",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/ja/news/post/1007889826/hsbc-holdings-00005-hk-repurchased-980000-shares-on-december-16",
+      "symbol": "HSBC",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "sec-186387cefe28358f",
-      "t": "2026-12-17T14:28:44Z",
-      "headline": "FG Communities Holdings Inc. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226057154/0001493152-26-057154-index.htm",
-      "symbol": "FGCPP",
+      "id": "alp-146492505",
+      "t": "2026-12-17T15:01:35Z",
+      "headline": "ACWA Power to Develop 100-MW Floating Solar Project in Indonesia",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70411171-realizing-new-asia-forum-s-us-dollar-194-billion-potential-011.htm",
+      "symbol": "2082",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "sec-ef3b25eb03eaf628",
-      "t": "2026-12-17T14:28:13Z",
-      "headline": "Glidelogic Corp. filed an 8-K: Item 5.03 (other); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1848672/000109690626002024/0001096906-26-002024-index.htm",
-      "symbol": "GDLG",
+      "id": "prn-08259a9e1e40d353",
+      "t": "2026-12-17T15:00:00Z",
+      "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Johnson Outdoors Inc. - JOUT",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-johnson-outdoors-inc---jout-302970389.html",
+      "symbol": "JOUT",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
       "note": ""
     },
     {
-      "id": "sec-e80c62a710a6f58b",
-      "t": "2026-12-17T14:25:13Z",
-      "headline": "8-K/A - BioRestorative Therapies, Inc. filed an 8-K: Item 4.02 (Non-reliance on prior financials); Item 9.01 (other)",
+      "id": "prn-cc0600c8c0fa1536",
+      "t": "2026-12-17T15:00:00Z",
+      "headline": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Madrigal Pharmaceuticals, Inc. - MDGL",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-madrigal-pharmaceuticals-inc---mdgl-302970354.html",
+      "symbol": "MDGL",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "prn-0174ec698e8db793",
+      "t": "2026-12-17T15:00:00Z",
+      "headline": "INVESTOR ALERT: Pomerantz Law Firm Reminds Investors with Losses on their Investment in Trip.com Group Limited of Class Action Lawsuit and Upcoming Deadlines - TCOM",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-tripcom-group-limited-of-class-action-lawsuit-and-upcoming-deadlines--tcom-302970301.html",
+      "symbol": "TCOM",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "prn-f27035d6ef0a83aa",
+      "t": "2026-12-17T15:00:00Z",
+      "headline": "Pomerantz Law Firm Announces the Filing of a Class Action Against lululemon athletica inc. and Certain Officers - LULU",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/pomerantz-law-firm-announces-the-filing-of-a-class-action-against-lululemon-athletica-inc-and-certain-officers--lulu-302970509.html",
+      "symbol": "LULU",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "sec-7aefd98c4e6b952f",
+      "t": "2026-12-17T14:43:26Z",
+      "headline": "STEEL DYNAMICS INC filed an 8-K: Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
       "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm",
-      "symbol": "BRTX",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022671/000110465926138146/0001104659-26-138146-index.htm",
+      "symbol": "STLD",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-146458592",
+      "t": "2026-12-17T14:34:08Z",
+      "headline": "BNP Paribas Adjusts Price Target on Xylem to $145 From $135",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-price-target-on-xylem-to-145-from-135-ce7850ddd88df620",
+      "symbol": "XYL",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-146458591",
+      "t": "2026-12-17T14:34:01Z",
+      "headline": "BNP Paribas Adjusts Teledyne Technologies Price Target to $790 From $780",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/bnp-paribas-adjusts-teledyne-technologies-price-target-to-790-from-780-ce7850ddd88df722",
+      "symbol": "TDY",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-146458590",
+      "t": "2026-12-17T14:34:01Z",
+      "headline": "Mizuho Adjusts Price Target on Kimco Realty to $26 From $23",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/mizuho-adjusts-price-target-on-kimco-realty-to-26-from-23-ce7850ddd98ef324",
+      "symbol": "KIM",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-146457336",
+      "t": "2026-12-17T14:33:57Z",
+      "headline": "Jefferies Adjusts Price Target for Brown & Brown",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-brown-brown-price-target-to-72-from-68-ce7850ddd88df125",
+      "symbol": "JEF",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-146457335",
+      "t": "2026-12-17T14:33:33Z",
+      "headline": "Morgan Stanley Adjusts WisdomTree Price Target to $23",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-wisdomtree-pt-to-23-from-25-maintains-equalweight-rating-ce7850ddd88ef120",
+      "symbol": "WT",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-146457334",
+      "t": "2026-12-17T14:33:10Z",
+      "headline": "Autonomous Research Downgrades Fidelity National Information Services to Neutral",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/autonomous-research-downgrades-fidelity-national-information-services-to-neutral-from-buy-28-price-ce7850ddd981fe24",
+      "symbol": "FIS",
+      "verdict": "not shortlisted",
+      "score": null,
+      "change_pct": null,
+      "note": ""
+    },
+    {
+      "id": "alp-146457333",
+      "t": "2026-12-17T14:33:09Z",
+      "headline": "Webull Expands Partnership with X to Integrate Real-Time Market Sentiment",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.prnewswire.com/news-releases/webull-expands-partnership-with-x-bringing-real-time-market-conversation-into-trading-platform-302970778.html",
+      "symbol": "BULL",
       "verdict": "not shortlisted",
       "score": null,
       "change_pct": null,
@@ -1291,18 +1426,6 @@
       "note": "Rocket Lab filed an 8-K on December 17, 2026, confirming the completion of its acquisition of Iridium Communications. Completion filings for previously announced acquisitions are largely administrativ"
     },
     {
-      "id": "sec-6e7b0c8653bee2cf",
-      "t": "2026-12-17T14:18:23Z",
-      "headline": "INVO Fertility, Inc. filed an 8-K: Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/0001493152-26-057149-index.htm",
-      "symbol": "IVF",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
       "id": "sec-6942d69f0179d5e7",
       "t": "2026-12-17T14:17:36Z",
       "headline": "Iridium Communications Inc. filed an 8-K: Item 2.01 (Completed acquisition or disposal); Item 3.01 (Delisting notice); Item 3.03 (other); Item 5.01 (other); Item 5.02 (Director/officer change); Item 5.03 (other); Item 8.",
@@ -1315,18 +1438,6 @@
       "note": "Iridium filed an 8-K on December 17, 2026, confirming the completion of its acquisition by Rocket Lab and notice of delisting. As an acquired entity undergoing delisting, there is no tradeable short-t"
     },
     {
-      "id": "sec-7305a529abfcf5ef",
-      "t": "2026-12-17T14:15:31Z",
-      "headline": "MOBIX LABS, INC filed an 8-K: Item 7.01 (Regulation FD disclosure); Item 8.01 (Other events); Item 9.01 (other)",
-      "source": "SEC EDGAR 8-K filing",
-      "url": "https://www.sec.gov/Archives/edgar/data/1855467/000149315226057147/0001493152-26-057147-index.htm",
-      "symbol": "MOBXW",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
       "id": "sec-389d19b362033d3c",
       "t": "2026-12-17T14:12:07Z",
       "headline": "WOLFSPEED, INC. filed an 8-K: Item 1.01 (Entry into a material agreement); Item 3.02 (other); Item 8.01 (Other events); Item 9.01 (other)",
@@ -1337,102 +1448,6 @@
       "score": 0.18,
       "change_pct": 27.35,
       "note": "Wolfspeed filed an 8-K on December 17, 2026, disclosing a $600 million strategic collaboration with Micron Technology including $200 million in pre-funded warrants. While fundamentally positive, the s"
-    },
-    {
-      "id": "prn-8b18430a4787d3e8",
-      "t": "2026-12-17T14:07:00Z",
-      "headline": "Allstate Announces $5 Billion Share Repurchase Authorization",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/allstate-announces-5-billion-share-repurchase-authorization-302970849.html",
-      "symbol": "ALL",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-146426384",
-      "t": "2026-12-17T14:05:55Z",
-      "headline": "North American Niobium and Critical Minerals Corp. Announces Closing of Oversubscribed Flow-Through Financing",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://stockhouse.com/companies/bullboard?symbol=c.niob&postid=37205038",
-      "symbol": "NIOB",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-146426383",
-      "t": "2026-12-17T14:05:22Z",
-      "headline": "JasperX Launches MCP Server for AI-Integrated Product Data Management",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://ceo.ca/newsroom?id=2d74476e490e",
-      "symbol": "JSPX",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-146426382",
-      "t": "2026-12-17T14:05:14Z",
-      "headline": "Anteros Metals Inc. Announces Winter Drilling Program at Havens Steady Property",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.newsfilecorp.com/release/329013/Anteros-Advances-Plans-for-1000Metre-Winter-Drill-Program-at-Havens-Steady-Polymetallic-VMS-Property-Newfoundland",
-      "symbol": "ANT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-146426381",
-      "t": "2026-12-17T14:05:14Z",
-      "headline": "Exclusivity Period Ends for Ocean Power Technologies and Nauticus Robotics",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/ocean-power-technologies-continues-strategic-review-as-exclusivity-with-nauticus-robotics-ends-ce7850dfdd8df722",
-      "symbol": "KITT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-146426380",
-      "t": "2026-12-17T14:05:14Z",
-      "headline": "Nauticus Robotics Announces Strategic Initiative to Unlock Technology Value",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/nauticus-robotics-announces-strategic-initiative-to-unlock-technology-value-and-accelerate-offshore-services-growth-302968442.html",
-      "symbol": "KITT",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-146426379",
-      "t": "2026-12-17T14:05:11Z",
-      "headline": "Co-Diagnostics CEO to Host Virtual Fireside Chat on India Commercial Launch",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.moomoo.com/ja/news/post/1007794148/co-diagnostics-to-participate-in-virtual-fireside-chat-on-december",
-      "symbol": "CODX",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
-    },
-    {
-      "id": "alp-146426378",
-      "t": "2026-12-17T14:05:11Z",
-      "headline": "FF EAI Robotics Ecosystem Inc. Receives Executive Investment",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://robot24.com/ffr-raises-modest-funding-from-executives-as-challenges-persist",
-      "symbol": "FFAI",
-      "verdict": "not shortlisted",
-      "score": null,
-      "change_pct": null,
-      "note": ""
     },
     {
       "id": "alp-146384503",
@@ -1942,14 +1957,14 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 706.14,
-      "change_pct": 1.44,
+      "price": 711.75,
+      "change_pct": 2.25,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 651.87,
-      "change_pct": 2.01,
+      "price": 658.68,
+      "change_pct": 3.08,
       "held": false
     },
     {
@@ -1960,8 +1975,8 @@
     },
     {
       "symbol": "MU",
-      "price": 828.54,
-      "change_pct": 3.43,
+      "price": 829.23,
+      "change_pct": 3.52,
       "held": true
     }
   ],
@@ -1997,23 +2012,11 @@
       "by_purpose": {
         "news_evaluation": 0.014774
       },
-      "runs": 12,
-      "actions_minutes": 1.33
+      "runs": 13,
+      "actions_minutes": 1.38
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T14:52:36Z",
-      "phase": "open",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": null,
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T14:53:35Z",
       "phase": "open",
@@ -2713,6 +2716,18 @@
       "bought": [],
       "quiet_reason": "Read 465 items and assessed 7 stocks. None cleared the bar (score \u2265 0.30). Closest: WOLF at 0.18 \u2014 Wolfspeed filed an 8-K on December 17, 2026, disclosing a $600 million strategic collaboration with Micron Technology including $200 million in pre-funded warrants. While fundamentally positive, the stock has already sur",
       "market_note": "Evaluated 7 candidate stock events. All evaluated events represent either already-priced-in moves, routine filings, or minor catalysts unlikely to yield 1-3 day outperformance.",
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-17T15:31:33Z",
+      "phase": "open",
+      "items_read": 177,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 177 news items and filings; none was about a liquid, tradable US stock with a material event (45 removed by price/liquidity filters).",
+      "market_note": null,
       "risk_actions": []
     }
   ],
