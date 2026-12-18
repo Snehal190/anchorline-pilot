@@ -468,6 +468,13 @@
       "seconds": 18.6,
       "placed": 0,
       "emails": 0
+    },
+    {
+      "t": "2026-12-18T21:07:14Z",
+      "phase": "after",
+      "seconds": 2.0,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [
@@ -533,6 +540,13 @@
       "ok": true,
       "channel": "gmail",
       "detail": "<179760542582.2126.10285504051092561194@anchorline.pilot>"
+    },
+    {
+      "t": "2026-12-18T21:07:14Z",
+      "subject": "Anchorline pilot \u00b7 FINAL \u00b7 Fri 18 Dec \u00b7 1 bought, 2 sold \u00b7 portfolio -0.10%",
+      "ok": true,
+      "channel": "gmail",
+      "detail": "<179762803367.2304.791360524986901395@anchorline.pilot>"
     }
   ],
   "last_news_scan": "2026-12-18T16:19:52Z",
@@ -620,5 +634,6 @@
   ],
   "report_day": "2026-12-18",
   "last_report_at": "2026-12-18T14:50:26Z",
-  "protection_mode": false
+  "protection_mode": false,
+  "final_report_at": "2026-12-18T21:07:14Z"
 }

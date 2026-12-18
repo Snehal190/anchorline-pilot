@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:38:09Z",
+  "generated_at": "2026-12-18T21:07:14Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -701,6 +701,13 @@
       "cash": 99904.8,
       "spy": 726.9,
       "phase": "close"
+    },
+    {
+      "t": "2026-12-18T21:07:14Z",
+      "equity": 99904.8,
+      "cash": 99904.8,
+      "spy": 727.31,
+      "phase": "after"
     }
   ],
   "spy_series": [
@@ -963,6 +970,10 @@
     {
       "t": "2026-12-18T20:38:09Z",
       "spy": 726.9
+    },
+    {
+      "t": "2026-12-18T21:07:14Z",
+      "spy": 727.31
     }
   ],
   "positions": [],
@@ -1457,13 +1468,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-17T19:18:29Z",
-        "phase": "intraday",
-        "seconds": 90.3,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-17T20:02:18Z",
         "phase": "close",
         "seconds": 17.2,
@@ -1630,6 +1634,13 @@
         "seconds": 18.6,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T21:07:14Z",
+        "phase": "after",
+        "seconds": 2.0,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1695,6 +1706,13 @@
         "ok": true,
         "channel": "gmail",
         "detail": "<179760542582.2126.10285504051092561194@anchorline.pilot>"
+      },
+      {
+        "t": "2026-12-18T21:07:14Z",
+        "subject": "Anchorline pilot \u00b7 FINAL \u00b7 Fri 18 Dec \u00b7 1 bought, 2 sold \u00b7 portfolio -0.10%",
+        "ok": true,
+        "channel": "gmail",
+        "detail": "<179762803367.2304.791360524986901395@anchorline.pilot>"
       }
     ],
     "errors": [
@@ -1720,7 +1738,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T20:37:51Z",
+    "inbox_checked_at": "2026-12-18T21:07:13Z",
     "ignored_emails": 91
   },
   "quote": {
@@ -2453,14 +2471,14 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 726.9,
-      "change_pct": 1.09,
+      "price": 727.31,
+      "change_pct": 1.15,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 676.44,
-      "change_pct": 1.33,
+      "price": 677.57,
+      "change_pct": 1.5,
       "held": false
     }
   ],
@@ -2535,80 +2553,11 @@
         "news_evaluation": 0.072549,
         "email_reading": 0.00223
       },
-      "runs": 16,
-      "actions_minutes": 3.94
+      "runs": 17,
+      "actions_minutes": 3.97
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T17:02:17Z",
-      "phase": "intraday",
-      "items_read": 72,
-      "stocks_assessed": 9,
-      "top": [
-        {
-          "symbol": "BBVA",
-          "action": "avoid",
-          "score": 0.0846,
-          "reason": "On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expected regulatory approval is unlikely to spark immediate short-",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "KD",
-          "action": "avoid",
-          "score": 0.0825,
-          "reason": "Kyndryl issued a press release via PR Newswire on Dec 17, 2026, announcing early adoption of SAP's in-application AI for enterprise operations. Early technology adoption and internal workflow modernization announcements rarely translate into near-term revenue ",
-          "source": "prnewswire"
-        },
-        {
-          "symbol": "AZN",
-          "action": "avoid",
-          "score": 0.0635,
-          "reason": "Barclays raised AstraZeneca's price target modestly from $218.11 to $223.41 on Dec 17, 2026, while Moody's affirmed credit ratings following the Rhythm Pharmaceuticals acquisition. These routine analyst target tweaks and credit rating affirmations do not prese",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "TT",
-          "action": "avoid",
-          "score": 0.0423,
-          "reason": "On Dec 17, 2026, joint venture METUS announced the launch of the ComfortFLEX program to integrate residential heat pumps into utility flexibility programs. This is an incremental product marketing initiative unlikely to trigger a material short-term stock rall",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "ABG",
-          "action": "avoid",
-          "score": 0.0,
-          "reason": "The news on Dec 17, 2026, from Benzinga reports on broker ABG Sundal Collier raising its price target on Himalaya Shipping, which is misattributed to US ticker ABG (Asbury Automotive Group). The event is entirely irrelevant to Asbury Automotive Group.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "BILL",
-          "action": "avoid",
-          "score": 0.0,
-          "reason": "The Benzinga item from Dec 17, 2026, details Danske Bank raising its price target on Swedish paper company Billerud, misattributed to US fintech company BILL Holdings. The news has no fundamental bearing on BILL Holdings.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "PEP",
-          "action": "avoid",
-          "score": 0.0,
-          "reason": "The Dec 17, 2026, news reported by Benzinga concerns Polish energy firm Polenergia (Warsaw ticker PEP) signing an agreement with \u017babka Polska, which has been misfiled under US beverage company PepsiCo (PEP). It contains no operational relevance for PepsiCo.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "ACAD",
-          "action": "avoid",
-          "score": 0.0,
-          "reason": "The Benzinga report from Dec 17, 2026, discusses Swedish education provider AcadeMedia acquiring two Norwegian preschools, misattributed to ACAD (Acadia Pharmaceuticals). The acquisition has no connection to Acadia Pharmaceuticals.",
-          "source": "benzinga"
-        }
-      ],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 72 items and assessed 9 stocks. None cleared the bar (score \u2265 0.30). Closest: BBVA at 0.08 \u2014 On Dec 17, 2026, Benzinga reported that BBVA and Banco Santander received ECB approval to apply the 'Danish compromise' regulatory treatment to insurance holdings. While capital-efficient, this expected regulatory approv",
-      "market_note": "Evaluated 9 candidate stocks. No high-conviction long opportunities were identified due to ticker misattributions in international news feeds and routine corporate/analyst updates lacking strong short-term catalysts.",
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T17:12:29Z",
       "phase": "intraday",
@@ -3231,6 +3180,18 @@
         "CCL: sold at holding limit",
         "CRTO: sold at holding limit"
       ]
+    },
+    {
+      "t": "2026-12-18T21:07:14Z",
+      "phase": "after",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
     }
   ],
   "families": [
