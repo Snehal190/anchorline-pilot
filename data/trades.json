@@ -212,7 +212,7 @@
     "id": "T1216-CRTO-39500",
     "symbol": "CRTO",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "created_at": "2026-12-16T16:45:00Z",
     "entry_date": "2026-12-16",
     "qty": 184.0,
@@ -254,15 +254,29 @@
     "entry_price": 26.37,
     "opened_at": "2026-12-16T16:45:01.525039809Z",
     "entry_notional": 4852.08,
-    "current_price": 26.495,
-    "unrealized_pl": 23.0,
-    "unrealized_pct": 0.47400000000000003
+    "current_price": 26.485,
+    "unrealized_pl": 21.16,
+    "unrealized_pct": 0.436,
+    "exit_reason": "holding limit: 3 trading day(s) / pilot ends",
+    "exit_order_id": "4f85e703-da66-49d8-9580-69375d84d512",
+    "exit_price": 26.48,
+    "closed_at": "2026-12-18T20:37:53.885814565Z",
+    "pnl": 20.24,
+    "return_pct": 0.417,
+    "spy_exit": 726.9,
+    "spy_return_pct": 5.066,
+    "alpha_pct": -4.649,
+    "days_held": 3,
+    "learned": true,
+    "learning_notes": [
+      "Benzinga via Alpaca News: trust 0.46 -> 0.42 (lagged the S&P 500 by 4.65% on CRTO)"
+    ]
   },
   {
     "id": "T1218-CCL-5427",
     "symbol": "CCL",
     "side": "long",
-    "status": "open",
+    "status": "closed",
     "created_at": "2026-12-18T14:50:27Z",
     "entry_date": "2026-12-18",
     "qty": 143.0,
@@ -313,12 +327,27 @@
     "entry_price": 30.333105,
     "opened_at": "2026-12-18T14:50:31.024541168Z",
     "entry_notional": 4883.63,
-    "current_price": 31.395,
-    "unrealized_pl": 151.850985,
-    "unrealized_pct": 3.501,
+    "current_price": 31.73,
+    "unrealized_pl": 199.755985,
+    "unrealized_pct": 4.605,
     "notes": [
       "2026-12-18: trimmed 18 shares, weight was 5.1%"
     ],
-    "stop_raised": true
+    "stop_raised": true,
+    "exit_reason": "holding limit: 3 trading day(s) / pilot ends",
+    "exit_order_id": "d2d6089d-7763-412a-8ac8-1ccf67ad8ef1",
+    "exit_price": 31.6831,
+    "closed_at": "2026-12-18T20:37:55.368635Z",
+    "pnl": 193.05,
+    "return_pct": 4.451,
+    "spy_exit": 726.9,
+    "spy_return_pct": 1.109,
+    "alpha_pct": 3.342,
+    "days_held": 1,
+    "learned": true,
+    "learning_notes": [
+      "PR Newswire: trust 0.55 -> 0.60 (beat the S&P 500 by 3.34% on CCL)",
+      "SEC EDGAR 8-K filing: trust 0.50 -> 0.54 (beat the S&P 500 by 3.34% on CCL)"
+    ]
   }
 ]

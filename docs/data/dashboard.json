@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:22:43Z",
+  "generated_at": "2026-12-18T20:38:09Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,22 +7,22 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99859.66,
-    "cash": 90496.52,
+    "equity": 99904.8,
+    "cash": 99904.8,
     "start": 100000.0,
-    "return_pct": -0.14033999999999436,
-    "pnl": -140.3399999999965,
-    "positions_value": 9363.14,
-    "cash_pct": 90.6237013024078,
+    "return_pct": -0.09519999999999529,
+    "pnl": -95.19999999999709,
+    "positions_value": 0.0,
+    "cash_pct": 100.0,
     "status": "ACTIVE"
   },
   "stats": {
-    "completed": 3,
-    "open": 2,
-    "wins": 1,
-    "realized_pnl": -332.3,
-    "avg_return_pct": -1.198,
-    "avg_alpha_pct": -2.49,
+    "completed": 5,
+    "open": 0,
+    "wins": 3,
+    "realized_pnl": -119.01,
+    "avg_return_pct": 0.255,
+    "avg_alpha_pct": -1.755,
     "best": {
       "id": "T1216-MU-31694",
       "symbol": "MU",
@@ -236,6 +236,14 @@
     {
       "t": 1797618600,
       "equity": 99870.79
+    },
+    {
+      "t": 1797622200,
+      "equity": 99856.23
+    },
+    {
+      "t": 1797625800,
+      "equity": 99883.76
     }
   ],
   "snapshots": [
@@ -686,6 +694,13 @@
       "cash": 90496.52,
       "spy": 725.77,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-18T20:38:09Z",
+      "equity": 99904.8,
+      "cash": 99904.8,
+      "spy": 726.9,
+      "phase": "close"
     }
   ],
   "spy_series": [
@@ -944,30 +959,13 @@
     {
       "t": "2026-12-18T19:22:43Z",
       "spy": 725.77
-    }
-  ],
-  "positions": [
-    {
-      "symbol": "CCL",
-      "qty": 143.0,
-      "avg_entry": 30.333105,
-      "price": 31.385,
-      "market_value": 4488.055,
-      "unrealized_pl": 150.420985,
-      "unrealized_pct": 3.4680000000000004,
-      "weight_pct": 4.494362388175565
     },
     {
-      "symbol": "CRTO",
-      "qty": 184.0,
-      "avg_entry": 26.37,
-      "price": 26.495,
-      "market_value": 4875.08,
-      "unrealized_pl": 23.0,
-      "unrealized_pct": 0.47400000000000003,
-      "weight_pct": 4.8819313023897735
+      "t": "2026-12-18T20:38:09Z",
+      "spy": 726.9
     }
   ],
+  "positions": [],
   "trades": [
     {
       "id": "T1216-NGVT-31505",
@@ -1161,7 +1159,7 @@
       "id": "T1216-CRTO-39500",
       "symbol": "CRTO",
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "created_at": "2026-12-16T16:45:00Z",
       "entry_date": "2026-12-16",
       "qty": 184.0,
@@ -1196,15 +1194,29 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.495,
-      "unrealized_pl": 23.0,
-      "unrealized_pct": 0.47400000000000003
+      "current_price": 26.485,
+      "unrealized_pl": 21.16,
+      "unrealized_pct": 0.436,
+      "exit_reason": "holding limit: 3 trading day(s) / pilot ends",
+      "exit_order_id": "4f85e703-da66-49d8-9580-69375d84d512",
+      "exit_price": 26.48,
+      "closed_at": "2026-12-18T20:37:53.885814565Z",
+      "pnl": 20.24,
+      "return_pct": 0.417,
+      "spy_exit": 726.9,
+      "spy_return_pct": 5.066,
+      "alpha_pct": -4.649,
+      "days_held": 3,
+      "learned": true,
+      "learning_notes": [
+        "Benzinga via Alpaca News: trust 0.46 -> 0.42 (lagged the S&P 500 by 4.65% on CRTO)"
+      ]
     },
     {
       "id": "T1218-CCL-5427",
       "symbol": "CCL",
       "side": "long",
-      "status": "open",
+      "status": "closed",
       "created_at": "2026-12-18T14:50:27Z",
       "entry_date": "2026-12-18",
       "qty": 143.0,
@@ -1248,13 +1260,28 @@
       "entry_price": 30.333105,
       "opened_at": "2026-12-18T14:50:31.024541168Z",
       "entry_notional": 4883.63,
-      "current_price": 31.395,
-      "unrealized_pl": 151.850985,
-      "unrealized_pct": 3.501,
+      "current_price": 31.73,
+      "unrealized_pl": 199.755985,
+      "unrealized_pct": 4.605,
       "notes": [
         "2026-12-18: trimmed 18 shares, weight was 5.1%"
       ],
-      "stop_raised": true
+      "stop_raised": true,
+      "exit_reason": "holding limit: 3 trading day(s) / pilot ends",
+      "exit_order_id": "d2d6089d-7763-412a-8ac8-1ccf67ad8ef1",
+      "exit_price": 31.6831,
+      "closed_at": "2026-12-18T20:37:55.368635Z",
+      "pnl": 193.05,
+      "return_pct": 4.451,
+      "spy_exit": 726.9,
+      "spy_return_pct": 1.109,
+      "alpha_pct": 3.342,
+      "days_held": 1,
+      "learned": true,
+      "learning_notes": [
+        "PR Newswire: trust 0.55 -> 0.60 (beat the S&P 500 by 3.34% on CCL)",
+        "SEC EDGAR 8-K filing: trust 0.50 -> 0.54 (beat the S&P 500 by 3.34% on CCL)"
+      ]
     }
   ],
   "sources": [
@@ -1263,9 +1290,9 @@
       "name": "SEC EDGAR 8-K filing",
       "kind": "Regulator filing (primary)",
       "prior": 0.65,
-      "trust": 0.5,
-      "trades": 2,
-      "wins": 0,
+      "trust": 0.5394643616267535,
+      "trades": 3,
+      "wins": 1,
       "losses": 2,
       "history": [
         {
@@ -1283,6 +1310,14 @@
           "alpha_pct": -5.304,
           "trust_before": 0.5652,
           "trust_after": 0.5
+        },
+        {
+          "t": "2026-12-18T20:38:09Z",
+          "trade": "T1218-CCL-5427",
+          "symbol": "CCL",
+          "alpha_pct": 3.342,
+          "trust_before": 0.5,
+          "trust_after": 0.5395
         }
       ]
     },
@@ -1291,21 +1326,30 @@
       "name": "PR Newswire",
       "kind": "Company press release (primary)",
       "prior": 0.55,
-      "trust": 0.55,
-      "trades": 0,
-      "wins": 0,
+      "trust": 0.5951052726291164,
+      "trades": 1,
+      "wins": 1,
       "losses": 0,
-      "history": []
+      "history": [
+        {
+          "t": "2026-12-18T20:38:09Z",
+          "trade": "T1218-CCL-5427",
+          "symbol": "CCL",
+          "alpha_pct": 3.342,
+          "trust_before": 0.55,
+          "trust_after": 0.5951
+        }
+      ]
     },
     {
       "id": "benzinga",
       "name": "Benzinga via Alpaca News",
       "kind": "Financial newswire (secondary)",
       "prior": 0.55,
-      "trust": 0.46427295887997333,
-      "trades": 3,
+      "trust": 0.41934235144841825,
+      "trades": 4,
       "wins": 1,
-      "losses": 2,
+      "losses": 3,
       "history": [
         {
           "t": "2026-12-16T15:34:05Z",
@@ -1330,6 +1374,14 @@
           "alpha_pct": 2.999,
           "trust_before": 0.4231,
           "trust_after": 0.4643
+        },
+        {
+          "t": "2026-12-18T20:38:08Z",
+          "trade": "T1216-CRTO-39500",
+          "symbol": "CRTO",
+          "alpha_pct": -4.649,
+          "trust_before": 0.4643,
+          "trust_after": 0.4193
         }
       ]
     },
@@ -1404,13 +1456,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-17T18:32:08Z",
-        "phase": "intraday",
-        "seconds": 21.1,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-17T19:18:29Z",
         "phase": "intraday",
@@ -1578,6 +1623,13 @@
         "seconds": 2.1,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T20:38:09Z",
+        "phase": "close",
+        "seconds": 18.6,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1668,8 +1720,8 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T19:22:42Z",
-    "ignored_emails": 90
+    "inbox_checked_at": "2026-12-18T20:37:51Z",
+    "ignored_emails": 91
   },
   "quote": {
     "text": "It's not whether you're right or wrong, but how much you make when right and lose when wrong.",
@@ -2401,27 +2453,15 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 725.77,
-      "change_pct": 0.93,
+      "price": 726.9,
+      "change_pct": 1.09,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 675.65,
-      "change_pct": 1.21,
+      "price": 676.44,
+      "change_pct": 1.33,
       "held": false
-    },
-    {
-      "symbol": "CCL",
-      "price": 31.39,
-      "change_pct": 6.97,
-      "held": true
-    },
-    {
-      "symbol": "CRTO",
-      "price": 26.5,
-      "change_pct": 0.13,
-      "held": true
     }
   ],
   "immutable": [
@@ -2495,80 +2535,11 @@
         "news_evaluation": 0.072549,
         "email_reading": 0.00223
       },
-      "runs": 15,
-      "actions_minutes": 3.63
+      "runs": 16,
+      "actions_minutes": 3.94
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T16:17:23Z",
-      "phase": "intraday",
-      "items_read": 59,
-      "stocks_assessed": 20,
-      "top": [
-        {
-          "symbol": "SEDG",
-          "action": "avoid",
-          "score": 0.1523,
-          "reason": "Morgan Stanley downgraded SolarEdge to Underweight with a $15 price target on December 17, 2026. Significant analyst downgrades present upside risk headwinds.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "SNPS",
-          "action": "avoid",
-          "score": 0.1396,
-          "reason": "Synopsys authorized a new $2.5 billion share repurchase program on December 17, 2026. While buybacks offer long-term capital support, shares jumped nearly 5% following the news, largely pricing in the immediate short-term catalyst.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "CRM",
-          "action": "avoid",
-          "score": 0.1354,
-          "reason": "Morgan Stanley cut its price target on Salesforce from $235 to $185 on December 17, 2026. Negative target reductions create persistent downside sentiment.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "RTX",
-          "action": "avoid",
-          "score": 0.11,
-          "reason": "Raytheon was awarded a $1.9 billion contract to supply Patriot defense systems to Germany on December 17, 2026. Multi-year defense awards are routine operations for defense primes like RTX and are typically priced in over extended periods.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "IBKR",
-          "action": "avoid",
-          "score": 0.11,
-          "reason": "Interactive Brokers announced the launch of 24/7 weekend trading for US stocks on December 17, 2026. While a strong platform addition, the stock surged 4.5% during the trading session, leaving it vulnerable to near-term profit taking.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "LRCX",
-          "action": "avoid",
-          "score": 0.1037,
-          "reason": "Susquehanna reduced Lam Research's price target from $475 to $435 on December 17, 2026. Despite the stock rising alongside broader semiconductor momentum, the specific news item is negative.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "CLBT",
-          "action": "avoid",
-          "score": 0.0888,
-          "reason": "Cellebrite announced the limited availability launch of Genesis On-Prem on December 17, 2026. Early-stage product availability announcements typically require several quarters to materialize into reported financial growth.",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "GLXY",
-          "action": "avoid",
-          "score": 0.0866,
-          "reason": "Galaxy Digital announced via PR Newswire on December 17, 2026, that ERCOT confirmed load classifications for its Caspian and Selene projects. Although power grid classification is positive, the stock is already up 13.6% since prior close, leaving substantial s",
-          "source": "prnewswire"
-        }
-      ],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 59 items and assessed 20 stocks. None cleared the bar (score \u2265 0.30). Closest: SEDG at 0.15 \u2014 Morgan Stanley downgraded SolarEdge to Underweight with a $15 price target on December 17, 2026. Significant analyst downgrades present upside risk headwinds.",
-      "market_note": "Evaluated all five candidate events. No clear, actionable buy opportunities were identified due to high pre-existing price moves, ticker mismatches, or immaterial partnership/pension announcements.",
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T17:02:17Z",
       "phase": "intraday",
@@ -3245,6 +3216,21 @@
       "quiet_reason": null,
       "market_note": null,
       "risk_actions": []
+    },
+    {
+      "t": "2026-12-18T20:38:09Z",
+      "phase": "close",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": [
+        "CCL: sold at holding limit",
+        "CRTO: sold at holding limit"
+      ]
     }
   ],
   "families": [

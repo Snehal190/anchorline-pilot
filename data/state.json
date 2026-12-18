@@ -461,6 +461,13 @@
       "seconds": 2.1,
       "placed": 0,
       "emails": 0
+    },
+    {
+      "t": "2026-12-18T20:38:09Z",
+      "phase": "close",
+      "seconds": 18.6,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [

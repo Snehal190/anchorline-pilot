@@ -3,12 +3,12 @@
     "name": "SEC EDGAR 8-K filing",
     "kind": "Regulator filing (primary)",
     "prior": 0.65,
-    "a": 6.5,
+    "a": 7.614,
     "b": 6.5,
-    "trades": 2,
-    "wins": 0,
+    "trades": 3,
+    "wins": 1,
     "losses": 2,
-    "sum_alpha": -10.468,
+    "sum_alpha": -7.126,
     "history": [
       {
         "t": "2026-12-16T15:34:05Z",
@@ -25,6 +25,14 @@
         "alpha_pct": -5.304,
         "trust_before": 0.5652,
         "trust_after": 0.5
+      },
+      {
+        "t": "2026-12-18T20:38:09Z",
+        "trade": "T1218-CCL-5427",
+        "symbol": "CCL",
+        "alpha_pct": 3.342,
+        "trust_before": 0.5,
+        "trust_after": 0.5395
       }
     ]
   },
@@ -32,24 +40,33 @@
     "name": "PR Newswire",
     "kind": "Company press release (primary)",
     "prior": 0.55,
-    "a": 5.5,
+    "a": 6.614,
     "b": 4.5,
-    "trades": 0,
-    "wins": 0,
+    "trades": 1,
+    "wins": 1,
     "losses": 0,
-    "sum_alpha": 0.0,
-    "history": []
+    "sum_alpha": 3.342,
+    "history": [
+      {
+        "t": "2026-12-18T20:38:09Z",
+        "trade": "T1218-CCL-5427",
+        "symbol": "CCL",
+        "alpha_pct": 3.342,
+        "trust_before": 0.55,
+        "trust_after": 0.5951
+      }
+    ]
   },
   "benzinga": {
     "name": "Benzinga via Alpaca News",
     "kind": "Financial newswire (secondary)",
     "prior": 0.55,
     "a": 6.499666666666666,
-    "b": 7.5,
-    "trades": 3,
+    "b": 9.0,
+    "trades": 4,
     "wins": 1,
-    "losses": 2,
-    "sum_alpha": -7.469,
+    "losses": 3,
+    "sum_alpha": -12.118,
     "history": [
       {
         "t": "2026-12-16T15:34:05Z",
@@ -74,6 +91,14 @@
         "alpha_pct": 2.999,
         "trust_before": 0.4231,
         "trust_after": 0.4643
+      },
+      {
+        "t": "2026-12-18T20:38:08Z",
+        "trade": "T1216-CRTO-39500",
+        "symbol": "CRTO",
+        "alpha_pct": -4.649,
+        "trust_before": 0.4643,
+        "trust_after": 0.4193
       }
     ]
   },
