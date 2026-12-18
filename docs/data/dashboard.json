@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:20:36Z",
+  "generated_at": "2026-12-18T17:04:50Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99826.05,
+    "equity": 99864.36,
     "cash": 90496.52,
     "start": 100000.0,
-    "return_pct": -0.1739500000000005,
-    "pnl": -173.9499999999971,
-    "positions_value": 9329.529999999999,
-    "cash_pct": 90.65421300351963,
+    "return_pct": -0.13564000000000354,
+    "pnl": -135.63999999999942,
+    "positions_value": 9367.839999999997,
+    "cash_pct": 90.61943620326612,
     "status": "ACTIVE"
   },
   "stats": {
@@ -224,6 +224,10 @@
     {
       "t": 1797607800,
       "equity": 99826.22
+    },
+    {
+      "t": 1797611400,
+      "equity": 99850.57
     }
   ],
   "snapshots": [
@@ -632,6 +636,13 @@
       "cash": 90496.52,
       "spy": 725.03,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-18T17:04:50Z",
+      "equity": 99864.36,
+      "cash": 90496.52,
+      "spy": 727.88,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -866,6 +877,10 @@
     {
       "t": "2026-12-18T16:20:36Z",
       "spy": 725.03
+    },
+    {
+      "t": "2026-12-18T17:04:50Z",
+      "spy": 727.88
     }
   ],
   "positions": [
@@ -873,21 +888,21 @@
       "symbol": "CCL",
       "qty": 143.0,
       "avg_entry": 30.333105,
-      "price": 31.195,
-      "market_value": 4460.885,
-      "unrealized_pl": 123.250985,
-      "unrealized_pct": 2.841,
-      "weight_pct": 4.468658230992812
+      "price": 31.36,
+      "market_value": 4484.48,
+      "unrealized_pl": 146.845985,
+      "unrealized_pct": 3.385,
+      "weight_pct": 4.490571010518667
     },
     {
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.46,
-      "market_value": 4868.64,
-      "unrealized_pl": 16.56,
-      "unrealized_pct": 0.34099999999999997,
-      "weight_pct": 4.87712375677491
+      "price": 26.54,
+      "market_value": 4883.36,
+      "unrealized_pl": 31.28,
+      "unrealized_pct": 0.645,
+      "weight_pct": 4.889992786215222
     }
   ],
   "trades": [
@@ -1118,9 +1133,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.46,
-      "unrealized_pl": 16.56,
-      "unrealized_pct": 0.34099999999999997
+      "current_price": 26.54,
+      "unrealized_pl": 31.28,
+      "unrealized_pct": 0.645
     },
     {
       "id": "T1218-CCL-5427",
@@ -1170,9 +1185,9 @@
       "entry_price": 30.333105,
       "opened_at": "2026-12-18T14:50:31.024541168Z",
       "entry_notional": 4883.63,
-      "current_price": 31.19,
-      "unrealized_pl": 122.535985,
-      "unrealized_pct": 2.825,
+      "current_price": 31.365,
+      "unrealized_pl": 147.560985,
+      "unrealized_pct": 3.402,
       "notes": [
         "2026-12-18: trimmed 18 shares, weight was 5.1%"
       ],
@@ -1326,13 +1341,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-17T15:31:33Z",
-        "phase": "open",
-        "seconds": 3.2,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-17T16:17:23Z",
         "phase": "intraday",
@@ -1500,6 +1508,13 @@
         "seconds": 52.2,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T17:04:50Z",
+        "phase": "intraday",
+        "seconds": 2.7,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1590,7 +1605,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T16:19:44Z",
+    "inbox_checked_at": "2026-12-18T17:04:49Z",
     "ignored_emails": 89
   },
   "quote": {
@@ -2323,26 +2338,26 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 725.03,
-      "change_pct": 0.83,
+      "price": 727.88,
+      "change_pct": 1.23,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 672.67,
-      "change_pct": 0.77,
+      "price": 676.55,
+      "change_pct": 1.35,
       "held": false
     },
     {
       "symbol": "CCL",
-      "price": 31.2,
-      "change_pct": 6.32,
+      "price": 31.38,
+      "change_pct": 6.94,
       "held": true
     },
     {
       "symbol": "CRTO",
-      "price": 26.45,
-      "change_pct": -0.06,
+      "price": 26.54,
+      "change_pct": 0.28,
       "held": true
     }
   ],
@@ -2417,23 +2432,11 @@
         "news_evaluation": 0.072549,
         "email_reading": 0.00223
       },
-      "runs": 9,
-      "actions_minutes": 3.43
+      "runs": 10,
+      "actions_minutes": 3.48
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T10:53:02Z",
-      "phase": "premarket",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": null,
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T11:38:22Z",
       "phase": "premarket",
@@ -3224,6 +3227,18 @@
       "bought": [],
       "quiet_reason": "Read 39 items and assessed 27 stocks. None cleared the bar (score \u2265 0.30). Closest: ICE at 0.08 \u2014 Intercontinental Exchange completed its cash acquisition of MarketAxess Holdings at $167 per share on December 18, 2026. Acquisition completions for acquiring firms are typically fully priced in prior to closing and offe",
       "market_note": "Evaluated 12 candidate stocks. The feed consists primarily of routine analyst price target adjustments, minor product/CSR announcements, market research recaps, and expected regulatory/M&A completions. No actionable catalysts meet our threshold for short-term outperformance, so all stocks are rated avoid.",
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-18T17:04:50Z",
+      "phase": "intraday",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
       "risk_actions": []
     }
   ],
