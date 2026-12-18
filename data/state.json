@@ -363,6 +363,13 @@
       "seconds": 2.4,
       "placed": 0,
       "emails": 0
+    },
+    {
+      "t": "2026-12-18T10:41:50Z",
+      "phase": "premarket",
+      "seconds": 1.9,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [
