@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:37:42Z",
+  "generated_at": "2026-12-18T19:22:43Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99871.3,
+    "equity": 99859.66,
     "cash": 90496.52,
     "start": 100000.0,
-    "return_pct": -0.1286999999999927,
-    "pnl": -128.6999999999971,
-    "positions_value": 9374.779999999999,
-    "cash_pct": 90.61313911003461,
+    "return_pct": -0.14033999999999436,
+    "pnl": -140.3399999999965,
+    "positions_value": 9363.14,
+    "cash_pct": 90.6237013024078,
     "status": "ACTIVE"
   },
   "stats": {
@@ -679,6 +679,13 @@
       "cash": 90496.52,
       "spy": 726.26,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-18T19:22:43Z",
+      "equity": 99859.66,
+      "cash": 90496.52,
+      "spy": 725.77,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -933,6 +940,10 @@
     {
       "t": "2026-12-18T18:37:42Z",
       "spy": 726.26
+    },
+    {
+      "t": "2026-12-18T19:22:43Z",
+      "spy": 725.77
     }
   ],
   "positions": [
@@ -940,21 +951,21 @@
       "symbol": "CCL",
       "qty": 143.0,
       "avg_entry": 30.333105,
-      "price": 31.46,
-      "market_value": 4498.78,
-      "unrealized_pl": 161.145985,
-      "unrealized_pct": 3.7150000000000003,
-      "weight_pct": 4.504577391102348
+      "price": 31.385,
+      "market_value": 4488.055,
+      "unrealized_pl": 150.420985,
+      "unrealized_pct": 3.4680000000000004,
+      "weight_pct": 4.494362388175565
     },
     {
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.5,
-      "market_value": 4876.0,
-      "unrealized_pl": 23.92,
-      "unrealized_pct": 0.49300000000000005,
-      "weight_pct": 4.882283498863036
+      "price": 26.495,
+      "market_value": 4875.08,
+      "unrealized_pl": 23.0,
+      "unrealized_pct": 0.47400000000000003,
+      "weight_pct": 4.8819313023897735
     }
   ],
   "trades": [
@@ -1185,9 +1196,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.5,
-      "unrealized_pl": 23.92,
-      "unrealized_pct": 0.49300000000000005
+      "current_price": 26.495,
+      "unrealized_pl": 23.0,
+      "unrealized_pct": 0.47400000000000003
     },
     {
       "id": "T1218-CCL-5427",
@@ -1237,9 +1248,9 @@
       "entry_price": 30.333105,
       "opened_at": "2026-12-18T14:50:31.024541168Z",
       "entry_notional": 4883.63,
-      "current_price": 31.46,
-      "unrealized_pl": 161.145985,
-      "unrealized_pct": 3.7150000000000003,
+      "current_price": 31.395,
+      "unrealized_pl": 151.850985,
+      "unrealized_pct": 3.501,
       "notes": [
         "2026-12-18: trimmed 18 shares, weight was 5.1%"
       ],
@@ -1393,13 +1404,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-17T18:06:31Z",
-        "phase": "intraday",
-        "seconds": 26.5,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-17T18:32:08Z",
         "phase": "intraday",
@@ -1567,6 +1571,13 @@
         "seconds": 2.6,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T19:22:43Z",
+        "phase": "intraday",
+        "seconds": 2.1,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1657,8 +1668,8 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T18:37:42Z",
-    "ignored_emails": 89
+    "inbox_checked_at": "2026-12-18T19:22:42Z",
+    "ignored_emails": 90
   },
   "quote": {
     "text": "It's not whether you're right or wrong, but how much you make when right and lose when wrong.",
@@ -2390,26 +2401,26 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 726.26,
-      "change_pct": 1.0,
+      "price": 725.77,
+      "change_pct": 0.93,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 675.9,
-      "change_pct": 1.25,
+      "price": 675.65,
+      "change_pct": 1.21,
       "held": false
     },
     {
       "symbol": "CCL",
-      "price": 31.45,
-      "change_pct": 7.21,
+      "price": 31.39,
+      "change_pct": 6.97,
       "held": true
     },
     {
       "symbol": "CRTO",
       "price": 26.5,
-      "change_pct": 0.15,
+      "change_pct": 0.13,
       "held": true
     }
   ],
@@ -2484,23 +2495,11 @@
         "news_evaluation": 0.072549,
         "email_reading": 0.00223
       },
-      "runs": 14,
-      "actions_minutes": 3.59
+      "runs": 15,
+      "actions_minutes": 3.63
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T15:31:33Z",
-      "phase": "open",
-      "items_read": 177,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 177 news items and filings; none was about a liquid, tradable US stock with a material event (45 removed by price/liquidity filters).",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T16:17:23Z",
       "phase": "intraday",
@@ -3225,6 +3224,18 @@
     },
     {
       "t": "2026-12-18T18:37:42Z",
+      "phase": "intraday",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-18T19:22:43Z",
       "phase": "intraday",
       "items_read": 0,
       "stocks_assessed": 0,

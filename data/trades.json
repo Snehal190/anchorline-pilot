@@ -254,9 +254,9 @@
     "entry_price": 26.37,
     "opened_at": "2026-12-16T16:45:01.525039809Z",
     "entry_notional": 4852.08,
-    "current_price": 26.5,
-    "unrealized_pl": 23.92,
-    "unrealized_pct": 0.49300000000000005
+    "current_price": 26.495,
+    "unrealized_pl": 23.0,
+    "unrealized_pct": 0.47400000000000003
   },
   {
     "id": "T1218-CCL-5427",
@@ -313,9 +313,9 @@
     "entry_price": 30.333105,
     "opened_at": "2026-12-18T14:50:31.024541168Z",
     "entry_notional": 4883.63,
-    "current_price": 31.46,
-    "unrealized_pl": 161.145985,
-    "unrealized_pct": 3.7150000000000003,
+    "current_price": 31.395,
+    "unrealized_pl": 151.850985,
+    "unrealized_pct": 3.501,
     "notes": [
       "2026-12-18: trimmed 18 shares, weight was 5.1%"
     ],
