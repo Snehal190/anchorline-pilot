@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:54:45Z",
+  "generated_at": "2026-12-18T18:13:57Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99866.71,
+    "equity": 99860.99,
     "cash": 90496.52,
     "start": 100000.0,
-    "return_pct": -0.13328999999999702,
-    "pnl": -133.2899999999936,
-    "positions_value": 9370.190000000002,
-    "cash_pct": 90.61730380424066,
+    "return_pct": -0.13900999999999497,
+    "pnl": -139.00999999999476,
+    "positions_value": 9364.470000000001,
+    "cash_pct": 90.62249432936726,
     "status": "ACTIVE"
   },
   "stats": {
@@ -661,6 +661,13 @@
       "cash": 90496.52,
       "spy": 725.53,
       "phase": "intraday"
+    },
+    {
+      "t": "2026-12-18T18:13:57Z",
+      "equity": 99860.99,
+      "cash": 90496.52,
+      "spy": 725.86,
+      "phase": "intraday"
     }
   ],
   "spy_series": [
@@ -907,6 +914,10 @@
     {
       "t": "2026-12-18T17:54:45Z",
       "spy": 725.53
+    },
+    {
+      "t": "2026-12-18T18:13:57Z",
+      "spy": 725.86
     }
   ],
   "positions": [
@@ -914,11 +925,11 @@
       "symbol": "CCL",
       "qty": 143.0,
       "avg_entry": 30.333105,
-      "price": 31.415,
-      "market_value": 4492.345,
-      "unrealized_pl": 154.710985,
-      "unrealized_pct": 3.567,
-      "weight_pct": 4.498340838503641
+      "price": 31.375,
+      "market_value": 4486.625,
+      "unrealized_pl": 148.990985,
+      "unrealized_pct": 3.435,
+      "weight_pct": 4.492870539336732
     },
     {
       "symbol": "CRTO",
@@ -928,7 +939,7 @@
       "market_value": 4877.84,
       "unrealized_pl": 25.76,
       "unrealized_pct": 0.5309999999999999,
-      "weight_pct": 4.884350350582291
+      "weight_pct": 4.884630124335839
     }
   ],
   "trades": [
@@ -1211,9 +1222,9 @@
       "entry_price": 30.333105,
       "opened_at": "2026-12-18T14:50:31.024541168Z",
       "entry_notional": 4883.63,
-      "current_price": 31.415,
-      "unrealized_pl": 154.710985,
-      "unrealized_pct": 3.567,
+      "current_price": 31.375,
+      "unrealized_pl": 148.990985,
+      "unrealized_pct": 3.435,
       "notes": [
         "2026-12-18: trimmed 18 shares, weight was 5.1%"
       ],
@@ -1367,13 +1378,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-17T17:12:29Z",
-        "phase": "intraday",
-        "seconds": 6.9,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-17T17:47:28Z",
         "phase": "intraday",
@@ -1541,6 +1545,13 @@
         "seconds": 1.1,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T18:13:57Z",
+        "phase": "intraday",
+        "seconds": 1.1,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1631,7 +1642,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T17:54:44Z",
+    "inbox_checked_at": "2026-12-18T18:13:56Z",
     "ignored_emails": 89
   },
   "quote": {
@@ -2364,26 +2375,26 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 725.53,
-      "change_pct": 0.9,
+      "price": 725.86,
+      "change_pct": 0.94,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 674.21,
-      "change_pct": 1.0,
+      "price": 674.97,
+      "change_pct": 1.11,
       "held": false
     },
     {
       "symbol": "CCL",
-      "price": 31.43,
-      "change_pct": 7.12,
+      "price": 31.41,
+      "change_pct": 7.06,
       "held": true
     },
     {
       "symbol": "CRTO",
-      "price": 26.51,
-      "change_pct": 0.19,
+      "price": 26.5,
+      "change_pct": 0.17,
       "held": true
     }
   ],
@@ -2458,31 +2469,11 @@
         "news_evaluation": 0.072549,
         "email_reading": 0.00223
       },
-      "runs": 12,
-      "actions_minutes": 3.53
+      "runs": 13,
+      "actions_minutes": 3.55
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T14:01:42Z",
-      "phase": "premarket",
-      "items_read": 612,
-      "stocks_assessed": 1,
-      "top": [
-        {
-          "symbol": "MU",
-          "action": "sell_if_held",
-          "score": 0.1513,
-          "reason": "Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, this negative analyst rating change creates sell-side headwind ",
-          "source": "benzinga"
-        }
-      ],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 612 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: MU at 0.15 \u2014 Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, this negative analyst r",
-      "market_note": "Evaluating analyst downgrade on held stock Micron Technology (MU).",
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T14:31:35Z",
       "phase": "open",
@@ -3257,6 +3248,18 @@
     },
     {
       "t": "2026-12-18T17:54:45Z",
+      "phase": "intraday",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-18T18:13:57Z",
       "phase": "intraday",
       "items_read": 0,
       "stocks_assessed": 0,
