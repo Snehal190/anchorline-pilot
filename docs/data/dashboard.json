@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:46:37Z",
+  "generated_at": "2026-12-18T01:35:56Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -540,6 +540,13 @@
       "cash": 94815.3,
       "spy": 719.07,
       "phase": "after"
+    },
+    {
+      "t": "2026-12-18T01:35:56Z",
+      "equity": 99685.78,
+      "cash": 94815.3,
+      "spy": 719.07,
+      "phase": "after"
     }
   ],
   "spy_series": [
@@ -725,6 +732,10 @@
     },
     {
       "t": "2026-12-17T23:46:37Z",
+      "spy": 719.07
+    },
+    {
+      "t": "2026-12-18T01:35:56Z",
       "spy": 719.07
     }
   ],
@@ -1121,13 +1132,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-17T05:24:29Z",
-        "phase": "premarket",
-        "seconds": 2.3,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-17T07:24:02Z",
         "phase": "premarket",
         "seconds": 2.0,
@@ -1294,6 +1298,13 @@
         "seconds": 1.0,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T01:35:56Z",
+        "phase": "after",
+        "seconds": 0.7,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1377,8 +1388,8 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-17T23:46:37Z",
-    "ignored_emails": 88
+    "inbox_checked_at": "2026-12-18T01:35:56Z",
+    "ignored_emails": 83
   },
   "quote": {
     "text": "Markets can remain irrational longer than you can remain solvent.",
@@ -2159,23 +2170,11 @@
       "by_purpose": {
         "news_evaluation": 0.123574
       },
-      "runs": 25,
-      "actions_minutes": 6.34
+      "runs": 26,
+      "actions_minutes": 6.35
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-16T22:22:59Z",
-      "phase": "after",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": null,
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-16T22:47:18Z",
       "phase": "after",
@@ -2823,6 +2822,18 @@
     },
     {
       "t": "2026-12-17T23:46:37Z",
+      "phase": "after",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-18T01:35:56Z",
       "phase": "after",
       "items_read": 0,
       "stocks_assessed": 0,
