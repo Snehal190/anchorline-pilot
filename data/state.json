@@ -391,6 +391,13 @@
       "seconds": 2.3,
       "placed": 0,
       "emails": 0
+    },
+    {
+      "t": "2026-12-18T14:50:44Z",
+      "phase": "open",
+      "seconds": 67.8,
+      "placed": 1,
+      "emails": 0
     }
   ],
   "reports": [
@@ -449,14 +456,72 @@
       "ok": true,
       "channel": "gmail",
       "detail": "<179751610010.2177.7548569641143018543@anchorline.pilot>"
+    },
+    {
+      "t": "2026-12-18T14:50:26Z",
+      "subject": "Anchorline pilot \u00b7 Fri 18 Dec \u00b7 1 sold, 1 planned \u00b7 portfolio -0.31%",
+      "ok": true,
+      "channel": "gmail",
+      "detail": "<179760542582.2126.10285504051092561194@anchorline.pilot>"
     }
   ],
-  "last_news_scan": "2026-12-17T19:17:04Z",
+  "last_news_scan": "2026-12-18T14:50:28Z",
   "plan": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "executed": true,
-    "quiet_reason": "Read 612 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: MU at 0.15 \u2014 Wells Fargo downgraded Micron Technology (MU) from Overweight to Equal-weight on December 17, 2026, as reported by Benzinga (event alp-146384503). Given that MU is currently held in the portfolio, this negative analyst r",
-    "items": []
+    "quiet_reason": null,
+    "items": [
+      {
+        "symbol": "CCL",
+        "action": "buy",
+        "event_type": "Earnings Release",
+        "sector": "Consumer Discretionary",
+        "materiality": 0.85,
+        "confidence": 0.72,
+        "trust": 0.55,
+        "score": 0.3366,
+        "expected_move_pct": 4.5,
+        "reason": "Carnival Corporation reported record full-year 2026 revenues of $27.7B and record adjusted net income of $3.1B in an SEC 8-K filing on December 18, 2026. The company raised its quarterly dividend by 33% and provided strong 2027 guidance with nearly two-thirds of 2027 capacity already booked at record prices.",
+        "risks": "Macroeconomic headwinds and fuel price volatility could weigh on travel sector sentiment.",
+        "events": [
+          {
+            "id": "sec-6b0edda3feea88ff",
+            "source": "sec_8k",
+            "source_name": "SEC EDGAR 8-K filing",
+            "kind": "company",
+            "headline": "Carnival Corp Ltd. filed an 8-K: Item 2.02 (Results of operations); Item 9.01 (other)",
+            "summary": "EX-99.1 2 a20264qearningsrelease8-k.htm EX-99.1 Document Exhibit 99.1 CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL YEAR REVENUES, NET YIELDS AND ADJUSTED NET INCOME Returns $2.2 billion to shareholders through share repurchases and dividends; increases quarterly dividend by 33% MIAMI (December 18, 2026) - Carnival Corporation (NYSE: CCL) announced financial results for the fourth quarter and full year 2026 and provided an outlook for the first quarter and full year 2027. \u2022 Full year net income 1 of $3.0 billion with all-time high adjusted net income 2 of $3.1 billion. \u2022 Full year record revenues of $27.7 billion on record net yields 2 (in constant currency), demonstrating continued demand strength. \u2022 Record booked positions at historically high prices (in constant currency) for both 2027 and 2028, with nearly two-thirds of 2027 already on the books. \u2022 Full year 2027 outlook reflects continued operational improvement, with 2.8% net yield growth (3.2% excluding the Carnival Cruise Line loyalty impact (the \u201cLoyalty Impact\u201d)) 3 outpacing 1.8% unit cost growth excluding fuel 2 by a full percentage point (in constant currency), more than offsetting fuel and currency headwinds. \u2022 Debt reduced by $3.6 billion in 2026, helping to improve net debt to adjusted EBITDA ratio to 3.1x. \u201cWe delivered another outstanding quarter to cap off a record year. Our 14 consecutive quarters of record yields (in constant currency) speaks to the consistency of our commercial execution. That performance, combined with strong cost discipline, enabled us to achieve the highest adjusted net income in our company\u2019s history despite substantial geopolitical and macroeconomic headwinds\u2014a testament to the resilience we have deliberately engineered into our business and the talent and dedication of our teams.\u201d \u201cWe are moving decisively on the opportunities embedded in PROPEL, leveraging our unmatched scale, accelerating the adoption of technology and investing to generate higher returns from the assets we already have. With intentionally measured capacity growth, we are well positioned to continue strengthening our underlying earnings power. At the same time, we are putting our increasingly durable cash flow to work by reinvesting in the business while returning more capital to shareholders,\u201d said Carnival Corporation\u2019s Chief Executive Officer Josh Weinstein. Fourth Quarter 2026 Results \u2022 Net income of $257 million, or $0.19 diluted EPS. Adjusted net income of $320 mill",
+            "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm",
+            "symbols": [
+              "CCL"
+            ],
+            "published_at": "2026-12-18T14:16:14Z",
+            "hint": 3
+          },
+          {
+            "id": "prn-68d27e22c32d55f3",
+            "source": "prnewswire",
+            "source_name": "PR Newswire (company press release)",
+            "kind": "company",
+            "headline": "CARNIVAL CORPORATION OUTPERFORMS GUIDANCE, DELIVERING BEST EVER FULL YEAR REVENUES, NET YIELDS AND ADJUSTED NET INCOME",
+            "summary": "Returns $2.2 billion to shareholders through share repurchases and dividends; increases quarterly dividend by 33% MIAMI, Dec. 18, 2026 /PRNewswire/ -- Carnival Corporation (NYSE: CCL) announced financial results for the fourth quarter and full year 2026 and provided an outlook for the...",
+            "url": "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html",
+            "symbols": [
+              "CCL"
+            ],
+            "published_at": "2026-12-18T14:15:00Z",
+            "hint": 6
+          }
+        ],
+        "sources": [
+          "prnewswire",
+          "sec_8k"
+        ],
+        "price": 30.37,
+        "prev_close": 29.34,
+        "change_pct": 3.5105657805044377
+      }
+    ]
   },
   "errors": [
     {
@@ -483,7 +548,7 @@
       "sent": true
     }
   ],
-  "report_day": "2026-12-17",
-  "last_report_at": "2026-12-17T14:01:41Z",
+  "report_day": "2026-12-18",
+  "last_report_at": "2026-12-18T14:50:26Z",
   "protection_mode": false
 }

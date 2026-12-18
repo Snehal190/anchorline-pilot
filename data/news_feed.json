@@ -1,5 +1,77 @@
 [
   {
+    "id": "alp-147490968",
+    "t": "2026-12-18T14:32:55Z",
+    "headline": "RBC Capital Markets Adjusts BlackBerry Price Target to $11",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.marketscreener.com/news/rbc-capital-adjusts-price-target-on-blackberry-to-11-from-9-keeps-sector-perform-rating-ce7850d2d989fe26",
+    "symbol": "BB",
+    "verdict": "avoid",
+    "score": 0.1688,
+    "change_pct": 14.98,
+    "note": "BlackBerry reported strong Q3 FY2027 results on December 17, 2026, with revenue up 15% YoY and raised full-year guidance. However, the stock already surged 15.0% and news reports indicate mixed forwar"
+  },
+  {
+    "id": "alp-147490944",
+    "t": "2026-12-18T14:32:39Z",
+    "headline": "Evercore Serves as Financial Advisor to Fetch in $1.2 Billion Acquisition by The Progressive Corporation",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html",
+    "symbol": "EVR",
+    "verdict": "avoid",
+    "score": 0.0418,
+    "change_pct": 0.75,
+    "note": "Evercore served as financial advisor to Fetch Pet Insurance in its $1.2 billion acquisition by Progressive, according to Benzinga news on December 18, 2026. Individual advisory mandates are routine bu"
+  },
+  {
+    "id": "alp-147490868",
+    "t": "2026-12-18T14:32:05Z",
+    "headline": "Sterling Infrastructure Announces Agreement to Acquire Birdsong Construction Company",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.prnewswire.com/news-releases/sterling-announces-agreement-to-acquire-birdsong-construction-company-302971441.html",
+    "symbol": "STRL",
+    "verdict": "avoid",
+    "score": 0.1625,
+    "change_pct": 0.81,
+    "note": "Sterling Infrastructure announced an agreement to acquire Birdsong Construction for $405 million ($325M cash, $80M stock) via an 8-K filing on December 18, 2026. Acquisitions involving significant cas"
+  },
+  {
+    "id": "alp-147490049",
+    "t": "2026-12-18T14:31:54Z",
+    "headline": "The Progressive Corporation Announces Agreement to Acquire Fetch Pet Insurance",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.globenewswire.com/news-release/2026/12/18/3424365/0/en/progressive-announces-agreement-to-acquire-fetch-pet-insurance.html",
+    "symbol": "PGR",
+    "verdict": "avoid",
+    "score": 0.0836,
+    "change_pct": 0.79,
+    "note": "Progressive Corporation announced an agreement to acquire Fetch Pet Insurance for $1.2 billion in cash on December 18, 2026. A $1.2 billion bolt-on acquisition is relatively small for Progressive and "
+  },
+  {
+    "id": "alp-147490048",
+    "t": "2026-12-18T14:31:53Z",
+    "headline": "Holland America Line Announces 2028-29 Year-Round Europe Cruise Itineraries",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F13_389b0d50-b0a0-46c0-8826-e71c4433796a",
+    "symbol": "CCL",
+    "verdict": "buy",
+    "score": 0.3366,
+    "change_pct": 3.51,
+    "note": "Carnival Corporation reported record full-year 2026 revenues of $27.7B and record adjusted net income of $3.1B in an SEC 8-K filing on December 18, 2026. The company raised its quarterly dividend by 3"
+  },
+  {
+    "id": "alp-147490047",
+    "t": "2026-12-18T14:31:50Z",
+    "headline": "Citigroup Analysts Downgrade DBS Group to Neutral Amid Earnings Risks",
+    "source": "Benzinga (via Alpaca News)",
+    "url": "https://themalaysianreserve.com/2026/12/18/singapore-banks-suffer-us44b-rout-as-ai-lending-fears-grow/",
+    "symbol": "C",
+    "verdict": "avoid",
+    "score": 0.0279,
+    "change_pct": 1.6,
+    "note": "Citigroup analysts downgraded DBS Group to neutral on December 18, 2026. This is research published by Citigroup regarding a third-party foreign bank and has no direct impact on Citigroup's own earnin"
+  },
+  {
     "id": "sec-51f549a077eded32",
     "t": "2026-12-17T19:12:01Z",
     "headline": "RENASANT CORP filed an 8-K: Item 5.02 (Director/officer change); Item 9.01 (other)",
@@ -1366,77 +1438,5 @@
     "score": 0.037,
     "change_pct": 14.4,
     "note": "10x Genomics announced collaborations with UC San Diego to advance cancer diagnostic research using single-cell technologies on December 16, 2026, according to Benzinga. While academic research partne"
-  },
-  {
-    "id": "alp-145817485",
-    "t": "2026-12-16T19:02:57Z",
-    "headline": "10x Genomics Announces Collaboration to Advance Research in Diagnostic Applications of Single Cell and Spatial Technologies",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.prnewswire.com/news-releases/10x-genomics-announces-collaboration-to-advance-research-in-diagnostic-applications-of-single-cell-and-spatial-technologies-across-pancreatic-kidney-and-prostate-cancers-302968560.html",
-    "symbol": "TXG",
-    "verdict": "avoid",
-    "score": 0.037,
-    "change_pct": 14.4,
-    "note": "10x Genomics announced collaborations with UC San Diego to advance cancer diagnostic research using single-cell technologies on December 16, 2026, according to Benzinga. While academic research partne"
-  },
-  {
-    "id": "alp-145817482",
-    "t": "2026-12-16T19:02:53Z",
-    "headline": "Construction Partners, Inc. Partners with Wyre AI for Preconstruction Technology",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://natlawreview.com/press-releases/cppi-selects-wyre-ai-power-preconstruction-scoping-and-design-quality",
-    "symbol": "ROAD",
-    "verdict": "avoid",
-    "score": 0.0476,
-    "change_pct": 2.64,
-    "note": "Construction Partners announced a software partnership with Wyre AI to integrate preconstruction technology on December 16, 2026, via Benzinga. Standard software vendor integrations rarely act as near"
-  },
-  {
-    "id": "alp-145817481",
-    "t": "2026-12-16T19:02:52Z",
-    "headline": "Morgan Stanley Maintains Hold Rating on Planet Labs",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.moomoo.com/hans/news/post/1007776640/morgan-stanley-maintains-planet-labs-plus-with-hold-rating-cuts",
-    "symbol": "PL",
-    "verdict": "avoid",
-    "score": 0.0338,
-    "change_pct": -1.69,
-    "note": "Morgan Stanley maintained its Hold rating on Planet Labs on December 16, 2026, as reported by Benzinga. Routine analyst maintenance offers no new catalysts for outperformance."
-  },
-  {
-    "id": "alp-145817480",
-    "t": "2026-12-16T19:02:50Z",
-    "headline": "Kodiak Sciences Announces Proposed Public Offering of Common Stock",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F39_767e3e24-55a9-4983-9985-3cf8871c5824",
-    "symbol": "KOD",
-    "verdict": "avoid",
-    "score": 0.1798,
-    "change_pct": 10.92,
-    "note": "Kodiak Sciences announced a proposed public offering of common stock on December 16, 2026, via Benzinga. Public equity offerings create share dilution and typically put immediate downward pressure on "
-  },
-  {
-    "id": "alp-145817479",
-    "t": "2026-12-16T19:02:49Z",
-    "headline": "UBS Adjusts Chime Financial Price Target to $38 From $34, Maintains Neutral Rating",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.marketscreener.com/news/ubs-adjusts-chime-financial-price-target-to-38-from-34-maintains-neutral-rating-ce7850dcdb8bf025",
-    "symbol": "CHYM",
-    "verdict": "avoid",
-    "score": 0.0476,
-    "change_pct": 0.65,
-    "note": "UBS maintained a Neutral rating on Chime Financial while adjusting its price target to $38 from $34 on December 16, 2026, reported by Benzinga. Incremental price target adjustments under a Neutral rat"
-  },
-  {
-    "id": "alp-145817478",
-    "t": "2026-12-16T19:02:49Z",
-    "headline": "Mizuho Securities Adjusts MongoDB Price Target to $400",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.moomoo.com/th/options/MDB261218C420000-US/news?chain_id=Name1K9-3FXPhg.1lhe7ig&global_content=%7B%22promote_id%22%3A%22%22,%22sub_promote_id%22%3A28,%22subpromote_id%22%3A%22%22,%22f%22%3A%22www.moomoo.com%2Fth%2Fcommunity%2Fprofile%2Fsb-research-70529145%22%7D",
-    "symbol": "MDB",
-    "verdict": "avoid",
-    "score": 0.1111,
-    "change_pct": 0.08,
-    "note": "Mizuho Securities lowered MongoDB's price target to $400 from $460 while maintaining a Buy rating on December 16, 2026, per Benzinga. Target price reductions generally exert mild downward sentiment on"
   }
 ]
