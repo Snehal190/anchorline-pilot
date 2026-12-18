@@ -1,7 +1,26 @@
 {
-  "seen": [],
-  "log": [],
+  "seen": [
+    "<CAM5WtmbF==Y9AGvQGi3u2cX9NJ7mrAA5HQBMhJ8k2rSwXJaTXg@mail.gmail.com>"
+  ],
+  "log": [
+    {
+      "received_at": "2026-12-18T15:00:43Z",
+      "from": "squad_1@pg27.mesaschool.co",
+      "subject": "Change to pilot conditions: 5% limit per stock",
+      "date": "Fri, 18 Dec 2026 06:52:29 -0800",
+      "authenticated": true,
+      "trusted": true,
+      "category": "condition_change",
+      "summary": "Maximum position size per stock reduced to 5% from 10%, effective December 21, 2026, applying to both open positions and new purchases.",
+      "applied": [
+        "max_position_pct: 10.0 -> 5.0"
+      ],
+      "refused": [],
+      "action": "conditions updated and confirmed by reply",
+      "reply_sent": true
+    }
+  ],
   "ignored_count": 89,
   "inbox_status": "ok",
-  "checked_at": "2026-12-18T14:49:37Z"
+  "checked_at": "2026-12-18T15:00:43Z"
 }

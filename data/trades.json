@@ -254,9 +254,9 @@
     "entry_price": 26.37,
     "opened_at": "2026-12-16T16:45:01.525039809Z",
     "entry_notional": 4852.08,
-    "current_price": 26.48,
-    "unrealized_pl": 20.24,
-    "unrealized_pct": 0.41700000000000004
+    "current_price": 26.47,
+    "unrealized_pl": 18.4,
+    "unrealized_pct": 0.379
   },
   {
     "id": "T1218-CCL-5427",
@@ -313,8 +313,8 @@
     "entry_price": 30.333105,
     "opened_at": "2026-12-18T14:50:31.024541168Z",
     "entry_notional": 4883.63,
-    "current_price": 30.33,
-    "unrealized_pl": -0.499905,
-    "unrealized_pct": -0.01
+    "current_price": 30.655,
+    "unrealized_pl": 51.825095,
+    "unrealized_pct": 1.061
   }
 ]

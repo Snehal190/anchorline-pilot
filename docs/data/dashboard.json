@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:50:44Z",
+  "generated_at": "2026-12-18T15:01:07Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99686.95,
+    "equity": 99743.53,
     "cash": 89931.5,
     "start": 100000.0,
-    "return_pct": -0.3130500000000036,
-    "pnl": -313.0500000000029,
-    "positions_value": 9755.449999999997,
-    "cash_pct": 90.21391465984264,
+    "return_pct": -0.25646999999999753,
+    "pnl": -256.47000000000116,
+    "positions_value": 9812.029999999999,
+    "cash_pct": 90.16274038025324,
     "status": "ACTIVE"
   },
   "stats": {
@@ -607,6 +607,13 @@
       "cash": 89931.5,
       "spy": 719.06,
       "phase": "open"
+    },
+    {
+      "t": "2026-12-18T15:01:07Z",
+      "equity": 99743.53,
+      "cash": 89931.5,
+      "spy": 718.14,
+      "phase": "open"
     }
   ],
   "spy_series": [
@@ -829,6 +836,10 @@
     {
       "t": "2026-12-18T14:50:44Z",
       "spy": 719.06
+    },
+    {
+      "t": "2026-12-18T15:01:07Z",
+      "spy": 718.14
     }
   ],
   "positions": [
@@ -836,21 +847,21 @@
       "symbol": "CCL",
       "qty": 161.0,
       "avg_entry": 30.333105,
-      "price": 30.33,
-      "market_value": 4883.13,
-      "unrealized_pl": -0.499905,
-      "unrealized_pct": -0.01,
-      "weight_pct": 4.898464643566686
+      "price": 30.67,
+      "market_value": 4937.87,
+      "unrealized_pl": 54.240095,
+      "unrealized_pct": 1.111,
+      "weight_pct": 4.9505667184628415
     },
     {
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.48,
-      "market_value": 4872.32,
-      "unrealized_pl": 20.24,
-      "unrealized_pct": 0.41700000000000004,
-      "weight_pct": 4.887620696590677
+      "price": 26.49,
+      "market_value": 4874.16,
+      "unrealized_pl": 22.08,
+      "unrealized_pct": 0.455,
+      "weight_pct": 4.886692901283922
     }
   ],
   "trades": [
@@ -1081,9 +1092,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.48,
-      "unrealized_pl": 20.24,
-      "unrealized_pct": 0.41700000000000004
+      "current_price": 26.47,
+      "unrealized_pl": 18.4,
+      "unrealized_pct": 0.379
     },
     {
       "id": "T1218-CCL-5427",
@@ -1133,9 +1144,9 @@
       "entry_price": 30.333105,
       "opened_at": "2026-12-18T14:50:31.024541168Z",
       "entry_notional": 4883.63,
-      "current_price": 30.33,
-      "unrealized_pl": -0.499905,
-      "unrealized_pct": -0.01
+      "current_price": 30.655,
+      "unrealized_pl": 51.825095,
+      "unrealized_pct": 1.061
     }
   ],
   "sources": [
@@ -1253,7 +1264,7 @@
     "pilot_end": "2026-12-18",
     "starting_capital": 100000.0,
     "min_completed_trades": 20,
-    "max_position_pct": 10.0,
+    "max_position_pct": 5.0,
     "target_position_pct": 5.0,
     "min_cash_pct": 10.0,
     "max_hold_days": 3,
@@ -1285,13 +1296,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-17T12:43:33Z",
-        "phase": "premarket",
-        "seconds": 2.0,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-17T14:01:42Z",
         "phase": "premarket",
@@ -1459,6 +1463,13 @@
         "seconds": 67.8,
         "placed": 1,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T15:01:07Z",
+        "phase": "open",
+        "seconds": 24.1,
+        "placed": 0,
+        "emails": 1
       }
     ],
     "reports": [
@@ -1549,7 +1560,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T14:49:37Z",
+    "inbox_checked_at": "2026-12-18T15:00:43Z",
     "ignored_emails": 89
   },
   "quote": {
@@ -1558,6 +1569,30 @@
     "date": "2026-12-18"
   },
   "news_feed": [
+    {
+      "id": "prn-d556c2bcd2ef470f",
+      "t": "2026-12-18T15:00:00Z",
+      "headline": "Educational Systems Federal Credit Union Goes Live on Alkami's Digital Sales & Service Platform",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/educational-systems-federal-credit-union-goes-live-on-alkamis-digital-sales--service-platform-302971195.html",
+      "symbol": "ALKT",
+      "verdict": "avoid",
+      "score": 0.055,
+      "change_pct": 0.69,
+      "note": "On December 18, 2026, Alkami announced via PR Newswire that Educational Systems Federal Credit Union went live on its platform, yielding an 18% increase in digital banking enrollment. While a positive"
+    },
+    {
+      "id": "sec-d077d133a28d934c",
+      "t": "2026-12-18T14:56:42Z",
+      "headline": "Victory Capital Holdings, Inc. filed an 8-K: Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526502222/0001193125-26-502222-index.htm",
+      "symbol": "VCTR",
+      "verdict": "avoid",
+      "score": 0.015,
+      "change_pct": -0.24,
+      "note": "Victory Capital filed an 8-K on December 18, 2026, disclosing a dual listing on Nasdaq Texas alongside a bell ceremony announcement. Secondary exchange listings and promotional market bell events are "
+    },
     {
       "id": "alp-147490968",
       "t": "2026-12-18T14:32:55Z",
@@ -2253,55 +2288,31 @@
       "score": 0.0508,
       "change_pct": 2.25,
       "note": "Vodafone Greece outlined strategic investment priorities for 2027 in a report published by Benzinga on Dec 17, 2026 (alp-146734545). Multi-year capital plans by a regional operating subsidiary are rou"
-    },
-    {
-      "id": "alp-146734544",
-      "t": "2026-12-17T18:01:35Z",
-      "headline": "EUROAPI and Sanofi Sign Six-Year API Supply Agreement",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423909/0/en/euroapi-signs-a-six-year-agreement-with-sanofi-for-the-supply-of-apis-sanofi-and-epic-bpifrance-extend-their-shareholding-lock-up-commitments.html",
-      "symbol": "SNY",
-      "verdict": "avoid",
-      "score": 0.0508,
-      "change_pct": -0.35,
-      "note": "Sanofi signed a six-year API supply contract with EUROAPI on Dec 17, 2026 (alp-146734544, Benzinga). Given EUROAPI is a former spinoff of Sanofi, maintaining an ongoing supply agreement represents sta"
-    },
-    {
-      "id": "alp-146692808",
-      "t": "2026-12-17T17:32:17Z",
-      "headline": "COMPASS Pathways Plans to Donate COMP360 to VA for Veterans if FDA-Approved",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/compass-pathways-plans-to-donate-comp360-to-va-for-veterans-if-fda-approved-ce7850ddd98ff220",
-      "symbol": "CMPS",
-      "verdict": "avoid",
-      "score": 0.0508,
-      "change_pct": 11.41,
-      "note": "COMPASS Pathways announced on December 17, 2026 via Benzinga a plan to donate its COMP360 psilocybin therapy to the VA contingent upon future FDA approval. While driving a sharp initial price pop, the"
     }
   ],
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 719.06,
-      "change_pct": -0.0,
+      "price": 718.14,
+      "change_pct": -0.13,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 668.5,
-      "change_pct": 0.14,
+      "price": 666.76,
+      "change_pct": -0.12,
       "held": false
     },
     {
       "symbol": "CCL",
-      "price": 30.32,
-      "change_pct": 3.34,
+      "price": 30.67,
+      "change_pct": 4.53,
       "held": true
     },
     {
       "symbol": "CRTO",
-      "price": 26.47,
-      "change_pct": 0.04,
+      "price": 26.49,
+      "change_pct": 0.11,
       "held": true
     }
   ],
@@ -2311,8 +2322,33 @@
     "Every position must come from a specific, cited news event or filing.",
     "Only emails from the trusted sender, passing Gmail's sender authentication, can change conditions."
   ],
-  "change_log": [],
-  "emails": [],
+  "change_log": [
+    {
+      "at": "2026-12-18T15:00:47Z",
+      "from": "squad_1@pg27.mesaschool.co",
+      "subject": "Change to pilot conditions: 5% limit per stock",
+      "applied": [
+        "max_position_pct: 10.0 -> 5.0"
+      ],
+      "refused": []
+    }
+  ],
+  "emails": [
+    {
+      "received_at": "2026-12-18T15:00:43Z",
+      "from": "squad_1@pg27.mesaschool.co",
+      "subject": "Change to pilot conditions: 5% limit per stock",
+      "category": "condition_change",
+      "summary": "Maximum position size per stock reduced to 5% from 10%, effective December 21, 2026, applying to both open positions and new purchases.",
+      "action": "conditions updated and confirmed by reply",
+      "applied": [
+        "max_position_pct: 10.0 -> 5.0"
+      ],
+      "refused": [],
+      "trusted": true,
+      "reply_sent": true
+    }
+  ],
   "costs": [
     {
       "date": "2026-12-16",
@@ -2342,31 +2378,20 @@
     },
     {
       "date": "2026-12-18",
-      "gemini_calls": 2,
-      "input_tokens": 8854,
-      "output_tokens": 3191,
-      "thought_tokens": 2276,
-      "gemini_usd": 0.020828,
+      "gemini_calls": 4,
+      "input_tokens": 13193,
+      "output_tokens": 3761,
+      "thought_tokens": 3162,
+      "gemini_usd": 0.027365,
       "by_purpose": {
-        "news_evaluation": 0.020828
+        "news_evaluation": 0.025135,
+        "email_reading": 0.00223
       },
-      "runs": 6,
-      "actions_minutes": 1.3
+      "runs": 7,
+      "actions_minutes": 1.7
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T08:21:30Z",
-      "phase": "premarket",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": null,
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T09:22:36Z",
       "phase": "premarket",
@@ -3027,6 +3052,33 @@
       "risk_actions": [
         "CCL: position not opened by the system; left untouched and flagged"
       ]
+    },
+    {
+      "t": "2026-12-18T15:01:07Z",
+      "phase": "open",
+      "items_read": 4,
+      "stocks_assessed": 2,
+      "top": [
+        {
+          "symbol": "ALKT",
+          "action": "avoid",
+          "score": 0.055,
+          "reason": "On December 18, 2026, Alkami announced via PR Newswire that Educational Systems Federal Credit Union went live on its platform, yielding an 18% increase in digital banking enrollment. While a positive operational metric, individual credit union deployments rep",
+          "source": "prnewswire"
+        },
+        {
+          "symbol": "VCTR",
+          "action": "avoid",
+          "score": 0.015,
+          "reason": "Victory Capital filed an 8-K on December 18, 2026, disclosing a dual listing on Nasdaq Texas alongside a bell ceremony announcement. Secondary exchange listings and promotional market bell events are strictly administrative and have no impact on financial fund",
+          "source": "sec_8k"
+        }
+      ],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 4 items and assessed 2 stocks. None cleared the bar (score \u2265 0.30). Closest: ALKT at 0.06 \u2014 On December 18, 2026, Alkami announced via PR Newswire that Educational Systems Federal Credit Union went live on its platform, yielding an 18% increase in digital banking enrollment. While a positive operational metric,",
+      "market_note": "Evaluating recent corporate announcements for ALKT and VCTR. Both events represent routine operational PR and administrative news without sufficient financial materiality to drive short-term stock outperformance.",
+      "risk_actions": []
     }
   ],
   "families": [

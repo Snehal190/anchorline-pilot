@@ -1,0 +1,39 @@
+{
+  "pilot_start": "2026-12-14",
+  "pilot_end": "2026-12-18",
+  "starting_capital": 100000.0,
+  "min_completed_trades": 20,
+  "max_position_pct": 5.0,
+  "target_position_pct": 5.0,
+  "min_cash_pct": 10.0,
+  "max_hold_days": 3,
+  "max_open_positions": 12,
+  "max_new_trades_per_day": 10,
+  "stop_loss_pct": 3.0,
+  "take_profit_pct": 4.0,
+  "min_score": 0.3,
+  "min_price": 5.0,
+  "min_dollar_volume": 20000000.0,
+  "max_chase_pct": 8.0,
+  "max_news_age_hours": 20,
+  "flatten_on_last_day": true,
+  "breakeven_trigger_pct": 2.0,
+  "drawdown_guard_pct": 2.0,
+  "last_day_buy_cutoff_et": "12:00",
+  "trading_paused": false,
+  "blocked_symbols": [],
+  "allowed_symbols": [],
+  "blocked_sectors": [],
+  "extra_instructions": [],
+  "change_log": [
+    {
+      "at": "2026-12-18T15:00:47Z",
+      "from": "squad_1@pg27.mesaschool.co",
+      "subject": "Change to pilot conditions: 5% limit per stock",
+      "applied": [
+        "max_position_pct: 10.0 -> 5.0"
+      ],
+      "refused": []
+    }
+  ]
+}

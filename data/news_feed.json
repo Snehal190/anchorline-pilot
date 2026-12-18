@@ -1,5 +1,29 @@
 [
   {
+    "id": "prn-d556c2bcd2ef470f",
+    "t": "2026-12-18T15:00:00Z",
+    "headline": "Educational Systems Federal Credit Union Goes Live on Alkami's Digital Sales & Service Platform",
+    "source": "PR Newswire (company press release)",
+    "url": "https://www.prnewswire.com/news-releases/educational-systems-federal-credit-union-goes-live-on-alkamis-digital-sales--service-platform-302971195.html",
+    "symbol": "ALKT",
+    "verdict": "avoid",
+    "score": 0.055,
+    "change_pct": 0.69,
+    "note": "On December 18, 2026, Alkami announced via PR Newswire that Educational Systems Federal Credit Union went live on its platform, yielding an 18% increase in digital banking enrollment. While a positive"
+  },
+  {
+    "id": "sec-d077d133a28d934c",
+    "t": "2026-12-18T14:56:42Z",
+    "headline": "Victory Capital Holdings, Inc. filed an 8-K: Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+    "source": "SEC EDGAR 8-K filing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1570827/000119312526502222/0001193125-26-502222-index.htm",
+    "symbol": "VCTR",
+    "verdict": "avoid",
+    "score": 0.015,
+    "change_pct": -0.24,
+    "note": "Victory Capital filed an 8-K on December 18, 2026, disclosing a dual listing on Nasdaq Texas alongside a bell ceremony announcement. Secondary exchange listings and promotional market bell events are "
+  },
+  {
     "id": "alp-147490968",
     "t": "2026-12-18T14:32:55Z",
     "headline": "RBC Capital Markets Adjusts BlackBerry Price Target to $11",
@@ -1414,29 +1438,5 @@
     "score": 0.018,
     "change_pct": 5.31,
     "note": "Knowles sponsored DigiKey's new video series on aerospace and exploration electronics on December 16, 2026, reported by Benzinga. Standard marketing sponsorships have negligible financial impact on st"
-  },
-  {
-    "id": "alp-145817488",
-    "t": "2026-12-16T19:02:57Z",
-    "headline": "Wells Fargo Adjusts Applied Digital Price Target to $18",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.moomoo.com/news/post/1007782923/wells-fargo-maintains-applied-digital-apldus-with-buy-rating-cuts",
-    "symbol": "APLD",
-    "verdict": "avoid",
-    "score": 0.1523,
-    "change_pct": 3.47,
-    "note": "Wells Fargo drastically reduced its price target on Applied Digital from $55 to $18 on December 16, 2026, while retaining a Buy rating, per Benzinga. A steep price target cut signals reduced short-ter"
-  },
-  {
-    "id": "alp-145817486",
-    "t": "2026-12-16T19:02:57Z",
-    "headline": "10x Genomics and UC San Diego Partner to Advance Cancer Diagnostics Research",
-    "source": "Benzinga (via Alpaca News)",
-    "url": "https://www.marketscreener.com/news/10x-genomics-uc-san-diego-team-up-to-advance-cancer-diagnostics-research-ce7850dcd881f22d",
-    "symbol": "TXG",
-    "verdict": "avoid",
-    "score": 0.037,
-    "change_pct": 14.4,
-    "note": "10x Genomics announced collaborations with UC San Diego to advance cancer diagnostic research using single-cell technologies on December 16, 2026, according to Benzinga. While academic research partne"
   }
 ]
