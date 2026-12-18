@@ -426,6 +426,13 @@
       "seconds": 2.7,
       "placed": 0,
       "emails": 0
+    },
+    {
+      "t": "2026-12-18T17:52:35Z",
+      "phase": "intraday",
+      "seconds": 1.7,
+      "placed": 0,
+      "emails": 0
     }
   ],
   "reports": [
