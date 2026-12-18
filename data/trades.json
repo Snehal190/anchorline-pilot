@@ -313,11 +313,12 @@
     "entry_price": 30.333105,
     "opened_at": "2026-12-18T14:50:31.024541168Z",
     "entry_notional": 4883.63,
-    "current_price": 31.43,
-    "unrealized_pl": 156.855985,
-    "unrealized_pct": 3.6159999999999997,
+    "current_price": 31.19,
+    "unrealized_pl": 122.535985,
+    "unrealized_pct": 2.825,
     "notes": [
       "2026-12-18: trimmed 18 shares, weight was 5.1%"
-    ]
+    ],
+    "stop_raised": true
   }
 ]
