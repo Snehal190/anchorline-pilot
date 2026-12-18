@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:55:41Z",
+  "generated_at": "2026-12-18T23:50:02Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -722,6 +722,13 @@
       "cash": 99904.8,
       "spy": 727.18,
       "phase": "after"
+    },
+    {
+      "t": "2026-12-18T23:50:02Z",
+      "equity": 99904.8,
+      "cash": 99904.8,
+      "spy": 727.18,
+      "phase": "after"
     }
   ],
   "spy_series": [
@@ -995,6 +1002,10 @@
     },
     {
       "t": "2026-12-18T22:55:41Z",
+      "spy": 727.18
+    },
+    {
+      "t": "2026-12-18T23:50:02Z",
       "spy": 727.18
     }
   ],
@@ -1490,13 +1501,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-17T21:11:27Z",
-        "phase": "after",
-        "seconds": 2.8,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-17T22:32:17Z",
         "phase": "after",
         "seconds": 2.2,
@@ -1663,6 +1667,13 @@
         "seconds": 0.7,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T23:50:02Z",
+        "phase": "after",
+        "seconds": 0.9,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1760,7 +1771,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T22:55:41Z",
+    "inbox_checked_at": "2026-12-18T23:50:02Z",
     "ignored_emails": 91
   },
   "quote": {
@@ -2575,59 +2586,11 @@
         "news_evaluation": 0.072549,
         "email_reading": 0.00223
       },
-      "runs": 19,
-      "actions_minutes": 4.02
+      "runs": 20,
+      "actions_minutes": 4.03
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T18:06:31Z",
-      "phase": "intraday",
-      "items_read": 12,
-      "stocks_assessed": 5,
-      "top": [
-        {
-          "symbol": "CFR",
-          "action": "avoid",
-          "score": 0.074,
-          "reason": "Benzinga reported on Dec 17, 2026 (alp-146735999) that Swiss watch export data for November showed growth in Richemont's high-end segment. Monthly macroeconomic export data provides weak short-term catalyst power as luxury demand trends are widely tracked and ",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "WTW",
-          "action": "avoid",
-          "score": 0.0635,
-          "reason": "Jefferies raised its price target for Willis Towers Watson to $436 from $401 while maintaining a Buy rating (alp-146736000, Benzinga, Dec 17, 2026). Incremental price target tweaks without a rating upgrade rarely drive meaningful 1-3 day market-outperforming m",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "VOD",
-          "action": "avoid",
-          "score": 0.0508,
-          "reason": "Vodafone Greece outlined strategic investment priorities for 2027 in a report published by Benzinga on Dec 17, 2026 (alp-146734545). Multi-year capital plans by a regional operating subsidiary are routine and lack immediate catalyst momentum for Vodafone Group",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "SNY",
-          "action": "avoid",
-          "score": 0.0508,
-          "reason": "Sanofi signed a six-year API supply contract with EUROAPI on Dec 17, 2026 (alp-146734544, Benzinga). Given EUROAPI is a former spinoff of Sanofi, maintaining an ongoing supply agreement represents standard operational business continuity rather than a novel ea",
-          "source": "benzinga"
-        },
-        {
-          "symbol": "AAL",
-          "action": "avoid",
-          "score": 0.019,
-          "reason": "The cited Benzinga news item from Dec 17, 2026 (alp-146736001) describes a restructuring deal between Grangex and Anglo American. This news item is misattributed to American Airlines Group (AAL) and provides no operational or financial catalyst for AAL.",
-          "source": "benzinga"
-        }
-      ],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 12 items and assessed 5 stocks. None cleared the bar (score \u2265 0.30). Closest: CFR at 0.07 \u2014 Benzinga reported on Dec 17, 2026 (alp-146735999) that Swiss watch export data for November showed growth in Richemont's high-end segment. Monthly macroeconomic export data provides weak short-term catalyst power as luxu",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T18:32:08Z",
       "phase": "intraday",
@@ -3169,6 +3132,18 @@
     },
     {
       "t": "2026-12-18T22:55:41Z",
+      "phase": "after",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-18T23:50:02Z",
       "phase": "after",
       "items_read": 0,
       "stocks_assessed": 0,
