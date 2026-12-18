@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:01:07Z",
+  "generated_at": "2026-12-18T15:35:41Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -7,13 +7,13 @@
     "min_completed_trades": 20
   },
   "account": {
-    "equity": 99743.53,
-    "cash": 89931.5,
+    "equity": 99859.65,
+    "cash": 90496.52,
     "start": 100000.0,
-    "return_pct": -0.25646999999999753,
-    "pnl": -256.47000000000116,
-    "positions_value": 9812.029999999999,
-    "cash_pct": 90.16274038025324,
+    "return_pct": -0.1403500000000113,
+    "pnl": -140.35000000000582,
+    "positions_value": 9363.12999999999,
+    "cash_pct": 90.62371037751485,
     "status": "ACTIVE"
   },
   "stats": {
@@ -220,6 +220,10 @@
     {
       "t": 1797604200,
       "equity": 99677.33
+    },
+    {
+      "t": 1797607800,
+      "equity": 99826.22
     }
   ],
   "snapshots": [
@@ -614,6 +618,13 @@
       "cash": 89931.5,
       "spy": 718.14,
       "phase": "open"
+    },
+    {
+      "t": "2026-12-18T15:35:41Z",
+      "equity": 99859.65,
+      "cash": 90496.52,
+      "spy": 721.255,
+      "phase": "open"
     }
   ],
   "spy_series": [
@@ -840,28 +851,32 @@
     {
       "t": "2026-12-18T15:01:07Z",
       "spy": 718.14
+    },
+    {
+      "t": "2026-12-18T15:35:41Z",
+      "spy": 721.255
     }
   ],
   "positions": [
     {
       "symbol": "CCL",
-      "qty": 161.0,
+      "qty": 143.0,
       "avg_entry": 30.333105,
-      "price": 30.67,
-      "market_value": 4937.87,
-      "unrealized_pl": 54.240095,
-      "unrealized_pct": 1.111,
-      "weight_pct": 4.9505667184628415
+      "price": 31.43,
+      "market_value": 4494.49,
+      "unrealized_pl": 156.855985,
+      "unrealized_pct": 3.6159999999999997,
+      "weight_pct": 4.500806882459532
     },
     {
       "symbol": "CRTO",
       "qty": 184.0,
       "avg_entry": 26.37,
-      "price": 26.49,
-      "market_value": 4874.16,
-      "unrealized_pl": 22.08,
-      "unrealized_pct": 0.455,
-      "weight_pct": 4.886692901283922
+      "price": 26.46,
+      "market_value": 4868.64,
+      "unrealized_pl": 16.56,
+      "unrealized_pct": 0.34099999999999997,
+      "weight_pct": 4.875482740025626
     }
   ],
   "trades": [
@@ -1092,9 +1107,9 @@
       "entry_price": 26.37,
       "opened_at": "2026-12-16T16:45:01.525039809Z",
       "entry_notional": 4852.08,
-      "current_price": 26.47,
-      "unrealized_pl": 18.4,
-      "unrealized_pct": 0.379
+      "current_price": 26.46,
+      "unrealized_pl": 16.56,
+      "unrealized_pct": 0.34099999999999997
     },
     {
       "id": "T1218-CCL-5427",
@@ -1103,7 +1118,7 @@
       "status": "open",
       "created_at": "2026-12-18T14:50:27Z",
       "entry_date": "2026-12-18",
-      "qty": 161.0,
+      "qty": 143.0,
       "est_price": 30.32,
       "stop_price": 29.41,
       "take_profit_price": 31.53,
@@ -1140,13 +1155,16 @@
       ],
       "spy_entry": 718.93,
       "entry_order_id": "cb1f5e54-859d-47b5-882f-a90c0658857a",
-      "bracket": true,
+      "bracket": false,
       "entry_price": 30.333105,
       "opened_at": "2026-12-18T14:50:31.024541168Z",
       "entry_notional": 4883.63,
-      "current_price": 30.655,
-      "unrealized_pl": 51.825095,
-      "unrealized_pct": 1.061
+      "current_price": 31.43,
+      "unrealized_pl": 156.855985,
+      "unrealized_pct": 3.6159999999999997,
+      "notes": [
+        "2026-12-18: trimmed 18 shares, weight was 5.1%"
+      ]
     }
   ],
   "sources": [
@@ -1296,13 +1314,6 @@
     "schedule": "Every 45 minutes, around the clock, from 16 Dec until the US close on Fri 18 Dec (GitHub Actions), plus extra runs at 15:35 and 15:50 New York time so positions at their holding limit are sold before the close.",
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
-      {
-        "t": "2026-12-17T14:01:42Z",
-        "phase": "premarket",
-        "seconds": 17.9,
-        "placed": 0,
-        "emails": 0
-      },
       {
         "t": "2026-12-17T14:31:35Z",
         "phase": "open",
@@ -1470,6 +1481,13 @@
         "seconds": 24.1,
         "placed": 0,
         "emails": 1
+      },
+      {
+        "t": "2026-12-18T15:35:41Z",
+        "phase": "open",
+        "seconds": 51.3,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1560,7 +1578,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T15:00:43Z",
+    "inbox_checked_at": "2026-12-18T15:34:51Z",
     "ignored_emails": 89
   },
   "quote": {
@@ -1569,6 +1587,126 @@
     "date": "2026-12-18"
   },
   "news_feed": [
+    {
+      "id": "sec-837bebff01aebb83",
+      "t": "2026-12-18T15:32:17Z",
+      "headline": "VAIL RESORTS INC filed an 8-K: Item 5.02 (Director/officer change); Item 5.07 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/0000812011-26-000190-index.htm",
+      "symbol": "MTN",
+      "verdict": "avoid",
+      "score": 0.066,
+      "change_pct": 0.96,
+      "note": "Vail Resorts filed a Form 8-K and press release on December 18, 2026, announcing certified voting results and officer/director details from its annual meeting. Certified voting results and annual meet"
+    },
+    {
+      "id": "alp-147545698",
+      "t": "2026-12-18T15:31:45Z",
+      "headline": "Mediobanca Research Upgrades Eni S.p.A. Target Price",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-eni-1-3-mb-alza-target-price-202612181420021373",
+      "symbol": "E",
+      "verdict": "avoid",
+      "score": 0.0604,
+      "change_pct": 1.48,
+      "note": "Benzinga reported on December 18, 2026, that Mediobanca Research raised its price target for Eni S.p.A. Analyst price target revisions alone generally provide weak, short-lived price momentum."
+    },
+    {
+      "id": "alp-147545695",
+      "t": "2026-12-18T15:31:39Z",
+      "headline": "Equinor Signs Long-Term LNG Agreement for PNG LNG Project",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.moomoo.com/ja/news/post/1008014112",
+      "symbol": "EQNR",
+      "verdict": "avoid",
+      "score": 0.0696,
+      "change_pct": 2.27,
+      "note": "Benzinga reported on December 18, 2026, that Equinor signed a long-term supply agreement for 300,000 tonnes of LNG per year from the PNG LNG project starting in 2027. While fundamentally sound, the co"
+    },
+    {
+      "id": "prn-58ab38efb245de7d",
+      "t": "2026-12-18T15:31:00Z",
+      "headline": "LULU UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds lululemon (NASDAQ: LULU) Investors of Securities Class Action Lawsuit Deadline on January 4, 2027",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/lulu-upcoming-deadline-faruqi--faruqi-llp-reminds-lululemon-nasdaq-lulu-investors-of-securities-class-action-lawsuit-deadline-on-january-4-2027-302970565.html",
+      "symbol": "LULU",
+      "verdict": "avoid",
+      "score": 0.0468,
+      "change_pct": -1.57,
+      "note": "PR Newswire reported on December 18, 2026, that Faruqi & Faruqi reminded lululemon investors of an upcoming securities class action deadline. Routine attorney solicitations are immaterial to near-term"
+    },
+    {
+      "id": "prn-0736b202c145e2ca",
+      "t": "2026-12-18T15:30:00Z",
+      "headline": "Vail Resorts Announces Certified Voting Results from 2026 Meeting",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/vail-resorts-announces-certified-voting-results-from-2026-meeting-302971819.html",
+      "symbol": "MTN",
+      "verdict": "avoid",
+      "score": 0.066,
+      "change_pct": 0.96,
+      "note": "Vail Resorts filed a Form 8-K and press release on December 18, 2026, announcing certified voting results and officer/director details from its annual meeting. Certified voting results and annual meet"
+    },
+    {
+      "id": "prn-dab98daf67616ff3",
+      "t": "2026-12-18T15:24:00Z",
+      "headline": "KGC UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Kinross Gold (NYSE: KGC) Investors of Securities Class Action Lawsuit Deadline on January 5, 2027",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/kgc-upcoming-deadline-faruqi--faruqi-llp-reminds-kinross-gold-nyse-kgc-investors-of-securities-class-action-lawsuit-deadline-on-january-5-2027-302970567.html",
+      "symbol": "KGC",
+      "verdict": "avoid",
+      "score": 0.0468,
+      "change_pct": -1.84,
+      "note": "On December 18, 2026, Faruqi & Faruqi issued a press release via PR Newswire reminding Kinross Gold shareholders of an upcoming class action deadline. This legal reminder lacks commercial materiality."
+    },
+    {
+      "id": "sec-6330cb0f3eb70489",
+      "t": "2026-12-18T15:12:10Z",
+      "headline": "PROGRESSIVE CORP/OH/ filed an 8-K: Item 7.01 (Regulation FD disclosure); Item 9.01 (other)",
+      "source": "SEC EDGAR 8-K filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/0000080661-26-000396-index.htm",
+      "symbol": "PGR",
+      "verdict": "avoid",
+      "score": 0.07,
+      "change_pct": 1.51,
+      "note": "Progressive Corp filed an Form 8-K under Item 7.01 on December 18, 2026, providing routine monthly Regulation FD disclosures. Periodic statistical updates are generally anticipated by the market and a"
+    },
+    {
+      "id": "prn-421d7372f516e435",
+      "t": "2026-12-18T15:11:00Z",
+      "headline": "INOD UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Innodata (NASDAQ: INOD) Investors of Securities Class Action Lawsuit Deadline on February 1, 2027",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/inod-upcoming-deadline-faruqi--faruqi-llp-reminds-innodata-nasdaq-inod-investors-of-securities-class-action-lawsuit-deadline-on-february-1-2027-302970500.html",
+      "symbol": "INOD",
+      "verdict": "avoid",
+      "score": 0.0468,
+      "change_pct": 1.91,
+      "note": "On December 18, 2026, PR Newswire reported that law firm Faruqi & Faruqi issued a securities class action lawsuit deadline reminder to Innodata investors. Shareholder litigation notices are routine an"
+    },
+    {
+      "id": "prn-c2599e4c13ef043f",
+      "t": "2026-12-18T15:06:00Z",
+      "headline": "EDX Markets Partners with SoFi to List SoFiUSD, Support Tokenized Deposits and Enhance Crypto Trading Liquidity",
+      "source": "PR Newswire (company press release)",
+      "url": "https://www.prnewswire.com/news-releases/edx-markets-partners-with-sofi-to-list-sofiusd-support-tokenized-deposits-and-enhance-crypto-trading-liquidity-302971816.html",
+      "symbol": "SOFI",
+      "verdict": "avoid",
+      "score": 0.0908,
+      "change_pct": 1.7,
+      "note": "On December 18, 2026, PR Newswire reported a partnership between EDX Markets and SoFi to list SoFiUSD and support tokenized deposits. While innovative, immediate short-term financial earnings impact i"
+    },
+    {
+      "id": "alp-147518781",
+      "t": "2026-12-18T15:01:57Z",
+      "headline": "Morgan Stanley Adjusts Accenture Price Target to $233",
+      "source": "Benzinga (via Alpaca News)",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-adjusts-price-target-on-accenture-to-233-from-236-maintains-equalweight-rating-ce7850d2d880f72d",
+      "symbol": "ACN",
+      "verdict": "avoid",
+      "score": 0.0522,
+      "change_pct": 4.31,
+      "note": "Benzinga reported on December 18, 2026, that Morgan Stanley reduced its price target on Accenture from $236 to $233 with an Equal-Weight rating. A price target trim is non-catalytic for a long buy."
+    },
     {
       "id": "prn-d556c2bcd2ef470f",
       "t": "2026-12-18T15:00:00Z",
@@ -2168,151 +2306,31 @@
       "score": 0.0159,
       "change_pct": 1.67,
       "note": "CIBC Capital Markets raised its price target on TC Energy to CA$105 from CA$103 on December 17, 2026 via Benzinga. Minor target price increases by analysts lack market-moving catalyst weight."
-    },
-    {
-      "id": "alp-146821633",
-      "t": "2026-12-17T19:01:49Z",
-      "headline": "IDBS Unveils AI-Native Scientific Workflow Platform 'Polar Nova'",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/idbs-opens-early-access-for-polar-nova-enabling-a-new-ai-operating-model-to-accelerate-biopharmaceutical-development-302971073.html",
-      "symbol": "DHR",
-      "verdict": "avoid",
-      "score": 0.0635,
-      "change_pct": 0.27,
-      "note": "Danaher subsidiary IDBS launched 'Polar Nova', an AI-native biopharmaceutical workflow platform, on December 17, 2026, as reported by Benzinga. While positive product innovation, product launches at s"
-    },
-    {
-      "id": "alp-146821630",
-      "t": "2026-12-17T19:01:47Z",
-      "headline": "Ryder System, Inc. Appoints Former ADP CEO Carlos A. Rodriguez to Board of Directors",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://investingnews.com/ryder-system-inc-elects-carlos-a-rodriguez-to-its-board-of-directors/",
-      "symbol": "ADP",
-      "verdict": "avoid",
-      "score": 0.019,
-      "change_pct": 0.73,
-      "note": "Benzinga reported on December 17, 2026, that former ADP CEO Carlos A. Rodriguez was appointed to the board of directors of Ryder System, Inc. This item relates to another company's board composition a"
-    },
-    {
-      "id": "alp-146821628",
-      "t": "2026-12-17T19:01:46Z",
-      "headline": "Homes & Villas by Marriott Bonvoy Launches Flex Pay Solution",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/homes--villas-by-marriott-bonvoy-gives-guests-more-flexibility-in-how-they-pay-for-their-stay-with-flex-pay-launch-302970848.html",
-      "symbol": "MAR",
-      "verdict": "avoid",
-      "score": 0.0476,
-      "change_pct": 0.12,
-      "note": "Homes & Villas by Marriott Bonvoy introduced a 'Flex Pay' buy-now-pay-later feature with Upgrade, Inc. on December 17, 2026, per Benzinga. This is a minor payment option feature launch with negligible"
-    },
-    {
-      "id": "alp-146821622",
-      "t": "2026-12-17T19:01:42Z",
-      "headline": "John Newman Joins Board of Directors of First Responders Children's Foundation",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.prnewswire.com/news-releases/first-responders-childrens-foundation-announces-three-new-members-to-their-distinguished-national-board-of-directors-302970947.html",
-      "symbol": "CAT",
-      "verdict": "avoid",
-      "score": 0.0021,
-      "change_pct": 4.27,
-      "note": "Caterpillar executive John Newman was appointed to the Board of Directors of the First Responders Children's Foundation on December 17, 2026 via Benzinga. Nonprofit board appointments carry zero marke"
-    },
-    {
-      "id": "alp-146821619",
-      "t": "2026-12-17T19:01:35Z",
-      "headline": "Pfizer Announces Date for Fourth Quarter and Full Year 2026 Earnings Webcast",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.businesswire.com/newsroom/industry/health/pharmaceutical",
-      "symbol": "PFE",
-      "verdict": "avoid",
-      "score": 0.0021,
-      "change_pct": 1.75,
-      "note": "Pfizer announced scheduling for its Q4 and FY2026 earnings webcast for February 2, 2027 on December 17, 2026 via Benzinga. Earnings scheduling releases are routine administrative notices."
-    },
-    {
-      "id": "prn-afe67f32ebca5726",
-      "t": "2026-12-17T18:16:00Z",
-      "headline": "Cellebrite \u00e9tend la port\u00e9e de sa plateforme d'IA agentique avec Genesis On-Premises",
-      "source": "PR Newswire (company press release)",
-      "url": "https://www.prnewswire.com/news-releases/cellebrite-etend-la-portee-de-sa-plateforme-dia-agentique-avec-genesis-on-premises-302971121.html",
-      "symbol": "CLBT",
-      "verdict": "avoid",
-      "score": 0.0866,
-      "change_pct": 2.59,
-      "note": "Cellebrite announced the expansion of its agentic AI platform Genesis to on-premises deployments via a PR Newswire press release on December 17, 2026. While extending agentic AI to offline law enforce"
-    },
-    {
-      "id": "alp-146736001",
-      "t": "2026-12-17T18:02:25Z",
-      "headline": "Grangex Executes Definitive Restructuring Agreements with Anglo American",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F17_d3eb7e41-7aa2-4d36-b5b8-5f8f44f027e0",
-      "symbol": "AAL",
-      "verdict": "avoid",
-      "score": 0.019,
-      "change_pct": -0.29,
-      "note": "The cited Benzinga news item from Dec 17, 2026 (alp-146736001) describes a restructuring deal between Grangex and Anglo American. This news item is misattributed to American Airlines Group (AAL) and p"
-    },
-    {
-      "id": "alp-146736000",
-      "t": "2026-12-17T18:02:16Z",
-      "headline": "Jefferies & Co. Adjusts Willis Towers Watson Price Target to $436",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.marketscreener.com/news/jefferies-co-adjusts-willis-towers-watson-price-target-to-436-from-401-ce7850ddd88df126",
-      "symbol": "WTW",
-      "verdict": "avoid",
-      "score": 0.0635,
-      "change_pct": -0.15,
-      "note": "Jefferies raised its price target for Willis Towers Watson to $436 from $401 while maintaining a Buy rating (alp-146736000, Benzinga, Dec 17, 2026). Incremental price target tweaks without a rating up"
-    },
-    {
-      "id": "alp-146735999",
-      "t": "2026-12-17T18:02:02Z",
-      "headline": "Richemont High-End Segment Shows Growth in November Swiss Watch Export Data",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.milanofinanza.it/fashion/gli-stati-uniti-trainano-l-export-dell-orologeria-svizzera-16-202612171146549730",
-      "symbol": "CFR",
-      "verdict": "avoid",
-      "score": 0.074,
-      "change_pct": 1.62,
-      "note": "Benzinga reported on Dec 17, 2026 (alp-146735999) that Swiss watch export data for November showed growth in Richemont's high-end segment. Monthly macroeconomic export data provides weak short-term ca"
-    },
-    {
-      "id": "alp-146734545",
-      "t": "2026-12-17T18:01:37Z",
-      "headline": "Vodafone Greece Outlines 2027 Strategic Investment Plans",
-      "source": "Benzinga (via Alpaca News)",
-      "url": "https://www.euro2day.gr/news/enterprises/article/2385328/vodafone-exagora-sto-ict-oloklhronetai-to-due-dili.html",
-      "symbol": "VOD",
-      "verdict": "avoid",
-      "score": 0.0508,
-      "change_pct": 2.25,
-      "note": "Vodafone Greece outlined strategic investment priorities for 2027 in a report published by Benzinga on Dec 17, 2026 (alp-146734545). Multi-year capital plans by a regional operating subsidiary are rou"
     }
   ],
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 718.14,
-      "change_pct": -0.13,
+      "price": 721.25,
+      "change_pct": 0.3,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 666.76,
-      "change_pct": -0.12,
+      "price": 668.8,
+      "change_pct": 0.19,
       "held": false
     },
     {
       "symbol": "CCL",
-      "price": 30.67,
-      "change_pct": 4.53,
+      "price": 31.43,
+      "change_pct": 7.12,
       "held": true
     },
     {
       "symbol": "CRTO",
-      "price": 26.49,
-      "change_pct": 0.11,
+      "price": 26.45,
+      "change_pct": -0.06,
       "held": true
     }
   ],
@@ -2378,32 +2396,20 @@
     },
     {
       "date": "2026-12-18",
-      "gemini_calls": 4,
-      "input_tokens": 13193,
-      "output_tokens": 3761,
-      "thought_tokens": 3162,
-      "gemini_usd": 0.027365,
+      "gemini_calls": 5,
+      "input_tokens": 16777,
+      "output_tokens": 5467,
+      "thought_tokens": 5372,
+      "gemini_usd": 0.040905,
       "by_purpose": {
-        "news_evaluation": 0.025135,
+        "news_evaluation": 0.038675,
         "email_reading": 0.00223
       },
-      "runs": 7,
-      "actions_minutes": 1.7
+      "runs": 8,
+      "actions_minutes": 2.56
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T09:22:36Z",
-      "phase": "premarket",
-      "items_read": 0,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": null,
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T10:07:57Z",
       "phase": "premarket",
@@ -3079,6 +3085,77 @@
       "quiet_reason": "Read 4 items and assessed 2 stocks. None cleared the bar (score \u2265 0.30). Closest: ALKT at 0.06 \u2014 On December 18, 2026, Alkami announced via PR Newswire that Educational Systems Federal Credit Union went live on its platform, yielding an 18% increase in digital banking enrollment. While a positive operational metric,",
       "market_note": "Evaluating recent corporate announcements for ALKT and VCTR. Both events represent routine operational PR and administrative news without sufficient financial materiality to drive short-term stock outperformance.",
       "risk_actions": []
+    },
+    {
+      "t": "2026-12-18T15:35:41Z",
+      "phase": "open",
+      "items_read": 19,
+      "stocks_assessed": 9,
+      "top": [
+        {
+          "symbol": "SOFI",
+          "action": "avoid",
+          "score": 0.0908,
+          "reason": "On December 18, 2026, PR Newswire reported a partnership between EDX Markets and SoFi to list SoFiUSD and support tokenized deposits. While innovative, immediate short-term financial earnings impact is uncertain and speculative.",
+          "source": "prnewswire"
+        },
+        {
+          "symbol": "PGR",
+          "action": "avoid",
+          "score": 0.07,
+          "reason": "Progressive Corp filed an Form 8-K under Item 7.01 on December 18, 2026, providing routine monthly Regulation FD disclosures. Periodic statistical updates are generally anticipated by the market and already priced in.",
+          "source": "sec_8k"
+        },
+        {
+          "symbol": "EQNR",
+          "action": "avoid",
+          "score": 0.0696,
+          "reason": "Benzinga reported on December 18, 2026, that Equinor signed a long-term supply agreement for 300,000 tonnes of LNG per year from the PNG LNG project starting in 2027. While fundamentally sound, the commercial volume is relatively modest for Equinor and cash fl",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "MTN",
+          "action": "avoid",
+          "score": 0.066,
+          "reason": "Vail Resorts filed a Form 8-K and press release on December 18, 2026, announcing certified voting results and officer/director details from its annual meeting. Certified voting results and annual meeting routine filings rarely drive short-term price outperform",
+          "source": "prnewswire, sec_8k"
+        },
+        {
+          "symbol": "E",
+          "action": "avoid",
+          "score": 0.0604,
+          "reason": "Benzinga reported on December 18, 2026, that Mediobanca Research raised its price target for Eni S.p.A. Analyst price target revisions alone generally provide weak, short-lived price momentum.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "ACN",
+          "action": "avoid",
+          "score": 0.0522,
+          "reason": "Benzinga reported on December 18, 2026, that Morgan Stanley reduced its price target on Accenture from $236 to $233 with an Equal-Weight rating. A price target trim is non-catalytic for a long buy.",
+          "source": "benzinga"
+        },
+        {
+          "symbol": "INOD",
+          "action": "avoid",
+          "score": 0.0468,
+          "reason": "On December 18, 2026, PR Newswire reported that law firm Faruqi & Faruqi issued a securities class action lawsuit deadline reminder to Innodata investors. Shareholder litigation notices are routine and do not represent a positive catalyst.",
+          "source": "prnewswire"
+        },
+        {
+          "symbol": "LULU",
+          "action": "avoid",
+          "score": 0.0468,
+          "reason": "PR Newswire reported on December 18, 2026, that Faruqi & Faruqi reminded lululemon investors of an upcoming securities class action deadline. Routine attorney solicitations are immaterial to near-term fundamental valuation.",
+          "source": "prnewswire"
+        }
+      ],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": "Read 19 items and assessed 9 stocks. None cleared the bar (score \u2265 0.30). Closest: SOFI at 0.09 \u2014 On December 18, 2026, PR Newswire reported a partnership between EDX Markets and SoFi to list SoFiUSD and support tokenized deposits. While innovative, immediate short-term financial earnings impact is uncertain and spec",
+      "market_note": "No macro trades taken. Reviewed corporate announcements, legal notices, 8-K filings, and analyst notes; no candidates present sufficient short-term upside catalyst to justify entry.",
+      "risk_actions": [
+        "CCL: trimmed 18 shares (weight 5.1% > cap)"
+      ]
     }
   ],
   "families": [
