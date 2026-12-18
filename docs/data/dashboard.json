@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:07:14Z",
+  "generated_at": "2026-12-18T21:46:29Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -708,6 +708,13 @@
       "cash": 99904.8,
       "spy": 727.31,
       "phase": "after"
+    },
+    {
+      "t": "2026-12-18T21:46:28Z",
+      "equity": 99904.8,
+      "cash": 99904.8,
+      "spy": 727.18,
+      "phase": "after"
     }
   ],
   "spy_series": [
@@ -974,6 +981,10 @@
     {
       "t": "2026-12-18T21:07:14Z",
       "spy": 727.31
+    },
+    {
+      "t": "2026-12-18T21:46:28Z",
+      "spy": 727.18
     }
   ],
   "positions": [],
@@ -1468,13 +1479,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-17T20:02:18Z",
-        "phase": "close",
-        "seconds": 17.2,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-17T20:40:10Z",
         "phase": "close",
         "seconds": 17.3,
@@ -1641,6 +1645,13 @@
         "seconds": 2.0,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-18T21:46:29Z",
+        "phase": "after",
+        "seconds": 2.7,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1738,7 +1749,7 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T21:07:13Z",
+    "inbox_checked_at": "2026-12-18T21:46:27Z",
     "ignored_emails": 91
   },
   "quote": {
@@ -2471,14 +2482,14 @@
   "ticker": [
     {
       "symbol": "SPY",
-      "price": 727.31,
-      "change_pct": 1.15,
+      "price": 727.18,
+      "change_pct": 1.13,
       "held": false
     },
     {
       "symbol": "QQQ",
-      "price": 677.57,
-      "change_pct": 1.5,
+      "price": 677.36,
+      "change_pct": 1.47,
       "held": false
     }
   ],
@@ -2553,23 +2564,11 @@
         "news_evaluation": 0.072549,
         "email_reading": 0.00223
       },
-      "runs": 17,
-      "actions_minutes": 3.97
+      "runs": 18,
+      "actions_minutes": 4.01
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T17:12:29Z",
-      "phase": "intraday",
-      "items_read": 52,
-      "stocks_assessed": 0,
-      "top": [],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 52 news items and filings; none was about a liquid, tradable US stock with a material event (27 removed by price/liquidity filters).",
-      "market_note": null,
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T17:47:28Z",
       "phase": "intraday",
@@ -3183,6 +3182,18 @@
     },
     {
       "t": "2026-12-18T21:07:14Z",
+      "phase": "after",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-18T21:46:28Z",
       "phase": "after",
       "items_read": 0,
       "stocks_assessed": 0,
