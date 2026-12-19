@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:50:02Z",
+  "generated_at": "2026-12-19T02:03:26Z",
   "pilot": {
     "pilot_start": "2026-12-14",
     "pilot_end": "2026-12-18",
@@ -729,6 +729,13 @@
       "cash": 99904.8,
       "spy": 727.18,
       "phase": "after"
+    },
+    {
+      "t": "2026-12-19T02:03:25Z",
+      "equity": 99904.8,
+      "cash": 99904.8,
+      "spy": 727.18,
+      "phase": "after"
     }
   ],
   "spy_series": [
@@ -1006,6 +1013,10 @@
     },
     {
       "t": "2026-12-18T23:50:02Z",
+      "spy": 727.18
+    },
+    {
+      "t": "2026-12-19T02:03:25Z",
       "spy": 727.18
     }
   ],
@@ -1501,13 +1512,6 @@
     "report_time": "19:00 IST (08:30 New York), before the US open",
     "runs": [
       {
-        "t": "2026-12-17T22:32:17Z",
-        "phase": "after",
-        "seconds": 2.2,
-        "placed": 0,
-        "emails": 0
-      },
-      {
         "t": "2026-12-17T23:46:37Z",
         "phase": "after",
         "seconds": 1.0,
@@ -1674,6 +1678,13 @@
         "seconds": 0.9,
         "placed": 0,
         "emails": 0
+      },
+      {
+        "t": "2026-12-19T02:03:26Z",
+        "phase": "after",
+        "seconds": 2.4,
+        "placed": 0,
+        "emails": 0
       }
     ],
     "reports": [
@@ -1771,8 +1782,8 @@
     ],
     "inbox_status": "ok",
     "protection": false,
-    "inbox_checked_at": "2026-12-18T23:50:02Z",
-    "ignored_emails": 91
+    "inbox_checked_at": "2026-12-19T02:03:24Z",
+    "ignored_emails": 81
   },
   "quote": {
     "text": "It's not whether you're right or wrong, but how much you make when right and lose when wrong.",
@@ -2586,31 +2597,11 @@
         "news_evaluation": 0.072549,
         "email_reading": 0.00223
       },
-      "runs": 20,
-      "actions_minutes": 4.03
+      "runs": 21,
+      "actions_minutes": 4.07
     }
   ],
   "decisions": [
-    {
-      "t": "2026-12-17T18:32:08Z",
-      "phase": "intraday",
-      "items_read": 4,
-      "stocks_assessed": 1,
-      "top": [
-        {
-          "symbol": "CLBT",
-          "action": "avoid",
-          "score": 0.0866,
-          "reason": "Cellebrite announced the expansion of its agentic AI platform Genesis to on-premises deployments via a PR Newswire press release on December 17, 2026. While extending agentic AI to offline law enforcement and defense clients broadens market reach, standard pro",
-          "source": "prnewswire"
-        }
-      ],
-      "rejected": [],
-      "bought": [],
-      "quiet_reason": "Read 4 items and assessed 1 stocks. None cleared the bar (score \u2265 0.30). Closest: CLBT at 0.09 \u2014 Cellebrite announced the expansion of its agentic AI platform Genesis to on-premises deployments via a PR Newswire press release on December 17, 2026. While extending agentic AI to offline law enforcement and defense cli",
-      "market_note": "Evaluating candidate stock CLBT following a product release announcement.",
-      "risk_actions": []
-    },
     {
       "t": "2026-12-17T19:18:29Z",
       "phase": "intraday",
@@ -3144,6 +3135,18 @@
     },
     {
       "t": "2026-12-18T23:50:02Z",
+      "phase": "after",
+      "items_read": 0,
+      "stocks_assessed": 0,
+      "top": [],
+      "rejected": [],
+      "bought": [],
+      "quiet_reason": null,
+      "market_note": null,
+      "risk_actions": []
+    },
+    {
+      "t": "2026-12-19T02:03:26Z",
       "phase": "after",
       "items_read": 0,
       "stocks_assessed": 0,
